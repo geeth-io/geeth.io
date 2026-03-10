@@ -1,0 +1,605 @@
+{
+  "layout": {
+    "sections": [
+      {
+        "partials": [
+          {
+            "component": {
+              "type": "gt-container-ultimate",
+              "props": {
+                "id": "gt-container-ultimate-1-1773155904775-nhpehj90v-4bdf301e-9713-4ae3-912a-4e6005f6db4a-4d3c0840-71b0-4416-a5af-b703428f67c0",
+                "style": {
+                  "minWidth": "100px",
+                  "backgroundImage": "url(https://images.pexels.com/photos/25437425/pexels-photo-25437425.jpeg?_gl=1*cvvkev*_ga*NTk2NTI3MTAyLjE3NzMwNTk3Mzg.*_ga_8JE65Q40S6*czE3NzMxNjAxMTUkbzYkZzEkdDE3NzMxNjAyMjQkajU5JGwwJGgw)",
+                  "letterSpacing": "2px",
+                  "width": "",
+                  "height": "300px",
+                  "marginTop": "120px",
+                  "paddingBottom": "1px",
+                  "paddingTop": "50px",
+                  "paddingLeft": "20px"
+                },
+                "drag": false,
+                "cssClass": "gt-position-relative gt-round-border-m gt-background-size-cover gt-background-position-center",
+                "builderMode": false
+              }
+            },
+            "partials": [
+              {
+                "component": {
+                  "type": "gt-container-ultimate",
+                  "props": {
+                    "id": "gt-container-ultimate-1-95b27c2c-40d2-48fc-90d3-78b88d3c40c5",
+                    "style": {
+                      "minWidth": "100px"
+                    },
+                    "drag": false,
+                    "orientation": "horizontal",
+                    "gap": "s",
+                    "builderMode": false
+                  }
+                },
+                "partials": [
+                  {
+                    "component": {
+                      "type": "gt-title-ultimate",
+                      "props": {
+                        "id": "gt-title-ultimate-1-80fa71d5-88a9-4d10-bfc5-6907bf5720af",
+                        "value": "Contact",
+                        "size": "l",
+                        "style": {
+                          "color": "#ffffff",
+                          "fontWeight": "800",
+                          "fontSize": "4rem",
+                          "width": "",
+                          "padding": "",
+                          "margin": "",
+                          "letterSpacing": "2px"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "component": {
+                      "type": "gt-title-ultimate",
+                      "props": {
+                        "id": "gt-title-ultimate-1-c8256ff8-6059-4ec6-b018-500b0e39cb7c",
+                        "value": "Us",
+                        "size": "l",
+                        "style": {
+                          "color": "#f0f263",
+                          "fontWeight": "800",
+                          "fontSize": "4rem",
+                          "width": "",
+                          "padding": "",
+                          "margin": "",
+                          "letterSpacing": "2px"
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "component": {
+                  "type": "gt-text-ultimate",
+                  "props": {
+                    "id": "gt-text-ultimate-2-d9d92d24-5a11-439d-8153-74ea6a2ad575",
+                    "value": "Get in Touch With Our Team",
+                    "size": "m",
+                    "style": {
+                      "color": "#ffffff",
+                      "fontWeight": "700",
+                      "letterSpacing": "2px",
+                      "marginTop": "8px"
+                    }
+                  }
+                }
+              },
+              {
+                "component": {
+                  "type": "gt-text-ultimate",
+                  "props": {
+                    "id": "gt-text-ultimate-2-be21f7d5-15b8-4c81-9b86-770be8ff6e7a",
+                    "value": "Have questions about our services or need assaistance ?",
+                    "size": "s",
+                    "style": {
+                      "fontWeight": "500",
+                      "color": "#ffffff",
+                      "letterSpacing": "1px",
+                      "fontSize": "1rem",
+                      "marginTop": "6px"
+                    }
+                  }
+                }
+              },
+              {
+                "component": {
+                  "type": "gt-text-ultimate",
+                  "props": {
+                    "id": "gt-text-ultimate-2-9b86b2fc-d134-441e-9a02-0db28982ae37",
+                    "value": "Our team is here to help .",
+                    "size": "m",
+                    "style": {
+                      "color": "#ffffff",
+                      "fontWeight": "500",
+                      "fontSize": "1rem",
+                      "width": "",
+                      "padding": "",
+                      "margin": "",
+                      "letterSpacing": "1px",
+                      "marginTop": "4px"
+                    }
+                  }
+                }
+              },
+              {
+                "component": {
+                  "type": "gt-text-ultimate",
+                  "props": {
+                    "id": "gt-text-ultimate-2-6fad06de-1a3e-484c-941c-ad9bbdceb5a0",
+                    "value": "We typically respond within 24Hours .",
+                    "size": "m",
+                    "style": {
+                      "color": "#ffffff",
+                      "fontWeight": "500",
+                      "fontSize": "1rem",
+                      "width": "",
+                      "padding": "",
+                      "margin": "",
+                      "letterSpacing": "1px",
+                      "marginTop": "4px"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "component": {
+              "type": "gt-container-ultimate",
+              "props": {
+                "id": "gt-container-ultimate-1-02a6d398-0c7b-4904-9001-7baad7ed4c99",
+                "style": {
+                  "minWidth": "100px"
+                },
+                "drag": false,
+                "orientation": "horizontal",
+                "gap": "m",
+                "cssClass": "gt-container-fill-child",
+                "builderMode": false
+              }
+            },
+            "partials": [
+              {
+                "component": {
+                  "type": "gt-card-fairy-ultimate",
+                  "props": {
+                    "id": "gt-card-fairy-ultimate-1-83db9522-814e-439a-93e4-ae35131eba8a",
+                    "style": {
+                      "minWidth": "100px"
+                    },
+                    "builderMode": false,
+                    "drag": false
+                  }
+                }
+              },
+              {
+                "component": {
+                  "type": "gt-card-fairy-ultimate",
+                  "props": {
+                    "id": "gt-card-fairy-ultimate-1-91840e1e-b3e8-4294-a961-fecfb0071bf3",
+                    "style": {
+                      "minWidth": "100px"
+                    },
+                    "builderMode": false,
+                    "drag": false
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "component": {
+              "type": "gt-container-ultimate",
+              "props": {
+                "id": "gt-container-ultimate-1-79415f21-4cd7-4785-b704-0ac0e4cb72a4",
+                "style": {
+                  "minWidth": "100px"
+                },
+                "drag": false,
+                "orientation": "horizontal",
+                "cssClass": "gt-container-fill-child gt-padding-l gt-justify-center",
+                "gap": "m",
+                "responsive": "true",
+                "builderMode": false
+              }
+            },
+            "partials": [
+              {
+                "component": {
+                  "type": "gt-card-ultimate",
+                  "props": {
+                    "id": "gt-card-ultimate-1-f365c809-e96c-49f8-a6eb-6591d397d1a9",
+                    "style": {
+                      "minWidth": "100px",
+                      "marginTop": "1px"
+                    },
+                    "builderMode": false,
+                    "drag": false,
+                    "orientation": "vertical",
+                    "cssClass": "gt-box-shadow gt-padding-l"
+                  }
+                },
+                "partials": [
+                  {
+                    "component": {
+                      "type": "gt-text-ultimate",
+                      "props": {
+                        "id": "gt-text-ultimate-2-0715d801-6405-4ff4-905c-5cd83f10c333",
+                        "value": "Contact Information",
+                        "size": "m",
+                        "style": {
+                          "fontWeight": "600",
+                          "marginTop": "16px"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "component": {
+                      "type": "gt-card-ultimate",
+                      "props": {
+                        "id": "gt-card-ultimate-1-831c8e90-0be9-47a8-b6f8-f2a5c53724f1",
+                        "style": {
+                          "minWidth": "100px",
+                          "marginTop": "28px"
+                        },
+                        "builderMode": false,
+                        "drag": false,
+                        "orientation": "horizontal",
+                        "gap": "s",
+                        "cssClass": "gt-padding"
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-icon-ultimate",
+                          "props": {
+                            "id": "gt-icon-ultimate-calender-05ce28ca-dd0d-4c17-a263-af812ea737df",
+                            "name": "location-outline",
+                            "size": "m",
+                            "color": "secondary"
+                          }
+                        }
+                      },
+                      {
+                        "component": {
+                          "type": "gt-text-ultimate",
+                          "props": {
+                            "id": "gt-text-ultimate-1-9bc9a6ac-e1c7-4ca2-af7a-afb25b89c51f",
+                            "value": "3810 S Cherokee Way Milwaukee, WI-53221, US.",
+                            "size": "s",
+                            "style": {
+                              "fontSize": "0.8rem"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "component": {
+                      "type": "gt-card-ultimate",
+                      "props": {
+                        "id": "gt-card-ultimate-1-5a5b1ca1-46f4-4a75-962e-8132f30a60aa",
+                        "style": {
+                          "minWidth": "100px",
+                          "width": "",
+                          "height": "",
+                          "padding": "",
+                          "margin": ""
+                        },
+                        "builderMode": false,
+                        "drag": false,
+                        "orientation": "horizontal",
+                        "gap": "s",
+                        "cssClass": "gt-padding"
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-icon-ultimate",
+                          "props": {
+                            "id": "gt-icon-ultimate-calender-8d1899ab-de5b-4430-89c8-a2f563e52087",
+                            "name": "phone",
+                            "size": "m",
+                            "color": "secondary"
+                          }
+                        }
+                      },
+                      {
+                        "component": {
+                          "type": "gt-text-ultimate",
+                          "props": {
+                            "id": "gt-text-ultimate-1-97c9fe25-f26a-4f2b-b1b6-5c538495ce46",
+                            "value": " +1 269-217-7377",
+                            "size": "s",
+                            "style": {
+                              "fontSize": "0.8rem",
+                              "width": "",
+                              "height": "",
+                              "padding": "",
+                              "margin": ""
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "component": {
+                      "type": "gt-card-ultimate",
+                      "props": {
+                        "id": "gt-card-ultimate-1-775b28a2-d7c6-4ea3-8162-19a19847f6e1",
+                        "style": {
+                          "minWidth": "100px",
+                          "width": "",
+                          "height": "",
+                          "padding": "",
+                          "margin": ""
+                        },
+                        "builderMode": false,
+                        "drag": false,
+                        "orientation": "horizontal",
+                        "gap": "s",
+                        "cssClass": "gt-padding"
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-icon-ultimate",
+                          "props": {
+                            "id": "gt-icon-ultimate-calender-697e27d5-61f7-47b8-a296-335fb4b4af3a",
+                            "name": "email",
+                            "size": "m",
+                            "color": "secondary"
+                          }
+                        }
+                      },
+                      {
+                        "component": {
+                          "type": "gt-text-ultimate",
+                          "props": {
+                            "id": "gt-text-ultimate-1-8019e823-b390-40fb-a944-4e484725bba0",
+                            "value": "geeth@geethsoft.com",
+                            "size": "s",
+                            "style": {
+                              "fontSize": "0.8rem",
+                              "width": "",
+                              "height": "",
+                              "padding": "",
+                              "margin": ""
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "component": {
+                  "type": "gt-card-ultimate",
+                  "props": {
+                    "id": "gt-card-ultimate-1-bc84fb74-b189-413c-bf43-7ee1a9a1f15b",
+                    "style": {
+                      "minWidth": "100px"
+                    },
+                    "builderMode": false,
+                    "drag": false,
+                    "cssClass": "gt-box-shadow gt-padding-l"
+                  }
+                },
+                "partials": [
+                  {
+                    "component": {
+                      "type": "gt-form-group-ultimate",
+                      "props": {
+                        "id": "gt-form-group-ultimate-3158fa41-00d1-451c-91d8-f532424b4a68",
+                        "drag": false,
+                        "builderMode": false
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-text-ultimate",
+                          "props": {
+                            "id": "gt-text-ultimate-1-5870c2f3-0618-4baa-8e0f-18ada04e1215",
+                            "value": "Get in Touch",
+                            "size": "m",
+                            "style": {
+                              "fontWeight": "600",
+                              "fontSize": "",
+                              "marginTop": "12px"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "component": {
+                      "type": "gt-text-ultimate",
+                      "props": {
+                        "id": "gt-text-ultimate-1-bd76128c-bf0c-4e8c-9a22-13f128ef3cb6",
+                        "value": "Your Full Name : ",
+                        "size": "s",
+                        "style": {
+                          "marginTop": "12px"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "component": {
+                      "type": "gt-text-input-ultimate",
+                      "props": {
+                        "id": "gt-text-input-ultimate-1-e3655921-2b1e-4610-bb81-dc08d98f6efc",
+                        "placeholder": "Enter Your Name ...",
+                        "variant": "classic",
+                        "size": "m",
+                        "style": {
+                          "paddingLeft": "8px",
+                          "marginTop": "8px"
+                        },
+                        "drag": false,
+                        "builderMode": false
+                      }
+                    }
+                  },
+                  {
+                    "component": {
+                      "type": "gt-text-ultimate",
+                      "props": {
+                        "id": "gt-text-ultimate-1-25cb39f4-3a56-4c33-be7c-b63b9af7ac48",
+                        "value": "Your Email : ",
+                        "size": "s",
+                        "style": {
+                          "marginTop": "12px"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "component": {
+                      "type": "gt-text-input-ultimate",
+                      "props": {
+                        "id": "gt-text-input-ultimate-1-84754c2f-a695-4d6a-8b24-25414fc77f44",
+                        "placeholder": "Enter Your Email ...",
+                        "variant": "classic",
+                        "size": "m",
+                        "style": {
+                          "paddingLeft": "8px",
+                          "marginTop": "8px"
+                        },
+                        "drag": false,
+                        "builderMode": false
+                      }
+                    }
+                  },
+                  {
+                    "component": {
+                      "type": "gt-text-ultimate",
+                      "props": {
+                        "id": "gt-text-ultimate-1-9ea41dca-6e67-440d-af7d-17680ce34a3e",
+                        "value": "Subject :",
+                        "size": "s",
+                        "style": {
+                          "paddingLeft": "1px",
+                          "marginTop": "12px"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "component": {
+                      "type": "gt-text-input-ultimate",
+                      "props": {
+                        "id": "gt-text-input-ultimate-1-2757a7e1-08d2-46de-805b-965f5a1b904c",
+                        "placeholder": "Subject ...",
+                        "variant": "classic",
+                        "size": "m",
+                        "style": {
+                          "marginTop": "8px",
+                          "paddingLeft": "8px"
+                        },
+                        "drag": false,
+                        "builderMode": false
+                      }
+                    }
+                  },
+                  {
+                    "component": {
+                      "type": "gt-text-ultimate",
+                      "props": {
+                        "id": "gt-text-ultimate-1-041e8815-0e71-4ec1-bab1-6b67cdd13007",
+                        "value": "Message : ",
+                        "size": "s",
+                        "style": {
+                          "paddingLeft": "1px",
+                          "marginTop": "12px"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "component": {
+                      "type": "gt-textarea-input-ultimate",
+                      "props": {
+                        "id": "gt-textarea-input-ultimate-one-f1f04b26-cc57-4798-bdeb-4bdcd51b1920",
+                        "placeholder": "Enter your text here...",
+                        "rows": 4,
+                        "variant": "outline",
+                        "style": {
+                          "marginTop": "8px"
+                        },
+                        "drag": false,
+                        "builderMode": false
+                      }
+                    }
+                  },
+                  {
+                    "component": {
+                      "type": "gt-button-ultimate",
+                      "props": {
+                        "id": "arrow-transaction-btn-fc8ffff1-d1cd-4ade-8391-4613bad74fff",
+                        "variant": "flat",
+                        "color": "primary",
+                        "orientation": "horizontal",
+                        "gap": "m",
+                        "cssClass": "gt-width-100 gt-justify-center",
+                        "style": {
+                          "marginTop": "8px"
+                        },
+                        "drag": false,
+                        "builderMode": false
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-text-ultimate",
+                          "props": {
+                            "id": "arrow-transaction-text-ee13b0b8-9a86-440a-9d0d-d0e624c8796b",
+                            "value": "Send Message",
+                            "size": "s"
+                          }
+                        }
+                      },
+                      {
+                        "component": {
+                          "type": "gt-icon-ultimate",
+                          "props": {
+                            "name": "arrow-forward",
+                            "color": "light",
+                            "id": "component-bbeb9412-dd90-491e-82ce-fed89251ca0e"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "conditions": []
+}

@@ -1,0 +1,1019 @@
+{
+  "layout": {
+    "sections": [
+      {
+        "partials": [
+          {
+            "component": {
+              "type": "gt-header-mobile-ultimate",
+              "props": {
+                "id": "gt-header-mobile-ultimate-one-1772809502503-dip8w4p2p",
+                "spread": "true",
+                "cssClass": "gt-align-center gt-padding fixed",
+                "style": {
+                  "backgroundColor": "#ffffff",
+                  "border-top-left-radius": "0px",
+                  "border-top-right-radius": "0px",
+                  "border-bottom-left-radius": "0px",
+                  "border-bottom-right-radius": "0px",
+                  "border-style": "solid",
+                  "border-width": "1px",
+                  "border-color": "#d5d5d5",
+                  "marginTop": "20px",
+                  "padding": "0px",
+                  "width": "",
+                  "height": "",
+                  "margin": ""
+                },
+                "drag": false,
+                "builderMode": false
+              }
+            },
+            "partials": [
+              {
+                "component": {
+                  "type": "gt-button-ultimate",
+                  "props": {
+                    "id": "gt-header-button-home-logo-geeth-io",
+                    "variant": "clear"
+                  }
+                },
+                "partials": [
+                  {
+                    "component": {
+                      "type": "gt-img-ultimate",
+                      "props": {
+                        "id": "gt-img-ultimate-1-af0eef6f-b763-468e-8e50-5eeb9d2cb30d",
+                        "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/geeth_logo.png",
+                        "alt": "Placeholder image",
+                        "style": {
+                          "width": "100px",
+                          "height": "100px",
+                          "objectFit": "cover"
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "component": {
+                  "type": "gt-container-ultimate",
+                  "props": {
+                    "id": "gt-container-ultimate-1-309162c1-04e8-4920-8c45-2dfcea16f8cd",
+                    "style": {
+                      "minWidth": "100px",
+                      "padding": "30px"
+                    },
+                    "orientation": "horizontal",
+                    "gap": "m",
+                    "drag": false,
+                    "builderMode": false,
+                    "responsive": "true"
+                  }
+                },
+                "partials": [
+                  {
+                    "component": {
+                      "type": "gt-button-ultimate",
+                      "props": {
+                        "id": "gt-button-ultimate-one-59e6b2ff-3d97-4f9c-a294-478f635e6b2b",
+                        "color": "primary",
+                        "variant": "clear",
+                        "handleableEvents": ["click"],
+                        "drag": false,
+                        "builderMode": false
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-text-ultimate",
+                          "props": {
+                            "id": "gt-button-ultimate-text-one-60603572-3120-4d46-ad9e-3badb32ff9e8",
+                            "value": "Products",
+                            "size": "s"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "component": {
+                      "type": "gt-button-ultimate",
+                      "props": {
+                        "id": "gt-button-ultimate-one-2dc314c9-1b62-46e5-a8c2-4335168177d3",
+                        "color": "primary",
+                        "variant": "clear",
+                        "drag": false,
+                        "builderMode": false
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-text-ultimate",
+                          "props": {
+                            "id": "gt-button-ultimate-text-one-dd936bff-25eb-4a3c-8450-6fe153e2ab3f",
+                            "value": "About",
+                            "size": "s"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "component": {
+                      "type": "gt-button-ultimate",
+                      "props": {
+                        "id": "gt-button-ultimate-one-8bf92c73-e4ef-4d56-8616-3761476fd712",
+                        "color": "primary",
+                        "variant": "clear",
+                        "drag": false,
+                        "builderMode": false
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-text-ultimate",
+                          "props": {
+                            "id": "gt-button-ultimate-text-one-dc55eba2-8911-4211-927f-5c7b5cb31c17",
+                            "value": "Careers",
+                            "size": "s"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "component": {
+                  "type": "gt-button-ultimate",
+                  "props": {
+                    "id": "arrow-transaction-btn-85e98de3-2bff-499a-9b74-a73a79f0e5d0",
+                    "variant": "phil",
+                    "color": "primary",
+                    "orientation": "horizontal",
+                    "gap": "m",
+                    "style": {
+                      "marginTop": "30px"
+                    },
+                    "drag": false,
+                    "builderMode": false
+                  }
+                },
+                "partials": [
+                  {
+                    "component": {
+                      "type": "gt-text-ultimate",
+                      "props": {
+                        "id": "arrow-transaction-text-9e222da1-19cd-4e43-8b01-2dc7d2acd258",
+                        "value": "Contact us",
+                        "size": "s",
+                        "color": "light"
+                      }
+                    }
+                  },
+                  {
+                    "component": {
+                      "type": "gt-icon-ultimate",
+                      "props": {
+                        "name": "arrow-forward",
+                        "color": "light",
+                        "id": "component-df1cc083-75fc-4c31-8ab4-51fc4ff38642"
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "partials": [
+          {
+            "component": {
+              "type": "gt-footer-ultimate",
+              "props": {
+                "id": "gt-footer-ultimate-one-1773136226650-vdw7ipz5y",
+                "drag": false,
+                "orientation": "vertical",
+                "builderMode": false,
+                "style": {
+                  "marginTop":"60px"
+                },
+                "cssClass": ""
+              }
+            },
+            "partials": [
+              {
+                "component": {
+                  "type": "gt-container-ultimate",
+                  "props": {
+                    "id": "gt-container-ultimate-1-cd8fcbb9-b487-490e-a121-f1da82f02446",
+                    "style": {
+                      "minWidth": "100px",
+                      "backgroundColor": "#1591ea",
+                      "border-top-left-radius": "12px",
+                      "border-top-right-radius": "12px",
+                      "border-bottom-left-radius": "0px",
+                      "border-bottom-right-radius": "0px",
+                      "border-style": "none",
+                      "border-width": "1px",
+                      "border-color": "#d5d5d5"
+                    },
+                    "drag": false,
+                    "orientation": "horizontal",
+                    "gap": "l",
+                    "cssClass": "gt-container-fill-child gt-padding",
+                    "builderMode": false,
+                    "responsive": "true"
+                  }
+                },
+                "partials": [
+                  {
+                    "component": {
+                      "type": "gt-container-ultimate",
+                      "props": {
+                        "id": "gt-container-ultimate-1-60812014-55db-47df-a196-e2c55e4d2960",
+                        "style": {
+                          "minWidth": "100px"
+                        },
+                        "drag": false,
+                        "cssClass": "",
+                        "gap": "m",
+                        "builderMode": false,
+                        "orientation": "vertical"
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-container-ultimate",
+                          "props": {
+                            "id": "gt-container-ultimate-1-41052c95-f8c6-47f9-a391-181670317889",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "drag": false,
+                            "cssClass": "gt-align-center",
+                            "orientation": "horizontal",
+                            "gap": "s",
+                            "builderMode": false
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-7b4622aa-531b-40ed-8f62-7f0d383d7bad",
+                                "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/geeth_logo.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "50px",
+                                  "height": "50px",
+                                  "objectFit": "cover",
+                                  "backgroundColor": "#ffffff"
+                                },
+                                "cssClass": "gt-round-border-m"
+                              }
+                            }
+                          },
+                          {
+                            "component": {
+                              "type": "gt-title-ultimate",
+                              "props": {
+                                "id": "gt-title-ultimate-1-7c538101-ecb7-4a4e-869f-7ee065052abf",
+                                "value": "Geeth LLC",
+                                "size": "m",
+                                "color": "light"
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-container-ultimate",
+                          "props": {
+                            "id": "gt-container-ultimate-1-4c2e6b7d-cb62-4f32-8faa-563315ff86e9",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "drag": false,
+                            "orientation": "horizontal",
+                            "gap": "m",
+                            "builderMode": false
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-fab-ultimate",
+                              "props": {
+                                "id": "close-modal-fab-two-e8119125-6d13-4317-836f-dd6e7554749a",
+                                "variant": "clear",
+                                "size": "l",
+                                "color": "light",
+                                "style": {
+                                  "backgroundColor": "#ffffff"
+                                },
+                                "handleableEvents": ["click"],
+                                "drag": false,
+                                "builderMode": false
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-icon-ultimate",
+                                  "props": {
+                                    "name": "linkedin",
+                                    "size": "m",
+                                    "id": "component-4121b7f0-c8de-40a1-96ad-34e49b48fc65",
+                                    "color": "primary"
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-fab-ultimate",
+                              "props": {
+                                "id": "close-modal-fab-two-2ecf0639-40b9-4ae3-b27f-1e8a5cade44f",
+                                "variant": "clear",
+                                "size": "l",
+                                "style": {
+                                  "backgroundColor": "#ffffff"
+                                },
+                                "handleableEvents": ["click"],
+                                "drag": false,
+                                "builderMode": false
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-icon-ultimate",
+                                  "props": {
+                                    "name": "instagram",
+                                    "size": "m",
+                                    "id": "component-b31af569-7591-4fb3-bfb6-3d555948e583",
+                                    "color": "primary"
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-fab-ultimate",
+                              "props": {
+                                "id": "close-modal-fab-two-dbfc2601-9418-466c-ace6-c74d2aed31db",
+                                "variant": "clear",
+                                "size": "l",
+                                "style": {
+                                  "backgroundColor": "#ffffff"
+                                },
+                                "handleableEvents": ["click"],
+                                "drag": false,
+                                "builderMode": false
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-icon-ultimate",
+                                  "props": {
+                                    "name": "youtube",
+                                    "size": "m",
+                                    "id": "component-f19b5438-7e5a-4921-929d-244f8489a3bd",
+                                    "color": "primary"
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "component": {
+                      "type": "gt-container-ultimate",
+                      "props": {
+                        "id": "gt-container-ultimate-1-d2f1169a-23e6-41c7-a347-23aa87bd320a",
+                        "style": {
+                          "minWidth": "100px"
+                        },
+                        "drag": false,
+                        "gap": "s",
+                        "builderMode": false
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-button-ultimate",
+                          "props": {
+                            "id": "gt-button-ultimate-one-9539a4c3-5329-46c2-b26e-c4a8ef6d3138",
+                            "color": "light",
+                            "variant": "clear",
+                            "drag": false,
+                            "builderMode": false
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-button-ultimate-text-one-648af670-4c64-40eb-948b-07b35325d164",
+                                "value": "Product",
+                                "size": "s",
+                                "color": "light",
+                                "style": {
+                                  "fontSize": "20px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-button-ultimate",
+                          "props": {
+                            "id": "gt-button-ultimate-one-b083dd6d-7bbf-4f40-a13c-dc6b3e38f38c",
+                            "color": "light",
+                            "variant": "clear",
+                            "drag": false,
+                            "builderMode": false
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-button-ultimate-text-one-a57e433e-8246-47bf-b06b-04eafe4bea63",
+                                "value": "Features",
+                                "size": "s",
+                                "color": "light",
+                                "style": {
+                                  "fontSize": "20px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-button-ultimate",
+                          "props": {
+                            "id": "gt-button-ultimate-one-661b8019-528d-4455-8399-377d19c83cdf",
+                            "color": "light",
+                            "variant": "clear",
+                            "drag": false,
+                            "builderMode": false
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-button-ultimate-text-one-eb4201a9-732e-4946-9796-23fdca6b3f57",
+                                "value": "How it Works",
+                                "size": "s",
+                                "color": "light",
+                                "style": {
+                                  "fontSize": "20px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-button-ultimate",
+                          "props": {
+                            "id": "gt-button-ultimate-one-f76d7b43-94ee-4cf2-a2bb-0755f1b3085b",
+                            "color": "light",
+                            "variant": "clear",
+                            "drag": false,
+                            "builderMode": false
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-button-ultimate-text-one-3fb927bb-369d-4729-8810-1bde02833219",
+                                "value": "FAQ",
+                                "size": "s",
+                                "color": "light",
+                                "style": {
+                                  "fontSize": "20px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "component": {
+                      "type": "gt-container-ultimate",
+                      "props": {
+                        "id": "gt-container-ultimate-1-21ad695f-6401-4dd3-9ac1-459520459114",
+                        "style": {
+                          "minWidth": "100px"
+                        },
+                        "drag": false,
+                        "gap": "s",
+                        "cssClass": "",
+                        "builderMode": false
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-button-ultimate",
+                          "props": {
+                            "id": "gt-button-ultimate-one-8d5b7afe-966a-441f-9fed-dbf1cacb0719",
+                            "color": "light",
+                            "variant": "clear",
+                            "drag": false,
+                            "builderMode": false
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-button-ultimate-text-one-b0d60ba7-26f7-477f-96c1-f493d3470851",
+                                "value": "Academy",
+                                "size": "m",
+                                "color": "light",
+                                "style": {
+                                  "fontSize": "20px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-button-ultimate",
+                          "props": {
+                            "id": "gt-button-ultimate-one-296257d7-b5f5-4b06-80b4-2635dca07819",
+                            "color": "light",
+                            "variant": "clear",
+                            "size": "s",
+                            "drag": false,
+                            "builderMode": false
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-button-ultimate-text-one-297bd99b-c975-4130-a56c-4e298ec5e4da",
+                                "value": "Technical Guides",
+                                "size": "s",
+                                "color": "light",
+                                "style": {
+                                  "fontSize": "20px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-button-ultimate",
+                          "props": {
+                            "id": "gt-button-ultimate-one-aaf7e0c3-16bd-49c1-829f-574bea74923b",
+                            "color": "light",
+                            "variant": "clear",
+                            "drag": false,
+                            "builderMode": false
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-button-ultimate-text-one-5f990fdf-3c31-4b54-b7ad-5a03b1a34745",
+                                "value": "Blogs",
+                                "size": "s",
+                                "color": "light",
+                                "style": {
+                                  "fontSize": "20px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-button-ultimate",
+                          "props": {
+                            "id": "gt-button-ultimate-one-d92b8ffb-cc97-4a01-8863-cf7bb2223bcb",
+                            "color": "light",
+                            "variant": "clear",
+                            "drag": false,
+                            "builderMode": false
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-button-ultimate-text-one-69911e5d-14f5-4fe0-8db2-14e040376dcc",
+                                "value": "How to Build",
+                                "size": "s",
+                                "color": "light",
+                                "style": {
+                                  "fontSize": "20px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "component": {
+                      "type": "gt-container-ultimate",
+                      "props": {
+                        "id": "gt-container-ultimate-1-9abcc6b9-f47f-4093-8c62-f041d251e2e9",
+                        "style": {
+                          "minWidth": "100px"
+                        },
+                        "drag": false,
+                        "gap": "s",
+                        "cssClass": "",
+                        "builderMode": false
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-button-ultimate",
+                          "props": {
+                            "id": "gt-button-ultimate-one-f59a2065-dcd9-4c18-b368-478c32d3f6b5",
+                            "color": "light",
+                            "variant": "clear",
+                            "drag": false,
+                            "builderMode": false
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-button-ultimate-text-one-9114dbf9-6790-48bf-bcb1-1cfc50a4f080",
+                                "value": "Contact Us",
+                                "size": "s",
+                                "color": "light",
+                                "style": {
+                                  "fontSize": "20px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-button-ultimate",
+                          "props": {
+                            "id": "gt-button-ultimate-one-18cfe629-9924-4aaa-a97c-b44d38f38d92",
+                            "color": "light",
+                            "variant": "clear",
+                            "drag": false,
+                            "builderMode": false
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-button-ultimate-text-one-55e26acc-fd17-474f-b87c-59d8b322c9fa",
+                                "value": "Terms",
+                                "size": "s",
+                                "color": "light",
+                                "style": {
+                                  "fontSize": "20px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-button-ultimate",
+                          "props": {
+                            "id": "gt-button-ultimate-one-937caf18-72bf-4ba4-a9a7-c7574a2b1338",
+                            "color": "light",
+                            "variant": "clear",
+                            "drag": false,
+                            "builderMode": false
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-button-ultimate-text-one-482e7b1f-2eb4-47a8-ab88-5db052f4a59a",
+                                "value": "Privacy",
+                                "size": "s",
+                                "color": "light",
+                                "style": {
+                                  "fontSize": "20px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "component": {
+                  "type": "gt-container-ultimate",
+                  "props": {
+                    "id": "gt-container-ultimate-1-6facfebd-4dc2-4725-8ae8-a36af413c7a1",
+                    "style": {
+                      "minWidth": "100px",
+                      "backgroundColor": "#1591ea",
+                      "paddingTop": "1px",
+                      "border-top-left-radius": "0px",
+                      "border-top-right-radius": "0px",
+                      "border-bottom-left-radius": "12px",
+                      "border-bottom-right-radius": "12px",
+                      "border-style": "none",
+                      "border-width": "1px",
+                      "border-color": "#d5d5d5"
+                    },
+                    "drag": false,
+                    "cssClass": "gt-align-center gt-padding",
+                    "builderMode": false,
+                    "responsive": "true"
+                  }
+                },
+                "partials": [
+                  {
+                    "component": {
+                      "type": "gt-text-ultimate",
+                      "props": {
+                        "id": "gt-text-ultimate-2-1-09bde35a-4188-444e-981e-f4b9b4d15d48",
+                        "value": "© GEETH LLC All Rights Reserved.",
+                        "size": "m",
+                        "color": "success",
+                        "style": {
+                          "fontSize": "16px",
+                          "color": "#d3d3d3"
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "name": "",
+      "description": "",
+      "when": {
+        "ref": {
+          "id": "gt-button-ultimate-one-59e6b2ff-3d97-4f9c-a294-478f635e6b2b",
+          "accessor": ""
+        }
+      },
+      "on": {
+        "events": [
+          {
+            "type": "click"
+          }
+        ],
+        "directives": []
+      },
+      "then": {
+        "effect": [
+          {
+            "type": "navigate",
+            "props": {
+              "to": "/dashboard"
+            }
+          }
+        ],
+        "run": []
+      }
+    },
+    {
+      "name": "",
+      "description": "",
+      "when": {
+        "ref": {
+          "id": "close-modal-fab-two-e8119125-6d13-4317-836f-dd6e7554749a",
+          "accessor": ""
+        }
+      },
+      "on": {
+        "events": [
+          {
+            "type": "click"
+          }
+        ],
+        "directives": []
+      },
+      "then": {
+        "effect": [
+          {
+            "type": "navigate",
+            "props": {
+              "to": "https://www.linkedin.com/company/geeth"
+            }
+          }
+        ],
+        "run": []
+      }
+    },
+    {
+      "name": "",
+      "description": "",
+      "when": {
+        "ref": {
+          "id": "close-modal-fab-two-2ecf0639-40b9-4ae3-b27f-1e8a5cade44f",
+          "accessor": ""
+        }
+      },
+      "on": {
+        "events": [
+          {
+            "type": "click"
+          }
+        ],
+        "directives": []
+      },
+      "then": {
+        "effect": [
+          {
+            "type": "navigate",
+            "props": {
+              "to": "https://www.instagram.com/geethllc?igsh=MWhxZXNyaWdjMzZoaw=="
+            }
+          }
+        ],
+        "run": []
+      }
+    },
+    {
+      "name": "",
+      "description": "",
+      "when": {
+        "ref": {
+          "id": "close-modal-fab-two-dbfc2601-9418-466c-ace6-c74d2aed31db",
+          "accessor": ""
+        }
+      },
+      "on": {
+        "events": [
+          {
+            "type": "click"
+          }
+        ],
+        "directives": []
+      },
+      "then": {
+        "effect": [
+          {
+            "type": "navigate",
+            "props": {
+              "to": "https://youtube.com/@gt-geeth?si=0UjxS_yBbGZsRkKv"
+            }
+          }
+        ],
+        "run": []
+      }
+    },
+    {
+      "name": "",
+      "description": "",
+      "when": {
+        "ref": {
+          "id": "gt-button-ultimate-one-8bf92c73-e4ef-4d56-8616-3761476fd712",
+          "accessor": ""
+        }
+      },
+      "on": {
+        "events": [
+          {
+            "type": "click"
+          }
+        ],
+        "directives": []
+      },
+      "then": {
+        "effect": [
+          {
+            "type": "navigate",
+            "props": {
+              "to": "/careers"
+            }
+          }
+        ],
+        "run": []
+      }
+    },
+    {
+      "name": "",
+      "description": "",
+      "when": {
+        "ref": {
+          "id": "gt-header-button-home-logo-geeth-io",
+          "accessor": ""
+        }
+      },
+      "on": {
+        "events": [
+          {
+            "type": "click"
+          }
+        ],
+        "directives": []
+      },
+      "then": {
+        "effect": [
+          {
+            "type": "navigate",
+            "props": {
+              "to": "/"
+            }
+          }
+        ],
+        "run": []
+      }
+    },
+     {
+      "name": "",
+      "description": "",
+      "when": {
+        "ref": {
+          "id": "arrow-transaction-btn-85e98de3-2bff-499a-9b74-a73a79f0e5d0",
+          "accessor": ""
+        }
+      },
+      "on": {
+        "events": [
+          {
+            "type": "click"
+          }
+        ],
+        "directives": []
+      },
+      "then": {
+        "effect": [
+          {
+            "type": "navigate",
+            "props": {
+              "to": "/contact"
+            }
+          }
+        ],
+        "run": []
+      }
+    }
+  ]
+}

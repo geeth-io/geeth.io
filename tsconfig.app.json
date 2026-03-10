@@ -6,11 +6,19 @@
     "outDir": "./out-tsc/app",
     "types": [
       "node"
-    ]
+    ],
+    "paths": {
+      "@geeth.io/mini": ["../lib/lib.geeth.io-ui-mini/dist/mini"],
+      "@geeth.io/mini/*": ["../lib/lib.geeth.io-ui-mini/dist/mini/*"],
+      "@geeth.io/pro": ["../lib/lib.geeth.io-ui-pro/dist/pro"],
+      "@geeth.io/pro/*": ["../lib/lib.geeth.io-ui-pro/dist/pro/*"],
+      "@geeth.io/ultimate": ["../lib/lib.geeth.io-ui-ultimate/dist/ultimate"],
+      "@geeth.io/ultimate/*": ["../lib/lib.geeth.io-ui-ultimate/dist/ultimate/*"],
+    }
   },
   "include": [
     "src/**/*.ts"
-  ],
+, "lib/types/gt-base-layout-type/gt-base-layout.type.ts", "src/app/labs/api-builder"  ],
   "exclude": [
     "src/**/*.spec.ts"
   ]
