@@ -10,147 +10,156 @@
                 "id": "gt-container-ultimate-1-1772730715669-jsq9shwox-99a8a987-7803-462b-8b25-562166a17561-91d25c5c-dab1-4aea-996c-19436bf0e60c",
                 "style": {
                   "minWidth": "100px",
-                  "padding": "20px",
                   "paddingTop": "100px"
                 },
-                "cssClass": "gt-align-center gt-text-center",
+                "orientation": "horizontal",
+                "cssClass": "gt-align-center gt-text-center gt-container-fill-child gt-justify-evenly",
                 "drag": false,
-                "builderMode": false
+                "builderMode": false,
+                "responsive":true
               }
             },
             "partials": [
               {
                 "component": {
-                  "type": "gt-text-ultimate",
-                  "props": {
-                    "id": "gt-text-ultimate-2-1-bf766572-17ab-49cb-b179-0bbbe1831fd4",
-                    "value": "Turn Ideas Into Full Stack Apps",
-                    "size": "l",
-                    "style": {
-                      "marginTop": "40px",
-                      "width": "100%",
-                      "textTransform": "none",
-                      "fontWeight": "500",
-                      "fontSize": "60px"
-                    },
-                    "cssClass": "gt-text-italic"
-                  }
-                }
-              },
-              {
-                "component": {
-                  "type": "gt-text-ultimate",
-                  "props": {
-                    "id": "gt-text-ultimate-2-1-ff702ae8-e802-404b-8fdf-c5febf9897dd",
-                    "value": "Visually",
-                    "size": "l",
-                    "cssClass": "gt-text-italic",
-                    "style": {
-                      "fontFamily": "Montserrat",
-                      "backgroundColor": "#ffffff"
-                    }
-                  }
-                }
-              },
-              {
-                "component": {
-                  "type": "gt-text-ultimate",
-                  "props": {
-                    "id": "gt-text-ultimate-2-1-67129346-345b-44b4-9587-5a62dd43b48f",
-                    "value": "Drag components. Connect logic. Generate frontend, backend, and database with AI.",
-                    "size": "s",
-                    "style": {
-                      "paddingTop": "10px",
-                      "paddingRight": "0px",
-                      "paddingBottom": "0px",
-                      "paddingLeft": "0px",
-                      "marginTop": "22px",
-                      "marginRight": "0px",
-                      "marginBottom": "0px",
-                      "marginLeft": "0px",
-                      "padding": "0px"
-                    }
-                  }
-                }
-              },
-              {
-                "component": {
-                  "type": "gt-text-ultimate",
-                  "props": {
-                    "id": "gt-text-ultimate-2-1-cf16a686-7f6c-4d39-b638-a1e3c20002ca",
-                    "value": "Build production ready apps without the usual setup and complexity.",
-                    "size": "s"
-                  }
-                }
-              },
-              {
-                "component": {
-                  "type": "gt-button-ultimate",
-                  "props": {
-                    "id": "gt-button-ultimate-one-1772733053421-4x0qld2cu-0a0bae8a-ecad-4fa9-828f-d5fab29c43f1-12ee0784-ff0e-4636-b38c-44c3622bf855",
-                    "color": "primary",
-                    "variant": "flat",
-                    "style": {
-                      "marginTop": "40px",
-                      "padding": "16px",
-                      "paddingLeft": "40px",
-                      "paddingRight": "40px"
-                    },
-                    "drag": false,
-                    "builderMode": false
-                  }
+                  "type": "gt-container-ultimate",
+                  "props": {}
                 },
                 "partials": [
                   {
                     "component": {
                       "type": "gt-text-ultimate",
                       "props": {
-                        "id": "gt-button-ultimate-text-one-1772733053421-t8o6xl7j8-947c5774-eb8c-4c51-ace3-e0b17ca5a9e0",
-                        "value": "Build Your App",
-                        "size": "s"
+                        "id": "gt-text-ultimate-2-1-bf766572-17ab-49cb-b179-0bbbe1831fd4",
+                        "value": "Turn Ideas Into Full Stack Apps",
+                        "size": "l",
+                        "style": {
+                          "marginTop": "40px",
+                          "width": "100%",
+                          "textTransform": "none",
+                          "fontWeight": "500",
+                          "fontSize": "60px"
+                        },
+                        "cssClass": "gt-text-italic"
                       }
                     }
-                  }
-                ]
-              },
-              {
-                "component": {
-                  "type": "gt-button-ultimate",
-                  "props": {
-                    "id": "arrow-transaction-btn-26c29af8-e359-41e6-897c-4924a12ecafa",
-                    "variant": "outline",
-                    "color": "primary",
-                    "orientation": "horizontal",
-                    "gap": "m",
-                    "style": {
-                      "marginTop": "15px",
-                      "paddingLeft": "40px",
-                      "paddingRight": "40px"
-                    },
-                    "drag": false,
-                    "builderMode": false
-                  }
-                },
-                "partials": [
+                  },
                   {
                     "component": {
                       "type": "gt-text-ultimate",
                       "props": {
-                        "id": "arrow-transaction-text-4d2e41f7-1427-4f41-9ece-94fb7688fb4b",
-                        "value": "See How it Works",
+                        "id": "gt-text-ultimate-2-1-ff702ae8-e802-404b-8fdf-c5febf9897dd",
+                        "value": "Visually",
+                        "size": "l",
+                        "cssClass": "gt-text-italic",
+                        "style": {
+                          "fontFamily": "Montserrat",
+                          "backgroundColor": "#ffffff"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "component": {
+                      "type": "gt-text-ultimate",
+                      "props": {
+                        "id": "gt-text-ultimate-2-1-67129346-345b-44b4-9587-5a62dd43b48f",
+                        "value": "Drag components. Connect logic. Generate frontend, backend, and database with AI.",
+                        "size": "s",
+                        "style": {
+                          "paddingTop": "10px",
+                          "paddingRight": "0px",
+                          "paddingBottom": "0px",
+                          "paddingLeft": "0px",
+                          "marginTop": "22px",
+                          "marginRight": "0px",
+                          "marginBottom": "0px",
+                          "marginLeft": "0px",
+                          "padding": "0px"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "component": {
+                      "type": "gt-text-ultimate",
+                      "props": {
+                        "id": "gt-text-ultimate-2-1-cf16a686-7f6c-4d39-b638-a1e3c20002ca",
+                        "value": "Build production ready apps without the usual setup and complexity.",
                         "size": "s"
                       }
                     }
                   },
                   {
                     "component": {
-                      "type": "gt-icon-ultimate",
+                      "type": "gt-button-ultimate",
                       "props": {
-                        "name": "arrow-forward",
+                        "id": "gt-button-ultimate-one-1772733053421-4x0qld2cu-0a0bae8a-ecad-4fa9-828f-d5fab29c43f1-12ee0784-ff0e-4636-b38c-44c3622bf855",
                         "color": "primary",
-                        "id": "component-72395fbf-c086-4023-b17f-c8adb902f3f2"
+                        "variant": "flat",
+                        "style": {
+                          "marginTop": "40px",
+                          "padding": "16px",
+                          "paddingLeft": "40px",
+                          "paddingRight": "40px"
+                        },
+                        "drag": false,
+                        "builderMode": false
                       }
-                    }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-text-ultimate",
+                          "props": {
+                            "id": "gt-button-ultimate-text-one-1772733053421-t8o6xl7j8-947c5774-eb8c-4c51-ace3-e0b17ca5a9e0",
+                            "value": "Build Your App",
+                            "size": "s"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "component": {
+                      "type": "gt-button-ultimate",
+                      "props": {
+                        "id": "arrow-transaction-btn-26c29af8-e359-41e6-897c-4924a12ecafa",
+                        "variant": "outline",
+                        "color": "primary",
+                        "orientation": "horizontal",
+                        "gap": "m",
+                        "style": {
+                          "marginTop": "15px",
+                          "paddingLeft": "40px",
+                          "paddingRight": "40px"
+                        },
+                        "drag": false,
+                        "builderMode": false
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-text-ultimate",
+                          "props": {
+                            "id": "arrow-transaction-text-4d2e41f7-1427-4f41-9ece-94fb7688fb4b",
+                            "value": "See How it Works",
+                            "size": "s"
+                          }
+                        }
+                      },
+                      {
+                        "component": {
+                          "type": "gt-icon-ultimate",
+                          "props": {
+                            "name": "arrow-forward",
+                            "color": "primary",
+                            "id": "component-72395fbf-c086-4023-b17f-c8adb902f3f2"
+                          }
+                        }
+                      }
+                    ]
                   }
                 ]
               },
@@ -162,10 +171,10 @@
                     "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/mock-hero.png",
                     "alt": "Placeholder image",
                     "style": {
-                      "width": "80%",
+                      "width": "100%",
                       "height": "100%",
                       "objectFit": "cover",
-                      "display":"inline"
+                      "display": "inline"
                     },
                     "cssClass": ""
                   }
@@ -770,7 +779,7 @@
                     "id": "gt-title-ultimate-1-31cc5fac-53d1-4f97-9c83-7ccf4315ca35",
                     "value": "Testimonials",
                     "size": "l",
-                      "style": {
+                    "style": {
                       "color": "#2aa0ea",
                       "fontWeight": "700"
                     }
@@ -1353,7 +1362,7 @@
                     "id": "gt-title-ultimate-1-5a0ec0c3-f959-45ec-b8c2-8af54f870b27",
                     "value": "Frequently Asked Questions",
                     "size": "l",
-                      "style": {
+                    "style": {
                       "color": "#2aa0ea",
                       "fontWeight": "700"
                     },

@@ -12,21 +12,14 @@
                 "cssClass": "gt-align-center gt-padding fixed",
                 "style": {
                   "backgroundColor": "#ffffff",
-                  "border-top-left-radius": "0px",
-                  "border-top-right-radius": "0px",
-                  "border-bottom-left-radius": "0px",
-                  "border-bottom-right-radius": "0px",
                   "border-style": "solid",
                   "border-width": "1px",
                   "border-color": "#d5d5d5",
-                  "marginTop": "20px",
-                  "padding": "0px",
-                  "width": "",
-                  "height": "",
-                  "margin": ""
+                  "padding": "0px"
                 },
                 "drag": false,
-                "builderMode": false
+                "builderMode": false,
+                "size":"s"
               }
             },
             "partials": [
