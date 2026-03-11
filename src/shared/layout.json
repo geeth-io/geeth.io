@@ -19,7 +19,7 @@
                 },
                 "drag": false,
                 "builderMode": false,
-                "size":"s"
+                "size": "s"
               }
             },
             "partials": [
@@ -196,7 +196,7 @@
                 "orientation": "vertical",
                 "builderMode": false,
                 "style": {
-                  "marginTop":"60px"
+                  "marginTop": "60px"
                 },
                 "cssClass": ""
               }
@@ -979,7 +979,7 @@
         "run": []
       }
     },
-     {
+    {
       "name": "",
       "description": "",
       "when": {
@@ -1002,6 +1002,35 @@
             "type": "navigate",
             "props": {
               "to": "/contact"
+            }
+          }
+        ],
+        "run": []
+      }
+    },
+    {
+      "name": "",
+      "description": "",
+      "when": {
+        "ref": {
+          "id": "gt-button-ultimate-one-2dc314c9-1b62-46e5-a8c2-4335168177d3",
+          "accessor": ""
+        }
+      },
+      "on": {
+        "events": [
+          {
+            "type": "click"
+          }
+        ],
+        "directives": []
+      },
+      "then": {
+        "effect": [
+          {
+            "type": "navigate",
+            "props": {
+              "to": "/about-us"
             }
           }
         ],

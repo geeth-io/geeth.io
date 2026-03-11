@@ -16,7 +16,7 @@
                 "cssClass": "gt-align-center gt-text-center gt-container-fill-child gt-justify-evenly",
                 "drag": false,
                 "builderMode": false,
-                "responsive":true
+                "responsive": true
               }
             },
             "partials": [
@@ -1423,9 +1423,7 @@
                             "style": {
                               "fontWeight": "300",
                               "fontSize": "20px"
-                            },
-                            "drag": false,
-                            "builderMode": false
+                            }
                           }
                         }
                       }
@@ -1514,9 +1512,7 @@
                             "style": {
                               "fontWeight": "100",
                               "fontSize": "20px"
-                            },
-                            "drag": false,
-                            "builderMode": false
+                            }
                           }
                         }
                       }
@@ -1562,9 +1558,7 @@
                             "style": {
                               "fontWeight": "100",
                               "fontSize": "20px"
-                            },
-                            "drag": false,
-                            "builderMode": false
+                            }
                           }
                         }
                       }
@@ -1610,9 +1604,7 @@
                             "style": {
                               "fontWeight": "100",
                               "fontSize": "20px"
-                            },
-                            "drag": false,
-                            "builderMode": false
+                            }
                           }
                         }
                       }
@@ -1658,9 +1650,7 @@
                             "style": {
                               "fontWeight": "100",
                               "fontSize": "20px"
-                            },
-                            "drag": false,
-                            "builderMode": false
+                            }
                           }
                         }
                       }
