@@ -430,12 +430,16 @@
                               "type": "gt-text-ultimate",
                               "props": {
                                 "id": "gt-button-ultimate-text-one-648af670-4c64-40eb-948b-07b35325d164",
-                                "value": "Product",
+                                "value": "Products",
                                 "size": "s",
                                 "color": "light",
                                 "style": {
-                                  "fontSize": "20px"
-                                }
+                                  "fontSize": "20px",
+                                  "fontWeight": "600",
+                                  "border-bottom": "1px solid #ffffff"
+                                },
+                                "drag": false,
+                                "builderMode": false
                               }
                             }
                           }
@@ -458,12 +462,14 @@
                               "type": "gt-text-ultimate",
                               "props": {
                                 "id": "gt-button-ultimate-text-one-a57e433e-8246-47bf-b06b-04eafe4bea63",
-                                "value": "Features",
+                                "value": "Finance",
                                 "size": "s",
                                 "color": "light",
                                 "style": {
                                   "fontSize": "20px"
-                                }
+                                },
+                                "drag": false,
+                                "builderMode": false
                               }
                             }
                           }
@@ -486,12 +492,14 @@
                               "type": "gt-text-ultimate",
                               "props": {
                                 "id": "gt-button-ultimate-text-one-eb4201a9-732e-4946-9796-23fdca6b3f57",
-                                "value": "How it Works",
+                                "value": "Geeth.io",
                                 "size": "s",
                                 "color": "light",
                                 "style": {
                                   "fontSize": "20px"
-                                }
+                                },
+                                "drag": false,
+                                "builderMode": false
                               }
                             }
                           }
@@ -514,7 +522,35 @@
                               "type": "gt-text-ultimate",
                               "props": {
                                 "id": "gt-button-ultimate-text-one-3fb927bb-369d-4729-8810-1bde02833219",
-                                "value": "FAQ",
+                                "value": "Devops Tool",
+                                "size": "s",
+                                "color": "light",
+                                "style": {
+                                  "fontSize": "20px"
+                                },
+                                "drag": false,
+                                "builderMode": false
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-button-ultimate",
+                          "props": {
+                            "id": "gt-button-ultimate-one-f0c49928-d584-46fb-85d5-b6169993c67e",
+                            "color": "light",
+                            "variant": "clear"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-button-ultimate-text-one-20ebf159-45d5-4ae4-9a15-908c7d65509a",
+                                "value": "ERP",
                                 "size": "s",
                                 "color": "light",
                                 "style": {
@@ -559,12 +595,16 @@
                               "type": "gt-text-ultimate",
                               "props": {
                                 "id": "gt-button-ultimate-text-one-b0d60ba7-26f7-477f-96c1-f493d3470851",
-                                "value": "Academy",
+                                "value": "Resources",
                                 "size": "m",
                                 "color": "light",
                                 "style": {
-                                  "fontSize": "20px"
-                                }
+                                  "fontSize": "20px",
+                                  "fontWeight": "600",
+                                  "border-bottom": "1px solid #ffffff"
+                                },
+                                "drag": false,
+                                "builderMode": false
                               }
                             }
                           }
@@ -588,12 +628,14 @@
                               "type": "gt-text-ultimate",
                               "props": {
                                 "id": "gt-button-ultimate-text-one-297bd99b-c975-4130-a56c-4e298ec5e4da",
-                                "value": "Technical Guides",
+                                "value": "Documentation",
                                 "size": "s",
                                 "color": "light",
                                 "style": {
                                   "fontSize": "20px"
-                                }
+                                },
+                                "drag": false,
+                                "builderMode": false
                               }
                             }
                           }
@@ -621,7 +663,9 @@
                                 "color": "light",
                                 "style": {
                                   "fontSize": "20px"
-                                }
+                                },
+                                "drag": false,
+                                "builderMode": false
                               }
                             }
                           }
@@ -644,12 +688,14 @@
                               "type": "gt-text-ultimate",
                               "props": {
                                 "id": "gt-button-ultimate-text-one-69911e5d-14f5-4fe0-8db2-14e040376dcc",
-                                "value": "How to Build",
+                                "value": "API Docs",
                                 "size": "s",
                                 "color": "light",
                                 "style": {
                                   "fontSize": "20px"
-                                }
+                                },
+                                "drag": false,
+                                "builderMode": false
                               }
                             }
                           }
@@ -689,12 +735,16 @@
                               "type": "gt-text-ultimate",
                               "props": {
                                 "id": "gt-button-ultimate-text-one-9114dbf9-6790-48bf-bcb1-1cfc50a4f080",
-                                "value": "Contact Us",
+                                "value": "Company",
                                 "size": "s",
                                 "color": "light",
                                 "style": {
-                                  "fontSize": "20px"
-                                }
+                                  "fontSize": "20px",
+                                  "fontWeight": "600",
+                                  "border-bottom": "1px solid #ffffff"
+                                },
+                                "drag": false,
+                                "builderMode": false
                               }
                             }
                           }
@@ -717,12 +767,14 @@
                               "type": "gt-text-ultimate",
                               "props": {
                                 "id": "gt-button-ultimate-text-one-55e26acc-fd17-474f-b87c-59d8b322c9fa",
-                                "value": "Terms",
+                                "value": "About us",
                                 "size": "s",
                                 "color": "light",
                                 "style": {
                                   "fontSize": "20px"
-                                }
+                                },
+                                "drag": false,
+                                "builderMode": false
                               }
                             }
                           }
@@ -745,7 +797,35 @@
                               "type": "gt-text-ultimate",
                               "props": {
                                 "id": "gt-button-ultimate-text-one-482e7b1f-2eb4-47a8-ab88-5db052f4a59a",
-                                "value": "Privacy",
+                                "value": "Contact",
+                                "size": "s",
+                                "color": "light",
+                                "style": {
+                                  "fontSize": "20px"
+                                },
+                                "drag": false,
+                                "builderMode": false
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-button-ultimate",
+                          "props": {
+                            "id": "gt-button-ultimate-one-d2b752dc-b8e0-4284-9fd4-63f3a069af9a",
+                            "color": "light",
+                            "variant": "clear"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-button-ultimate-text-one-655d9d01-928a-42ca-bf77-4f602ed23e56",
+                                "value": "Careers",
                                 "size": "s",
                                 "color": "light",
                                 "style": {
