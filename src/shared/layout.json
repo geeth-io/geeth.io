@@ -8,14 +8,15 @@
               "type": "gt-header-mobile-ultimate",
               "props": {
                 "id": "gt-header-mobile-ultimate-one-1772809502503-dip8w4p2p",
-                "spread": "true",
+                "spread": "false",
                 "cssClass": "gt-align-center gt-padding fixed",
                 "style": {
-                  "backgroundColor": "#ffffff",
+                  "backgroundColor": "rgba(255, 255, 255, 0.5)",
+                  "backdropFilter":"blur(25px)",
                   "border-style": "solid",
                   "border-width": "1px",
                   "border-color": "#d5d5d5",
-                  "padding": "0px"
+                  "height":"100px"
                 },
                 "drag": false,
                 "builderMode": false,
@@ -28,7 +29,8 @@
                   "type": "gt-button-ultimate",
                   "props": {
                     "id": "gt-header-button-home-logo-geeth-io",
-                    "variant": "clear"
+                    "variant": "clear",
+                    "size":"s"
                   }
                 },
                 "partials": [
@@ -40,8 +42,8 @@
                         "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/geeth_logo.png",
                         "alt": "Placeholder image",
                         "style": {
-                          "width": "100px",
-                          "height": "100px",
+                          "width": "80px",
+                          "height": "80px",
                           "objectFit": "cover"
                         }
                       }
@@ -151,7 +153,8 @@
                     "orientation": "horizontal",
                     "gap": "m",
                     "style": {
-                      "marginTop": "30px"
+                      "marginTop": "30px",
+                      "marginRight":"15px"
                     },
                     "drag": false,
                     "builderMode": false
