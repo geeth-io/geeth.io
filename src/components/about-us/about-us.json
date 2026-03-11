@@ -682,30 +682,10 @@
             ]
           },
           {
-            "component":{
-              "type":"gt-container-ultimate",
-              "props":{
-                "cssClass":"gt-padding-l"
-              }
-            },
-            "partials":[
-               {
             "component": {
               "type": "gt-container-ultimate",
               "props": {
-                "id": "gt-container-ultimate-1-261607b2-805a-4b7b-9086-1a632048caff",
-                "style": {
-                  "minWidth": "100px",
-                  "border-radius":"25px",
-                  "border-style": "solid",
-                  "border-width": "1px",
-                  "border-color": "#ffffff",
-                  "backgroundColor": "#f3f8ff"
-                },
-                "drag": false,
-                "gap": "m",
-                "cssClass": "gt-padding-l",
-                "responsive": "true"
+                "cssClass": "gt-padding-l"
               }
             },
             "partials": [
@@ -713,271 +693,59 @@
                 "component": {
                   "type": "gt-container-ultimate",
                   "props": {
-                    "id": "gt-container-ultimate-1-9a1d4aa1-bb5a-4b53-b8e2-0e7e93d28aaa",
+                    "id": "gt-container-ultimate-1-261607b2-805a-4b7b-9086-1a632048caff",
                     "style": {
-                      "minWidth": "100px"
-                    },
-                    "drag": false,
-                    "gap": "s",
-                    "cssClass": "gt-padding-m gt-text-center",
-                    "responsive": "true"
-                  }
-                },
-                "partials": [
-                  {
-                    "component": {
-                      "type": "gt-text-ultimate",
-                      "props": {
-                        "id": "gt-text-ultimate-3-d4c83cfd-6d68-4ef9-9070-f397a216eb3c",
-                        "value": "OUR CLIENTS",
-                        "size": "l",
-                        "style": {
-                          "color": "#1a3d6d"
-                        }
-                      }
-                    }
-                  },
-                  {
-                    "component": {
-                      "type": "gt-text-ultimate",
-                      "props": {
-                        "id": "gt-text-ultimate-2-246ddfb4-7909-441c-a443-24c984390848",
-                        "value": "(  Tier 1  and  Tier 2  )",
-                        "size": "m",
-                        "style": {
-                          "color": "#1a3d6d"
-                        }
-                      }
-                    }
-                  }
-                ]
-              },
-              {
-                "component": {
-                  "type": "gt-container-ultimate",
-                  "props": {
-                    "id": "gt-container-ultimate-1-a87606c8-5f75-42f9-8d5f-cab20e7f398b",
-                    "style": {
-                      "minWidth": "100px"
+                      "minWidth": "100px",
+                      "border-radius": "25px",
+                      "border-style": "solid",
+                      "border-width": "1px",
+                      "border-color": "#ffffff",
+                      "backgroundColor": "#f3f8ff"
                     },
                     "drag": false,
                     "gap": "m",
-                    "cssClass": "gt-padding-l gt-container-fill-child",
-                    "orientation": "horizontal",
+                    "cssClass": "gt-padding-l",
                     "responsive": "true"
                   }
                 },
                 "partials": [
                   {
                     "component": {
-                      "type": "gt-card-ultimate",
+                      "type": "gt-container-ultimate",
                       "props": {
-                        "id": "gt-card-ultimate-1-c58e931a-b4bc-4b19-adef-053de0941188",
+                        "id": "gt-container-ultimate-1-9a1d4aa1-bb5a-4b53-b8e2-0e7e93d28aaa",
                         "style": {
                           "minWidth": "100px"
                         },
-                        "builderMode": false,
                         "drag": false,
-                        "cssClass": "gt-padding-s"
-                      }
-                    },
-                    "partials": [
-                      {
-                        "component": {
-                          "type": "gt-img-ultimate",
-                          "props": {
-                            "id": "gt-img-ultimate-1-0128aa90-9503-446c-8e41-e112fa3b448b",
-                            "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+162244.png",
-                            "alt": "Placeholder image",
-                            "style": {
-                              "width": "100%",
-                              "height": "100%",
-                              "objectFit": "cover",
-                              "color": "#ffffff",
-                              "border-top-left-radius": "15px",
-                              "border-top-right-radius": "15px",
-                              "border-bottom-left-radius": "15px",
-                              "border-bottom-right-radius": "15px",
-                              "border-style": "solid",
-                              "border-width": "1px",
-                              "border-color": "#d5d5d5"
-                            }
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "component": {
-                      "type": "gt-card-ultimate",
-                      "props": {
-                        "id": "gt-card-ultimate-1-2482a6a7-79ee-43dc-94bd-2d3e4c94182d",
-                        "style": {
-                          "minWidth": "100px",
-                          "border-top-left-radius": "15px",
-                          "border-top-right-radius": "15px",
-                          "border-bottom-left-radius": "15px",
-                          "border-bottom-right-radius": "15px",
-                          "border-style": "solid",
-                          "border-width": "1px",
-                          "border-color": "#ffffff"
-                        },
-                        "builderMode": false,
-                        "drag": false,
-                        "cssClass": "gt-padding-s"
-                      }
-                    },
-                    "partials": [
-                      {
-                        "component": {
-                          "type": "gt-img-ultimate",
-                          "props": {
-                            "id": "gt-img-ultimate-1-d27ab21c-5aad-4c1e-a5ef-d1782e6db43d",
-                            "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+163441.png",
-                            "alt": "Placeholder image",
-                            "style": {
-                              "width": "100%",
-                              "height": "100%",
-                              "objectFit": "cover",
-                              "border-top-left-radius": "15px",
-                              "border-top-right-radius": "15px",
-                              "border-bottom-left-radius": "15px",
-                              "border-bottom-right-radius": "15px",
-                              "border-style": "solid",
-                              "border-width": "1px",
-                              "border-color": "#d5d5d5"
-                            }
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "component": {
-                      "type": "gt-card-ultimate",
-                      "props": {
-                        "id": "gt-card-ultimate-1-da850d18-74ae-4b8d-a15d-db9fc7638329",
-                        "style": {
-                          "minWidth": "100px"
-                        },
-                        "builderMode": false,
-                        "drag": false,
-                        "cssClass": "gt-padding-s"
-                      }
-                    },
-                    "partials": [
-                      {
-                        "component": {
-                          "type": "gt-img-ultimate",
-                          "props": {
-                            "id": "gt-img-ultimate-1-323add34-39d2-44cc-b84b-fe1faac9086a",
-                            "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+163505.png",
-                            "alt": "Placeholder image",
-                            "style": {
-                              "width": "100%",
-                              "height": "100%",
-                              "objectFit": "cover",
-                              "border-top-left-radius": "15px",
-                              "border-top-right-radius": "15px",
-                              "border-bottom-left-radius": "15px",
-                              "border-bottom-right-radius": "15px",
-                              "border-style": "solid",
-                              "border-width": "1px",
-                              "border-color": "#d5d5d5"
-                            }
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "component": {
-                      "type": "gt-card-ultimate",
-                      "props": {
-                        "id": "gt-card-ultimate-1-2001253d-a563-4acf-9c7c-d0e233ece276",
-                        "style": {
-                          "minWidth": "100px"
-                        },
-                        "builderMode": false,
-                        "drag": false,
-                        "cssClass": "gt-padding-s"
-                      }
-                    },
-                    "partials": [
-                      {
-                        "component": {
-                          "type": "gt-img-ultimate",
-                          "props": {
-                            "id": "gt-img-ultimate-1-52dbffcb-3636-4d91-857b-d3f7564f0d81",
-                            "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+163523.png",
-                            "alt": "Placeholder image",
-                            "style": {
-                              "width": "100%",
-                              "height": "100%",
-                              "objectFit": "cover",
-                              "border-top-left-radius": "15px",
-                              "border-top-right-radius": "15px",
-                              "border-bottom-left-radius": "15px",
-                              "border-bottom-right-radius": "15px",
-                              "border-style": "solid",
-                              "border-width": "1px",
-                              "border-color": "#d5d5d5"
-                            }
-                          }
-                        }
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "component": {
-                  "type": "gt-container-ultimate",
-                  "props": {
-                    "id": "gt-container-ultimate-1-1ff3994c-891a-4670-8138-2df2a62eccfc",
-                    "style": {
-                      "minWidth": "100px"
-                    },
-                    "drag": false,
-                    "cssClass": "gt-padding-m gt-container-fill-child",
-                    "orientation": "horizontal",
-                    "responsive": "true"
-                  }
-                },
-                "partials": [
-                  {
-                    "component": {
-                      "type": "gt-card-ultimate",
-                      "props": {
-                        "id": "gt-card-ultimate-1-53472e72-98bd-4e71-b257-c05a6777e574",
-                        "style": {
-                          "minWidth": "100px"
-                        },
-                        "builderMode": false,
-                        "drag": false,
-                        "cssClass": "gt-padding-s",
+                        "gap": "s",
+                        "cssClass": "gt-padding-m gt-text-center",
                         "responsive": "true"
                       }
                     },
                     "partials": [
                       {
                         "component": {
-                          "type": "gt-img-ultimate",
+                          "type": "gt-text-ultimate",
                           "props": {
-                            "id": "gt-img-ultimate-1-4af77cea-c60f-4dd3-8c09-9bd021056803",
-                            "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+165748.png",
-                            "alt": "Placeholder image",
+                            "id": "gt-text-ultimate-3-d4c83cfd-6d68-4ef9-9070-f397a216eb3c",
+                            "value": "OUR CLIENTS",
+                            "size": "l",
                             "style": {
-                              "width": "100%",
-                              "height": "100%",
-                              "objectFit": "cover",
-                              "border-top-left-radius": "15px",
-                              "border-top-right-radius": "15px",
-                              "border-bottom-left-radius": "15px",
-                              "border-bottom-right-radius": "15px",
-                              "border-style": "solid",
-                              "border-width": "1px",
-                              "border-color": "#d5d5d5"
+                              "color": "#1a3d6d"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "component": {
+                          "type": "gt-text-ultimate",
+                          "props": {
+                            "id": "gt-text-ultimate-2-246ddfb4-7909-441c-a443-24c984390848",
+                            "value": "(  Tier 1  and  Tier 2  )",
+                            "size": "m",
+                            "style": {
+                              "color": "#1a3d6d"
                             }
                           }
                         }
@@ -986,314 +754,17 @@
                   },
                   {
                     "component": {
-                      "type": "gt-card-ultimate",
+                      "type": "gt-container-ultimate",
                       "props": {
-                        "id": "gt-card-ultimate-1-ecac2e71-2fa5-48d4-b1de-bb7da5df5b3c",
+                        "id": "gt-container-ultimate-1-a87606c8-5f75-42f9-8d5f-cab20e7f398b",
                         "style": {
                           "minWidth": "100px"
                         },
-                        "builderMode": false,
                         "drag": false,
-                        "cssClass": "gt-padding-s"
-                      }
-                    },
-                    "partials": [
-                      {
-                        "component": {
-                          "type": "gt-img-ultimate",
-                          "props": {
-                            "id": "gt-img-ultimate-1-8d7595ca-2937-4f94-b3da-427a7a1459ae",
-                            "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+165812.png",
-                            "alt": "Placeholder image",
-                            "style": {
-                              "width": "100%",
-                              "height": "100%",
-                              "objectFit": "cover",
-                              "border-top-left-radius": "15px",
-                              "border-top-right-radius": "15px",
-                              "border-bottom-left-radius": "15px",
-                              "border-bottom-right-radius": "15px",
-                              "border-style": "solid",
-                              "border-width": "1px",
-                              "border-color": "#d5d5d5"
-                            }
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "component": {
-                      "type": "gt-card-ultimate",
-                      "props": {
-                        "id": "gt-card-ultimate-1-62ea0939-2b04-444c-987d-e85e0b241c0c",
-                        "style": {
-                          "minWidth": "100px"
-                        },
-                        "builderMode": false,
-                        "drag": false,
-                        "cssClass": "gt-padding-s"
-                      }
-                    },
-                    "partials": [
-                      {
-                        "component": {
-                          "type": "gt-img-ultimate",
-                          "props": {
-                            "id": "gt-img-ultimate-1-f674557c-79e1-4719-a63d-8bcf8b42aa96",
-                            "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+165844.png",
-                            "alt": "Placeholder image",
-                            "style": {
-                              "width": "100%",
-                              "height": "100%",
-                              "objectFit": "cover",
-                              "border-top-left-radius": "15px",
-                              "border-top-right-radius": "15px",
-                              "border-bottom-left-radius": "15px",
-                              "border-bottom-right-radius": "15px",
-                              "border-style": "solid",
-                              "border-width": "1px",
-                              "border-color": "#d5d5d5"
-                            }
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "component": {
-                      "type": "gt-card-ultimate",
-                      "props": {
-                        "id": "gt-card-ultimate-1-fb34ee6a-0a3d-462b-b1db-6daa17a5e712",
-                        "style": {
-                          "minWidth": "100px"
-                        },
-                        "builderMode": false,
-                        "drag": false,
-                        "cssClass": "gt-padding-s"
-                      }
-                    },
-                    "partials": [
-                      {
-                        "component": {
-                          "type": "gt-img-ultimate",
-                          "props": {
-                            "id": "gt-img-ultimate-1-56cce77c-a612-41d2-b432-3b2009136b2d",
-                            "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+165907.png",
-                            "alt": "Placeholder image",
-                            "style": {
-                              "width": "100%",
-                              "height": "100%",
-                              "objectFit": "cover",
-                              "border-top-left-radius": "15px",
-                              "border-top-right-radius": "15px",
-                              "border-bottom-left-radius": "15px",
-                              "border-bottom-right-radius": "15px",
-                              "border-style": "solid",
-                              "border-width": "1px",
-                              "border-color": "#d5d5d5"
-                            }
-                          }
-                        }
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "component": {
-                  "type": "gt-container-ultimate",
-                  "props": {
-                    "id": "gt-container-ultimate-1-ff801e62-ce71-48c2-b7a2-a2ad8ab268d4",
-                    "style": {
-                      "minWidth": "100px"
-                    },
-                    "drag": false,
-                    "orientation": "horizontal",
-                    "cssClass": "gt-padding-l gt-container-fill-child",
-                    "responsive": "true"
-                  }
-                },
-                "partials": [
-                  {
-                    "component": {
-                      "type": "gt-card-ultimate",
-                      "props": {
-                        "id": "gt-card-ultimate-1-796335ff-8998-48c0-8425-c2d2c81c923f",
-                        "style": {
-                          "minWidth": "100px"
-                        },
-                        "builderMode": false,
-                        "drag": false,
-                        "cssClass": "gt-padding-s"
-                      }
-                    },
-                    "partials": [
-                      {
-                        "component": {
-                          "type": "gt-img-ultimate",
-                          "props": {
-                            "id": "gt-img-ultimate-1-5ebd35bc-97dd-4362-8222-0543a57690c2",
-                            "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+172356.png",
-                            "alt": "Placeholder image",
-                            "style": {
-                              "width": "100%",
-                              "height": "100%",
-                              "objectFit": "cover",
-                              "border-top-left-radius": "15px",
-                              "border-top-right-radius": "15px",
-                              "border-bottom-left-radius": "15px",
-                              "border-bottom-right-radius": "15px",
-                              "border-style": "solid",
-                              "border-width": "1px",
-                              "border-color": "#d5d5d5"
-                            }
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "component": {
-                      "type": "gt-card-ultimate",
-                      "props": {
-                        "id": "gt-card-ultimate-1-a3cc39e4-29b2-497b-bc91-4cff6f600aa5",
-                        "style": {
-                          "minWidth": "100px"
-                        },
-                        "builderMode": false,
-                        "drag": false,
-                        "cssClass": "gt-padding-s"
-                      }
-                    },
-                    "partials": [
-                      {
-                        "component": {
-                          "type": "gt-img-ultimate",
-                          "props": {
-                            "id": "gt-img-ultimate-1-4f8b6505-bca2-4e3f-9e4c-4a074d9acb71",
-                            "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+172414.png",
-                            "alt": "Placeholder image",
-                            "style": {
-                              "width": "100%",
-                              "height": "100%",
-                              "objectFit": "cover",
-                              "border-top-left-radius": "15px",
-                              "border-top-right-radius": "15px",
-                              "border-bottom-left-radius": "15px",
-                              "border-bottom-right-radius": "15px",
-                              "border-style": "solid",
-                              "border-width": "1px",
-                              "border-color": "#d5d5d5"
-                            }
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "component": {
-                      "type": "gt-card-ultimate",
-                      "props": {
-                        "id": "gt-card-ultimate-1-2061fb40-ff74-4c66-bb16-b95aae30d880",
-                        "style": {
-                          "minWidth": "100px"
-                        },
-                        "builderMode": false,
-                        "drag": false,
-                        "cssClass": "gt-padding-s"
-                      }
-                    },
-                    "partials": [
-                      {
-                        "component": {
-                          "type": "gt-img-ultimate",
-                          "props": {
-                            "id": "gt-img-ultimate-1-47d25449-b565-4c6f-9705-789a42ac76ef",
-                            "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+172430.png",
-                            "alt": "Placeholder image",
-                            "style": {
-                              "width": "100%",
-                              "height": "100%",
-                              "objectFit": "cover",
-                              "border-top-left-radius": "15px",
-                              "border-top-right-radius": "15px",
-                              "border-bottom-left-radius": "15px",
-                              "border-bottom-right-radius": "15px",
-                              "border-style": "solid",
-                              "border-width": "1px",
-                              "border-color": "#d5d5d5"
-                            }
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "component": {
-                      "type": "gt-card-ultimate",
-                      "props": {
-                        "id": "gt-card-ultimate-1-795021d7-adbd-4a73-9dda-31da80212340",
-                        "style": {
-                          "minWidth": "100px"
-                        },
-                        "builderMode": false,
-                        "drag": false,
-                        "cssClass": "gt-padding-s"
-                      }
-                    },
-                    "partials": [
-                      {
-                        "component": {
-                          "type": "gt-img-ultimate",
-                          "props": {
-                            "id": "gt-img-ultimate-1-6909a263-286c-41c0-802b-896c32c92445",
-                            "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+172521.png",
-                            "alt": "Placeholder image",
-                            "style": {
-                              "width": "100%",
-                              "height": "100%",
-                              "objectFit": "cover",
-                              "border-top-left-radius": "15px",
-                              "border-top-right-radius": "15px",
-                              "border-bottom-left-radius": "15px",
-                              "border-bottom-right-radius": "15px",
-                              "border-style": "solid",
-                              "border-width": "1px",
-                              "border-color": "#d5d5d5"
-                            }
-                          }
-                        }
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "component": {
-                  "type": "gt-container-ultimate",
-                  "props": {
-                    "id": "gt-container-ultimate-1-38f57afa-d643-4ba6-b777-d2f7bc403575",
-                    "style": {
-                      "minWidth": "100px"
-                    },
-                    "drag": false,
-                    "orientation": "horizontal",
-                    "responsive": "true",
-                    "cssClass": "gt-padding-l gt-container-fill-child"
-                  }
-                },
-                "partials": [
-                  {
-                    "component": {
-                      "type": "gt-card-ultimate",
-                      "props": {
-                        "id": "gt-card-ultimate-1-29cabfb7-1dee-4a7c-9684-a08380fcb1cd",
-                        "style": {
-                          "minWidth": "100px"
-                        },
-                        "builderMode": false,
-                        "drag": false
+                        "gap": "m",
+                        "cssClass": "gt-padding-l gt-container-fill-child",
+                        "orientation": "horizontal",
+                        "responsive": "true"
                       }
                     },
                     "partials": [
@@ -1301,7 +772,7 @@
                         "component": {
                           "type": "gt-card-ultimate",
                           "props": {
-                            "id": "gt-card-ultimate-1-2b0cab3c-33cb-4670-b4d5-e345c810b4ba",
+                            "id": "gt-card-ultimate-1-c58e931a-b4bc-4b19-adef-053de0941188",
                             "style": {
                               "minWidth": "100px"
                             },
@@ -1315,8 +786,130 @@
                             "component": {
                               "type": "gt-img-ultimate",
                               "props": {
-                                "id": "gt-img-ultimate-1-195b3df0-2e16-4bac-be23-4ca63219b1f3",
-                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+173435.png",
+                                "id": "gt-img-ultimate-1-0128aa90-9503-446c-8e41-e112fa3b448b",
+                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+162244.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "100%",
+                                  "height": "100%",
+                                  "objectFit": "cover",
+                                  "color": "#ffffff",
+                                  "border-top-left-radius": "15px",
+                                  "border-top-right-radius": "15px",
+                                  "border-bottom-left-radius": "15px",
+                                  "border-bottom-right-radius": "15px",
+                                  "border-style": "solid",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-ultimate",
+                          "props": {
+                            "id": "gt-card-ultimate-1-2482a6a7-79ee-43dc-94bd-2d3e4c94182d",
+                            "style": {
+                              "minWidth": "100px",
+                              "border-top-left-radius": "15px",
+                              "border-top-right-radius": "15px",
+                              "border-bottom-left-radius": "15px",
+                              "border-bottom-right-radius": "15px",
+                              "border-style": "solid",
+                              "border-width": "1px",
+                              "border-color": "#ffffff"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-s"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-d27ab21c-5aad-4c1e-a5ef-d1782e6db43d",
+                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+163441.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "100%",
+                                  "height": "100%",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "15px",
+                                  "border-top-right-radius": "15px",
+                                  "border-bottom-left-radius": "15px",
+                                  "border-bottom-right-radius": "15px",
+                                  "border-style": "solid",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-ultimate",
+                          "props": {
+                            "id": "gt-card-ultimate-1-da850d18-74ae-4b8d-a15d-db9fc7638329",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-s"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-323add34-39d2-44cc-b84b-fe1faac9086a",
+                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+163505.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "100%",
+                                  "height": "100%",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "15px",
+                                  "border-top-right-radius": "15px",
+                                  "border-bottom-left-radius": "15px",
+                                  "border-bottom-right-radius": "15px",
+                                  "border-style": "solid",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-ultimate",
+                          "props": {
+                            "id": "gt-card-ultimate-1-2001253d-a563-4acf-9c7c-d0e233ece276",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-s"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-52dbffcb-3636-4d91-857b-d3f7564f0d81",
+                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+163523.png",
                                 "alt": "Placeholder image",
                                 "style": {
                                   "width": "100%",
@@ -1339,291 +932,698 @@
                   },
                   {
                     "component": {
-                      "type": "gt-card-ultimate",
+                      "type": "gt-container-ultimate",
                       "props": {
-                        "id": "gt-card-ultimate-1-ad0e840a-f5a5-4557-8ad7-be50573919ef",
+                        "id": "gt-container-ultimate-1-1ff3994c-891a-4670-8138-2df2a62eccfc",
                         "style": {
                           "minWidth": "100px"
                         },
-                        "builderMode": false,
                         "drag": false,
-                        "cssClass": "gt-padding-s"
+                        "cssClass": "gt-padding-m gt-container-fill-child",
+                        "orientation": "horizontal",
+                        "responsive": "true"
                       }
                     },
                     "partials": [
                       {
                         "component": {
-                          "type": "gt-img-ultimate",
+                          "type": "gt-card-ultimate",
                           "props": {
-                            "id": "gt-img-ultimate-1-0089070a-0e45-44c3-b70f-816c5ca4b920",
-                            "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+173443.png",
-                            "alt": "Placeholder image",
+                            "id": "gt-card-ultimate-1-53472e72-98bd-4e71-b257-c05a6777e574",
                             "style": {
-                              "width": "100%",
-                              "height": "100%",
-                              "objectFit": "cover",
-                              "border-top-left-radius": "15px",
-                              "border-top-right-radius": "15px",
-                              "border-bottom-left-radius": "15px",
-                              "border-bottom-right-radius": "15px",
-                              "border-style": "solid",
-                              "border-width": "1px",
-                              "border-color": "#d5d5d5"
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-s",
+                            "responsive": "true"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-4af77cea-c60f-4dd3-8c09-9bd021056803",
+                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+165748.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "100%",
+                                  "height": "100%",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "15px",
+                                  "border-top-right-radius": "15px",
+                                  "border-bottom-left-radius": "15px",
+                                  "border-bottom-right-radius": "15px",
+                                  "border-style": "solid",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
                             }
                           }
-                        }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-ultimate",
+                          "props": {
+                            "id": "gt-card-ultimate-1-ecac2e71-2fa5-48d4-b1de-bb7da5df5b3c",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-s"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-8d7595ca-2937-4f94-b3da-427a7a1459ae",
+                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+165812.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "100%",
+                                  "height": "100%",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "15px",
+                                  "border-top-right-radius": "15px",
+                                  "border-bottom-left-radius": "15px",
+                                  "border-bottom-right-radius": "15px",
+                                  "border-style": "solid",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-ultimate",
+                          "props": {
+                            "id": "gt-card-ultimate-1-62ea0939-2b04-444c-987d-e85e0b241c0c",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-s"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-f674557c-79e1-4719-a63d-8bcf8b42aa96",
+                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+165844.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "100%",
+                                  "height": "100%",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "15px",
+                                  "border-top-right-radius": "15px",
+                                  "border-bottom-left-radius": "15px",
+                                  "border-bottom-right-radius": "15px",
+                                  "border-style": "solid",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-ultimate",
+                          "props": {
+                            "id": "gt-card-ultimate-1-fb34ee6a-0a3d-462b-b1db-6daa17a5e712",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-s"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-56cce77c-a612-41d2-b432-3b2009136b2d",
+                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+165907.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "100%",
+                                  "height": "100%",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "15px",
+                                  "border-top-right-radius": "15px",
+                                  "border-bottom-left-radius": "15px",
+                                  "border-bottom-right-radius": "15px",
+                                  "border-style": "solid",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
+                            }
+                          }
+                        ]
                       }
                     ]
                   },
                   {
                     "component": {
-                      "type": "gt-card-ultimate",
+                      "type": "gt-container-ultimate",
                       "props": {
-                        "id": "gt-card-ultimate-1-e2751887-4ce5-49ba-96bb-8a072c024bda",
+                        "id": "gt-container-ultimate-1-ff801e62-ce71-48c2-b7a2-a2ad8ab268d4",
                         "style": {
                           "minWidth": "100px"
                         },
-                        "builderMode": false,
                         "drag": false,
-                        "cssClass": "gt-padding-s"
+                        "orientation": "horizontal",
+                        "cssClass": "gt-padding-l gt-container-fill-child",
+                        "responsive": "true"
                       }
                     },
                     "partials": [
                       {
                         "component": {
-                          "type": "gt-img-ultimate",
+                          "type": "gt-card-ultimate",
                           "props": {
-                            "id": "gt-img-ultimate-1-fd8bb7c7-aea3-484c-9007-5d0283e07556",
-                            "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+173458.png",
-                            "alt": "Placeholder image",
+                            "id": "gt-card-ultimate-1-796335ff-8998-48c0-8425-c2d2c81c923f",
                             "style": {
-                              "width": "100%",
-                              "height": "100%",
-                              "objectFit": "cover",
-                              "border-top-left-radius": "15px",
-                              "border-top-right-radius": "15px",
-                              "border-bottom-left-radius": "15px",
-                              "border-bottom-right-radius": "15px",
-                              "border-style": "solid",
-                              "border-width": "1px",
-                              "border-color": "#d5d5d5"
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-s"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-5ebd35bc-97dd-4362-8222-0543a57690c2",
+                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+172356.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "100%",
+                                  "height": "100%",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "15px",
+                                  "border-top-right-radius": "15px",
+                                  "border-bottom-left-radius": "15px",
+                                  "border-bottom-right-radius": "15px",
+                                  "border-style": "solid",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
                             }
                           }
-                        }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-ultimate",
+                          "props": {
+                            "id": "gt-card-ultimate-1-a3cc39e4-29b2-497b-bc91-4cff6f600aa5",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-s"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-4f8b6505-bca2-4e3f-9e4c-4a074d9acb71",
+                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+172414.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "100%",
+                                  "height": "100%",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "15px",
+                                  "border-top-right-radius": "15px",
+                                  "border-bottom-left-radius": "15px",
+                                  "border-bottom-right-radius": "15px",
+                                  "border-style": "solid",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-ultimate",
+                          "props": {
+                            "id": "gt-card-ultimate-1-2061fb40-ff74-4c66-bb16-b95aae30d880",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-s"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-47d25449-b565-4c6f-9705-789a42ac76ef",
+                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+172430.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "100%",
+                                  "height": "100%",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "15px",
+                                  "border-top-right-radius": "15px",
+                                  "border-bottom-left-radius": "15px",
+                                  "border-bottom-right-radius": "15px",
+                                  "border-style": "solid",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-ultimate",
+                          "props": {
+                            "id": "gt-card-ultimate-1-795021d7-adbd-4a73-9dda-31da80212340",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-s"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-6909a263-286c-41c0-802b-896c32c92445",
+                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+172521.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "100%",
+                                  "height": "100%",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "15px",
+                                  "border-top-right-radius": "15px",
+                                  "border-bottom-left-radius": "15px",
+                                  "border-bottom-right-radius": "15px",
+                                  "border-style": "solid",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
+                            }
+                          }
+                        ]
                       }
                     ]
                   },
                   {
                     "component": {
-                      "type": "gt-card-ultimate",
+                      "type": "gt-container-ultimate",
                       "props": {
-                        "id": "gt-card-ultimate-1-50e5872f-511d-4513-9c99-499bda9ebade",
+                        "id": "gt-container-ultimate-1-38f57afa-d643-4ba6-b777-d2f7bc403575",
                         "style": {
                           "minWidth": "100px"
                         },
-                        "builderMode": false,
                         "drag": false,
-                        "cssClass": "gt-padding-s"
+                        "orientation": "horizontal",
+                        "responsive": "true",
+                        "cssClass": "gt-padding-l gt-container-fill-child"
                       }
                     },
                     "partials": [
                       {
                         "component": {
-                          "type": "gt-img-ultimate",
+                          "type": "gt-card-ultimate",
                           "props": {
-                            "id": "gt-img-ultimate-1-69bcb8b2-6edc-4a83-a0e4-d1ea3d179701",
-                            "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+173515.png",
-                            "alt": "Placeholder image",
+                            "id": "gt-card-ultimate-1-29cabfb7-1dee-4a7c-9684-a08380fcb1cd",
                             "style": {
-                              "width": "100%",
-                              "height": "100%",
-                              "objectFit": "cover",
-                              "border-top-left-radius": "15px",
-                              "border-top-right-radius": "15px",
-                              "border-bottom-left-radius": "15px",
-                              "border-bottom-right-radius": "15px",
-                              "border-style": "solid",
-                              "border-width": "1px",
-                              "border-color": "#d5d5d5"
-                            }
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false
                           }
-                        }
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "component": {
-                  "type": "gt-container-ultimate",
-                  "props": {
-                    "id": "gt-container-ultimate-1-9f7fc0cc-18dd-4e11-8379-c429c6d6679b",
-                    "style": {
-                      "minWidth": "100px"
-                    },
-                    "drag": false,
-                    "orientation": "horizontal",
-                    "responsive": "true",
-                    "cssClass": "gt-padding-l gt-container-fill-child"
-                  }
-                },
-                "partials": [
-                  {
-                    "component": {
-                      "type": "gt-card-ultimate",
-                      "props": {
-                        "id": "gt-card-ultimate-1-d93dc09d-eaa9-49ca-944c-9d5f0730dc30",
-                        "style": {
-                          "minWidth": "100px"
                         },
-                        "builderMode": false,
-                        "drag": false,
-                        "cssClass": "gt-padding-s"
-                      }
-                    },
-                    "partials": [
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-card-ultimate",
+                              "props": {
+                                "id": "gt-card-ultimate-1-2b0cab3c-33cb-4670-b4d5-e345c810b4ba",
+                                "style": {
+                                  "minWidth": "100px"
+                                },
+                                "builderMode": false,
+                                "drag": false,
+                                "cssClass": "gt-padding-s"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-img-ultimate",
+                                  "props": {
+                                    "id": "gt-img-ultimate-1-195b3df0-2e16-4bac-be23-4ca63219b1f3",
+                                    "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+173435.png",
+                                    "alt": "Placeholder image",
+                                    "style": {
+                                      "width": "100%",
+                                      "height": "100%",
+                                      "objectFit": "cover",
+                                      "border-top-left-radius": "15px",
+                                      "border-top-right-radius": "15px",
+                                      "border-bottom-left-radius": "15px",
+                                      "border-bottom-right-radius": "15px",
+                                      "border-style": "solid",
+                                      "border-width": "1px",
+                                      "border-color": "#d5d5d5"
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
                       {
                         "component": {
-                          "type": "gt-img-ultimate",
+                          "type": "gt-card-ultimate",
                           "props": {
-                            "id": "gt-img-ultimate-1-c01c55e6-5308-4d3b-9cd3-2975c66e5662",
-                            "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+174422.png",
-                            "alt": "Placeholder image",
+                            "id": "gt-card-ultimate-1-ad0e840a-f5a5-4557-8ad7-be50573919ef",
                             "style": {
-                              "width": "100%",
-                              "height": "100%",
-                              "objectFit": "cover",
-                              "border-top-left-radius": "15px",
-                              "border-top-right-radius": "15px",
-                              "border-bottom-left-radius": "15px",
-                              "border-bottom-right-radius": "15px",
-                              "border-style": "solid",
-                              "border-width": "1px",
-                              "border-color": "#d5d5d5"
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-s"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-0089070a-0e45-44c3-b70f-816c5ca4b920",
+                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+173443.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "100%",
+                                  "height": "100%",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "15px",
+                                  "border-top-right-radius": "15px",
+                                  "border-bottom-left-radius": "15px",
+                                  "border-bottom-right-radius": "15px",
+                                  "border-style": "solid",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
                             }
                           }
-                        }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-ultimate",
+                          "props": {
+                            "id": "gt-card-ultimate-1-e2751887-4ce5-49ba-96bb-8a072c024bda",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-s"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-fd8bb7c7-aea3-484c-9007-5d0283e07556",
+                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+173458.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "100%",
+                                  "height": "100%",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "15px",
+                                  "border-top-right-radius": "15px",
+                                  "border-bottom-left-radius": "15px",
+                                  "border-bottom-right-radius": "15px",
+                                  "border-style": "solid",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-ultimate",
+                          "props": {
+                            "id": "gt-card-ultimate-1-50e5872f-511d-4513-9c99-499bda9ebade",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-s"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-69bcb8b2-6edc-4a83-a0e4-d1ea3d179701",
+                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+173515.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "100%",
+                                  "height": "100%",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "15px",
+                                  "border-top-right-radius": "15px",
+                                  "border-bottom-left-radius": "15px",
+                                  "border-bottom-right-radius": "15px",
+                                  "border-style": "solid",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
+                            }
+                          }
+                        ]
                       }
                     ]
                   },
                   {
                     "component": {
-                      "type": "gt-card-ultimate",
+                      "type": "gt-container-ultimate",
                       "props": {
-                        "id": "gt-card-ultimate-1-c8ee0226-9231-4501-b107-202db12b0c86",
+                        "id": "gt-container-ultimate-1-9f7fc0cc-18dd-4e11-8379-c429c6d6679b",
                         "style": {
                           "minWidth": "100px"
                         },
-                        "builderMode": false,
                         "drag": false,
-                        "cssClass": "gt-padding-s"
+                        "orientation": "horizontal",
+                        "responsive": "true",
+                        "cssClass": "gt-padding-l gt-container-fill-child"
                       }
                     },
                     "partials": [
                       {
                         "component": {
-                          "type": "gt-img-ultimate",
+                          "type": "gt-card-ultimate",
                           "props": {
-                            "id": "gt-img-ultimate-1-b53f36f2-c318-4ec1-95e0-94cf5e1fd6d4",
-                            "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+174447.png",
-                            "alt": "Placeholder image",
+                            "id": "gt-card-ultimate-1-d93dc09d-eaa9-49ca-944c-9d5f0730dc30",
                             "style": {
-                              "width": "100%",
-                              "height": "100%",
-                              "objectFit": "cover",
-                              "border-top-left-radius": "15px",
-                              "border-top-right-radius": "15px",
-                              "border-bottom-left-radius": "15px",
-                              "border-bottom-right-radius": "15px",
-                              "border-style": "solid",
-                              "border-width": "1px",
-                              "border-color": "#d5d5d5"
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-s"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-c01c55e6-5308-4d3b-9cd3-2975c66e5662",
+                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+174422.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "100%",
+                                  "height": "100%",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "15px",
+                                  "border-top-right-radius": "15px",
+                                  "border-bottom-left-radius": "15px",
+                                  "border-bottom-right-radius": "15px",
+                                  "border-style": "solid",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
                             }
                           }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "component": {
-                      "type": "gt-card-ultimate",
-                      "props": {
-                        "id": "gt-card-ultimate-1-4397ef19-89a5-41a0-a48d-61e6333084e0",
-                        "style": {
-                          "minWidth": "100px"
-                        },
-                        "builderMode": false,
-                        "drag": false,
-                        "cssClass": "gt-padding-s"
-                      }
-                    },
-                    "partials": [
+                        ]
+                      },
                       {
                         "component": {
-                          "type": "gt-img-ultimate",
+                          "type": "gt-card-ultimate",
                           "props": {
-                            "id": "gt-img-ultimate-1-1ef31638-71db-48f8-af93-9ef0d807534b",
-                            "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+174500.png",
-                            "alt": "Placeholder image",
+                            "id": "gt-card-ultimate-1-c8ee0226-9231-4501-b107-202db12b0c86",
                             "style": {
-                              "width": "100%",
-                              "height": "100%",
-                              "objectFit": "cover",
-                              "border-top-left-radius": "15px",
-                              "border-top-right-radius": "15px",
-                              "border-bottom-left-radius": "15px",
-                              "border-bottom-right-radius": "15px",
-                              "border-style": "solid",
-                              "border-width": "1px",
-                              "border-color": "#d5d5d5"
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-s"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-b53f36f2-c318-4ec1-95e0-94cf5e1fd6d4",
+                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+174447.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "100%",
+                                  "height": "100%",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "15px",
+                                  "border-top-right-radius": "15px",
+                                  "border-bottom-left-radius": "15px",
+                                  "border-bottom-right-radius": "15px",
+                                  "border-style": "solid",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
                             }
                           }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "component": {
-                      "type": "gt-card-ultimate",
-                      "props": {
-                        "id": "gt-card-ultimate-1-8a95460a-3c95-466d-bc3b-69ba08d21b84",
-                        "style": {
-                          "minWidth": "100px"
-                        },
-                        "builderMode": false,
-                        "drag": false,
-                        "cssClass": "gt-padding-s"
-                      }
-                    },
-                    "partials": [
+                        ]
+                      },
                       {
                         "component": {
-                          "type": "gt-img-ultimate",
+                          "type": "gt-card-ultimate",
                           "props": {
-                            "id": "gt-img-ultimate-1-270f1e6d-30fe-44b6-96e5-4c100af3ed6c",
-                            "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+174549.png",
-                            "alt": "Placeholder image",
+                            "id": "gt-card-ultimate-1-4397ef19-89a5-41a0-a48d-61e6333084e0",
                             "style": {
-                              "width": "100%",
-                              "height": "100%",
-                              "objectFit": "cover",
-                              "border-top-left-radius": "15px",
-                              "border-top-right-radius": "15px",
-                              "border-bottom-left-radius": "15px",
-                              "border-bottom-right-radius": "15px",
-                              "border-style": "solid",
-                              "border-width": "1px",
-                              "border-color": "#d5d5d5"
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-s"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-1ef31638-71db-48f8-af93-9ef0d807534b",
+                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+174500.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "100%",
+                                  "height": "100%",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "15px",
+                                  "border-top-right-radius": "15px",
+                                  "border-bottom-left-radius": "15px",
+                                  "border-bottom-right-radius": "15px",
+                                  "border-style": "solid",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
                             }
                           }
-                        }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-ultimate",
+                          "props": {
+                            "id": "gt-card-ultimate-1-8a95460a-3c95-466d-bc3b-69ba08d21b84",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-s"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-270f1e6d-30fe-44b6-96e5-4c100af3ed6c",
+                                "src": "https://s3.us-east-2.amazonaws.com/cloud-images-geeth.io/Screenshot+2026-03-11+174549.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "100%",
+                                  "height": "100%",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "15px",
+                                  "border-top-right-radius": "15px",
+                                  "border-bottom-left-radius": "15px",
+                                  "border-bottom-right-radius": "15px",
+                                  "border-style": "solid",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
+                            }
+                          }
+                        ]
                       }
                     ]
                   }
                 ]
               }
-            ]
-          }
             ]
           }
         ]

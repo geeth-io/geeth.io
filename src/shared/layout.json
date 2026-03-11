@@ -12,11 +12,11 @@
                 "cssClass": "gt-align-center gt-padding fixed",
                 "style": {
                   "backgroundColor": "rgba(255, 255, 255, 0.5)",
-                  "backdropFilter":"blur(25px)",
+                  "backdropFilter": "blur(25px)",
                   "border-style": "solid",
                   "border-width": "1px",
                   "border-color": "#d5d5d5",
-                  "height":"100px"
+                  "height": "100px"
                 },
                 "drag": false,
                 "builderMode": false,
@@ -30,7 +30,7 @@
                   "props": {
                     "id": "gt-header-button-home-logo-geeth-io",
                     "variant": "clear",
-                    "size":"s"
+                    "size": "s"
                   }
                 },
                 "partials": [
@@ -75,7 +75,9 @@
                         "id": "gt-button-ultimate-one-59e6b2ff-3d97-4f9c-a294-478f635e6b2b",
                         "color": "primary",
                         "variant": "clear",
-                        "handleableEvents": ["click"],
+                        "handleableEvents": [
+                          "click"
+                        ],
                         "drag": false,
                         "builderMode": false
                       }
@@ -154,7 +156,7 @@
                     "gap": "m",
                     "style": {
                       "marginTop": "30px",
-                      "marginRight":"15px"
+                      "marginRight": "15px"
                     },
                     "drag": false,
                     "builderMode": false
@@ -318,7 +320,9 @@
                                 "style": {
                                   "backgroundColor": "#ffffff"
                                 },
-                                "handleableEvents": ["click"],
+                                "handleableEvents": [
+                                  "click"
+                                ],
                                 "drag": false,
                                 "builderMode": false
                               }
@@ -347,7 +351,9 @@
                                 "style": {
                                   "backgroundColor": "#ffffff"
                                 },
-                                "handleableEvents": ["click"],
+                                "handleableEvents": [
+                                  "click"
+                                ],
                                 "drag": false,
                                 "builderMode": false
                               }
@@ -376,7 +382,9 @@
                                 "style": {
                                   "backgroundColor": "#ffffff"
                                 },
-                                "handleableEvents": ["click"],
+                                "handleableEvents": [
+                                  "click"
+                                ],
                                 "drag": false,
                                 "builderMode": false
                               }
@@ -437,9 +445,7 @@
                                   "fontSize": "20px",
                                   "fontWeight": "600",
                                   "border-bottom": "1px solid #ffffff"
-                                },
-                                "drag": false,
-                                "builderMode": false
+                                }
                               }
                             }
                           }
@@ -467,9 +473,7 @@
                                 "color": "light",
                                 "style": {
                                   "fontSize": "20px"
-                                },
-                                "drag": false,
-                                "builderMode": false
+                                }
                               }
                             }
                           }
@@ -497,9 +501,7 @@
                                 "color": "light",
                                 "style": {
                                   "fontSize": "20px"
-                                },
-                                "drag": false,
-                                "builderMode": false
+                                }
                               }
                             }
                           }
@@ -527,9 +529,7 @@
                                 "color": "light",
                                 "style": {
                                   "fontSize": "20px"
-                                },
-                                "drag": false,
-                                "builderMode": false
+                                }
                               }
                             }
                           }
@@ -602,9 +602,7 @@
                                   "fontSize": "20px",
                                   "fontWeight": "600",
                                   "border-bottom": "1px solid #ffffff"
-                                },
-                                "drag": false,
-                                "builderMode": false
+                                }
                               }
                             }
                           }
@@ -633,9 +631,7 @@
                                 "color": "light",
                                 "style": {
                                   "fontSize": "20px"
-                                },
-                                "drag": false,
-                                "builderMode": false
+                                }
                               }
                             }
                           }
@@ -663,9 +659,7 @@
                                 "color": "light",
                                 "style": {
                                   "fontSize": "20px"
-                                },
-                                "drag": false,
-                                "builderMode": false
+                                }
                               }
                             }
                           }
@@ -693,9 +687,7 @@
                                 "color": "light",
                                 "style": {
                                   "fontSize": "20px"
-                                },
-                                "drag": false,
-                                "builderMode": false
+                                }
                               }
                             }
                           }
@@ -742,9 +734,7 @@
                                   "fontSize": "20px",
                                   "fontWeight": "600",
                                   "border-bottom": "1px solid #ffffff"
-                                },
-                                "drag": false,
-                                "builderMode": false
+                                }
                               }
                             }
                           }
@@ -772,9 +762,7 @@
                                 "color": "light",
                                 "style": {
                                   "fontSize": "20px"
-                                },
-                                "drag": false,
-                                "builderMode": false
+                                }
                               }
                             }
                           }
@@ -802,9 +790,7 @@
                                 "color": "light",
                                 "style": {
                                   "fontSize": "20px"
-                                },
-                                "drag": false,
-                                "builderMode": false
+                                }
                               }
                             }
                           }
@@ -1114,6 +1100,209 @@
             "type": "navigate",
             "props": {
               "to": "/about-us"
+            }
+          }
+        ],
+        "run": []
+      }
+    },
+    {
+      "name": "",
+      "description": "",
+      "when": {
+        "ref": {
+          "id": "gt-button-ultimate-one-d2b752dc-b8e0-4284-9fd4-63f3a069af9a",
+          "accessor": ""
+        }
+      },
+      "on": {
+        "events": [
+          {
+            "type": "click"
+          }
+        ],
+        "directives": []
+      },
+      "then": {
+        "effect": [
+          {
+            "type": "navigate",
+            "props": {
+              "to": "/careers"
+            }
+          }
+        ],
+        "run": []
+      }
+    },
+    {
+      "name": "",
+      "description": "",
+      "when": {
+        "ref": {
+          "id": "gt-button-ultimate-one-937caf18-72bf-4ba4-a9a7-c7574a2b1338",
+          "accessor": ""
+        }
+      },
+      "on": {
+        "events": [
+          {
+            "type": "click"
+          }
+        ],
+        "directives": []
+      },
+      "then": {
+        "effect": [
+          {
+            "type": "navigate",
+            "props": {
+              "to": "/contact"
+            }
+          }
+        ],
+        "run": []
+      }
+    },
+    {
+      "name": "",
+      "description": "",
+      "when": {
+        "ref": {
+          "id": "gt-button-ultimate-one-18cfe629-9924-4aaa-a97c-b44d38f38d92",
+          "accessor": ""
+        }
+      },
+      "on": {
+        "events": [
+          {
+            "type": "click"
+          }
+        ],
+        "directives": []
+      },
+      "then": {
+        "effect": [
+          {
+            "type": "navigate",
+            "props": {
+              "to": "/about-us"
+            }
+          }
+        ],
+        "run": []
+      }
+    },
+    {
+      "name": "",
+      "description": "",
+      "when": {
+        "ref": {
+          "id": "gt-button-ultimate-one-b083dd6d-7bbf-4f40-a13c-dc6b3e38f38c",
+          "accessor": ""
+        }
+      },
+      "on": {
+        "events": [
+          {
+            "type": "click"
+          }
+        ],
+        "directives": []
+      },
+      "then": {
+        "effect": [
+          {
+            "type": "navigate",
+            "props": {
+              "to": "/products"
+            }
+          }
+        ],
+        "run": []
+      }
+    },
+    {
+      "name": "",
+      "description": "",
+      "when": {
+        "ref": {
+          "id": "gt-button-ultimate-one-661b8019-528d-4455-8399-377d19c83cdf",
+          "accessor": ""
+        }
+      },
+      "on": {
+        "events": [
+          {
+            "type": "click"
+          }
+        ],
+        "directives": []
+      },
+      "then": {
+        "effect": [
+          {
+            "type": "navigate",
+            "props": {
+              "to": "/products"
+            }
+          }
+        ],
+        "run": []
+      }
+    },
+    {
+      "name": "",
+      "description": "",
+      "when": {
+        "ref": {
+          "id": "gt-button-ultimate-one-f76d7b43-94ee-4cf2-a2bb-0755f1b3085b",
+          "accessor": ""
+        }
+      },
+      "on": {
+        "events": [
+          {
+            "type": "click"
+          }
+        ],
+        "directives": []
+      },
+      "then": {
+        "effect": [
+          {
+            "type": "navigate",
+            "props": {
+              "to": "/products"
+            }
+          }
+        ],
+        "run": []
+      }
+    },
+    {
+      "name": "",
+      "description": "",
+      "when": {
+        "ref": {
+          "id": "gt-button-ultimate-one-f0c49928-d584-46fb-85d5-b6169993c67e",
+          "accessor": ""
+        }
+      },
+      "on": {
+        "events": [
+          {
+            "type": "click"
+          }
+        ],
+        "directives": []
+      },
+      "then": {
+        "effect": [
+          {
+            "type": "navigate",
+            "props": {
+              "to": "/products"
             }
           }
         ],
