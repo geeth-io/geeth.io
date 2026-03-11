@@ -221,7 +221,7 @@
                     "drag": false,
                     "orientation": "horizontal",
                     "gap": "l",
-                    "cssClass": "gt-container-fill-child gt-padding",
+                    "cssClass": "gt-container-fill-child gt-padding-l",
                     "builderMode": false,
                     "responsive": "true"
                   }
@@ -254,7 +254,7 @@
                             "drag": false,
                             "cssClass": "gt-align-center",
                             "orientation": "horizontal",
-                            "gap": "s",
+                            "gap": "m",
                             "builderMode": false
                           }
                         },

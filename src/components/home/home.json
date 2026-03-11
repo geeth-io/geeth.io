@@ -1348,7 +1348,7 @@
                   "marginTop": "60px"
                 },
                 "drag": false,
-                "cssClass": "gt-padding-l gt-content-center gt-text-center",
+                "cssClass": "gt-padding-l gt-content-center",
                 "orientation": "vertical",
                 "gap": "l",
                 "builderMode": false
@@ -1357,18 +1357,33 @@
             "partials": [
               {
                 "component": {
-                  "type": "gt-title-ultimate",
+                  "type": "gt-container-ultimate",
                   "props": {
-                    "id": "gt-title-ultimate-1-5a0ec0c3-f959-45ec-b8c2-8af54f870b27",
-                    "value": "Frequently Asked Questions",
-                    "size": "l",
+                    "id": "gt-container-ultimate-1-57a67994-92a8-4195-8fc7-ca3d63b6e4b6",
                     "style": {
-                      "color": "#2aa0ea",
-                      "fontWeight": "700"
+                      "minWidth": "100px"
                     },
-                    "cssClass": "gt-text-bold gt-text-center"
+                    "drag": false,
+                    "cssClass": "gt-align-center"
                   }
-                }
+                },
+                "partials": [
+                  {
+                    "component": {
+                      "type": "gt-title-ultimate",
+                      "props": {
+                        "id": "gt-title-ultimate-1-83a50ba6-7eb0-400d-8337-a7e72ebc490f",
+                        "value": "Frequently Asked Questions",
+                        "size": "m",
+                        "style": {
+                          "fontSize": "45px",
+                          "fontWeight": "700",
+                          "color": "#2aa0ea"
+                        }
+                      }
+                    }
+                  }
+                ]
               },
               {
                 "component": {
@@ -1403,10 +1418,55 @@
                           "type": "gt-text-ultimate",
                           "props": {
                             "id": "gt-text-ultimate-1-d9eb5b0a-aef0-4435-ade7-838968e09e08",
-                            "value": "Geeth.io is a platform built using the Angular framework, designed to help developers create dynamic and customizable websites with reusable components and tools.",
+                            "value": "Geeth.io is a no-code/low-code visual website builder that lets you create fully functional websites through drag-and-drop. Design frontend and backend without coding, then deploy with one click.",
                             "size": "s",
                             "style": {
                               "fontWeight": "300",
+                              "fontSize": "20px"
+                            },
+                            "drag": false,
+                            "builderMode": false
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "component": {
+                  "type": "gt-accordion-title-ultimate",
+                  "props": {
+                    "id": "accordion-title-ultimate-2-1c7d512a-9dcb-4506-8d3b-4c1bbab01de4",
+                    "title": "Who is geeth.io for?",
+                    "collapsed": true,
+                    "position": "right",
+                    "drag": false,
+                    "builderMode": false,
+                    "style": {
+                      "fontSize": "24px"
+                    }
+                  }
+                },
+                "partials": [
+                  {
+                    "component": {
+                      "type": "gt-container-ultimate",
+                      "props": {
+                        "id": "accordion-title-body-2-11f1e889-1b26-40f6-af38-ab365f71b107",
+                        "drag": false,
+                        "cssClass": "gt-padding"
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-text-ultimate",
+                          "props": {
+                            "id": "gt-text-ultimate-1-476b5875-3a08-4e0b-abb3-d7e234c28760",
+                            "value": "Startups, small businesses, designers, developers, digital agencies, and educators. Anyone who needs to create a website or web application.",
+                            "size": "s",
+                            "style": {
                               "fontSize": "20px"
                             }
                           }
@@ -1421,7 +1481,7 @@
                   "type": "gt-accordion-title-ultimate",
                   "props": {
                     "id": "accordion-title-ultimate-2-42df3048-f2b7-4097-9763-08d826c9523c",
-                    "title": "How do I set up Geeth.io for development?",
+                    "title": "How does the drag-and-drop builder work?",
                     "collapsed": true,
                     "position": "right",
                     "drag": false,
@@ -1449,12 +1509,14 @@
                           "type": "gt-text-ultimate",
                           "props": {
                             "id": "gt-text-ultimate-1-e87f8089-efe8-4585-a121-15c1bd910e57",
-                            "value": "install the libraries like mini,pro,ultimate of Geeth.io",
+                            "value": "Select components from the library and drag them onto your page. Customize properties like colors, sizes, and styles. Nest components for complex layouts and preview changes in real-time.",
                             "size": "s",
                             "style": {
                               "fontWeight": "100",
                               "fontSize": "20px"
-                            }
+                            },
+                            "drag": false,
+                            "builderMode": false
                           }
                         }
                       }
@@ -1467,7 +1529,7 @@
                   "type": "gt-accordion-title-ultimate",
                   "props": {
                     "id": "accordion-title-ultimate-2-dd9e3541-f174-4bf6-93a9-809ff39e835a",
-                    "title": "Can I build production-ready websites with Geeth.io?",
+                    "title": "Can I build both frontend and backend with geeth.io?",
                     "collapsed": true,
                     "position": "right",
                     "drag": false,
@@ -1495,12 +1557,14 @@
                           "type": "gt-text-ultimate",
                           "props": {
                             "id": "gt-text-ultimate-1-df76f4cc-7c10-4701-9915-f22bf534c340",
-                            "value": "Yes, Geeth.io is designed for building production-ready websites. Use ng build --prod to generate optimized files for deployment.",
+                            "value": "Yes! Build frontend with drag-and-drop and configure backend API endpoints, data models, and database connections without coding.",
                             "size": "s",
                             "style": {
                               "fontWeight": "100",
                               "fontSize": "20px"
-                            }
+                            },
+                            "drag": false,
+                            "builderMode": false
                           }
                         }
                       }
@@ -1513,7 +1577,7 @@
                   "type": "gt-accordion-title-ultimate",
                   "props": {
                     "id": "accordion-title-ultimate-2-9219bc90-aa5d-4d87-96f2-f5848dce1d5f",
-                    "title": "What features does Geeth.io offer?",
+                    "title": "How does deployment work?",
                     "collapsed": true,
                     "position": "right",
                     "drag": false,
@@ -1541,12 +1605,14 @@
                           "type": "gt-text-ultimate",
                           "props": {
                             "id": "gt-text-ultimate-1-b4129d6b-78bc-40f1-98f0-4d66149793c3",
-                            "value": "Geeth.io provides reusable UI libraries (lib.geeth.io-ui-mini, lib.geeth.io-ui-pro, etc.), a dynamic page-builder component, and a modular structure for easy customization and scalability.",
+                            "value": "Click \"Deploy\" and the platform automatically compiles, containerizes with Docker, and deploys to production. Your website is live in minutes with automatic server configuration and security.",
                             "size": "s",
                             "style": {
                               "fontWeight": "100",
                               "fontSize": "20px"
-                            }
+                            },
+                            "drag": false,
+                            "builderMode": false
                           }
                         }
                       }
@@ -1559,7 +1625,7 @@
                   "type": "gt-accordion-title-ultimate",
                   "props": {
                     "id": "accordion-title-ultimate-2-e78de610-0a9e-4f33-80ff-e6933157743d",
-                    "title": "How do I deploy a website built with Geeth.io?",
+                    "title": "Do I need coding knowledge to use geeth.io?",
                     "collapsed": true,
                     "position": "right",
                     "drag": false,
@@ -1587,12 +1653,14 @@
                           "type": "gt-text-ultimate",
                           "props": {
                             "id": "gt-text-ultimate-1-71006ffa-7101-4a8d-8bad-6094abdbaa11",
-                            "value": "You can deploy the production build to platforms like Firebase, Netlify, or AWS. For Firebase, use your credentials to deploy.",
+                            "value": "No coding required! Designed for non-technical users, designers, and business owners. Developers can also use it for rapid prototyping.",
                             "size": "s",
                             "style": {
                               "fontWeight": "100",
                               "fontSize": "20px"
-                            }
+                            },
+                            "drag": false,
+                            "builderMode": false
                           }
                         }
                       }
