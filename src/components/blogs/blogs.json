@@ -1,0 +1,895 @@
+{
+  "layout": {
+    "sections": [
+      {
+        "partials": [
+          {
+            "component": {
+              "type": "gt-container-ultimate",
+              "props": {
+                "style": {
+                  "marginTop": "120px"
+                },
+                "cssClass": "gt-padding-l gt-align-center",
+                "gap": "l"
+              }
+            },
+            "partials": [
+              {
+                "component": {
+                  "type": "gt-text-ultimate",
+                  "props": {
+                    "value": "Blogs",
+                    "size": "l",
+                    "style": {
+                      "color": "#2aa0ea"
+                    },
+                    "cssClass": "gt-text-bold"
+                  }
+                }
+              },
+              {
+                "component": {
+                  "type": "gt-container-ultimate",
+                  "props": {
+                    "id": "gt-container-ultimate-1-75f80035-c85d-4fc3-902a-f53e3952455b",
+                    "style": {
+                      "minWidth": "100px",
+                      "backgroundColor": "#e7eff4",
+                      "borderRadius": "24px"
+                    },
+                    "drag": false
+                  }
+                },
+                "partials": [
+                  {
+                    "component": {
+                      "type": "gt-container-ultimate",
+                      "props": {
+                        "id": "gt-container-ultimate-1-1773247784555-jtil53xm2-62348f91-6206-4f6a-aaed-a6968e0396fd-598786b1-3fac-4942-8aaf-20e4dedb339b",
+                        "style": {
+                          "minWidth": "100px"
+                        },
+                        "drag": false,
+                        "cssClass": "gt-content-center gt-padding-l"
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-container-ultimate",
+                          "props": {
+                            "id": "gt-container-ultimate-1-4441e723-6517-46f6-837c-31a433e338db",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "drag": false,
+                            "cssClass": "gt-grid-3-col"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-card-ultimate",
+                              "props": {
+                                "id": "gt-card-ultimate-1-bd84bfac-596e-49cd-88bc-2aaf1d493d02",
+                                "style": {
+                                  "minWidth": "100px"
+                                },
+                                "builderMode": false,
+                                "drag": false,
+                                "cssClass": "gt-box-shadow gt-padding-l",
+                                "gap": "m"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-img-ultimate",
+                                  "props": {
+                                    "id": "gt-img-ultimate-1-53351a01-c0c5-45f2-8db5-751fa7eaca9f",
+                                    "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/blog-images/Professional+recruitment+marketing+header+2026.png",
+                                    "alt": "Placeholder image",
+                                    "style": {
+                                      "width": "100%",
+                                      "height": "100%",
+                                      "objectFit": "cover"
+                                    },
+                                    "cssClass": "gt-width-100 gt-round-border-m"
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-text-ultimate-1-58af395f-af74-49a2-a6e2-052948153173",
+                                    "value": "company",
+                                    "size": "s",
+                                    "style": {
+                                      "color": "#528dcb",
+                                      "border-top-left-radius": "40px",
+                                      "border-top-right-radius": "40px",
+                                      "border-bottom-left-radius": "40px",
+                                      "border-bottom-right-radius": "40px",
+                                      "border-style": "solid",
+                                      "border-width": "1px",
+                                      "border-color": "#3b8dc4",
+                                      "paddingTop": "2px",
+                                      "paddingBottom": "4px",
+                                      "paddingLeft": "9px",
+                                      "paddingRight": "9px",
+                                      "backgroundColor": "#e5f5ff"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-text-ultimate-2-80037013-8668-46be-ab37-30692ba5799e",
+                                    "value": "Screening in Recruitment: Everything You Need to Know",
+                                    "size": "m",
+                                    "style": {
+                                      "color": "#50a1d3",
+                                      "fontWeight": "600"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-text-ultimate-1-18f1bcea-ffdd-4381-a618-a20d21180756",
+                                    "value": "Explore everything you need to know about screening in recruitment to find top candidates faster and make smarter, more confident hiring decisions.",
+                                    "size": "s"
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-container-ultimate",
+                                  "props": {
+                                    "id": "gt-container-ultimate-1-9028c0aa-98d5-4713-8c20-2abc13827164",
+                                    "style": {
+                                      "minWidth": "100px"
+                                    },
+                                    "drag": false,
+                                    "cssClass": "gt-align-center",
+                                    "orientation": "horizontal",
+                                    "gap": "l"
+                                  }
+                                },
+                                "partials": [
+                                  {
+                                    "component": {
+                                      "type": "gt-img-ultimate",
+                                      "props": {
+                                        "id": "gt-img-ultimate-1-e3231735-c933-49ba-b896-1f3ae63d2584",
+                                        "src": "https://media.licdn.com/dms/image/v2/D5603AQFliouRArEVqA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1690912311589?e=2147483647&v=beta&t=3R6d4y2CEqot1PA6hNeSf-Suk1_RuCsgE-z_F0t7yjY",
+                                        "alt": "Placeholder image",
+                                        "style": {
+                                          "width": "40px",
+                                          "height": "40px",
+                                          "objectFit": "cover",
+                                          "border-top-left-radius": "50px",
+                                          "border-top-right-radius": "50px",
+                                          "border-bottom-left-radius": "50px",
+                                          "border-bottom-right-radius": "50px",
+                                          "border-style": "solid",
+                                          "border-width": "1px",
+                                          "border-color": "#2e4f7a"
+                                        }
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "component": {
+                                      "type": "gt-text-ultimate",
+                                      "props": {
+                                        "id": "gt-text-ultimate-1-1847844e-9244-44e3-b4c8-1394aa18af5f",
+                                        "value": "Geeth Mohan Chowdary Marathi",
+                                        "size": "s",
+                                        "style": {
+                                          "color": "#4899cb",
+                                          "fontWeight": "600"
+                                        }
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-card-ultimate",
+                              "props": {
+                                "id": "gt-card-ultimate-1-99ed4b92-e378-4f8a-8310-d3c8991e6cb7",
+                                "style": {
+                                  "minWidth": "100px"
+                                },
+                                "builderMode": false,
+                                "drag": false,
+                                "cssClass": "gt-box-shadow gt-padding-l",
+                                "gap": "m"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-img-ultimate",
+                                  "props": {
+                                    "id": "gt-img-ultimate-1-e73b38e8-536c-41b3-8e36-9278c0cb65b1",
+                                    "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/blog-images/Drag+and+drop+feature+for+recruitment.png",
+                                    "alt": "Placeholder image",
+                                    "style": {
+                                      "width": "100%",
+                                      "height": "100%",
+                                      "objectFit": "cover"
+                                    },
+                                    "cssClass": "gt-width-100 gt-round-border-m"
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-text-ultimate-1-4b4117ec-2060-4d15-a046-70b42562b157",
+                                    "value": "company",
+                                    "size": "s",
+                                    "style": {
+                                      "color": "#528dcb",
+                                      "border-top-left-radius": "50px",
+                                      "border-top-right-radius": "50px",
+                                      "border-bottom-left-radius": "50px",
+                                      "border-bottom-right-radius": "50px",
+                                      "border-style": "solid",
+                                      "border-width": "1px",
+                                      "border-color": "#3b8dc4",
+                                      "backgroundColor": "#e5f5ff",
+                                      "paddingTop": "2px",
+                                      "paddingBottom": "4px",
+                                      "paddingRight": "9px",
+                                      "paddingLeft": "9px"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-text-ultimate-2-7a6ea65a-4e3a-4d78-a3ec-5ba7be8b7113",
+                                    "value": "Drag & Drop Feature: Simplify Candidate Organization",
+                                    "size": "m",
+                                    "style": {
+                                      "color": "#50a1d3",
+                                      "fontWeight": "600"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-text-ultimate-1-8024e8f3-a0dc-4649-ad00-4eee2ff49c95",
+                                    "value": "Explore how drag and drop functionality helps organize candidate profiles faster, streamline recruitment workflows, and manage hiring processes more efficiently.",
+                                    "size": "s"
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-container-ultimate",
+                                  "props": {
+                                    "id": "gt-container-ultimate-1-6381200e-7e7b-4d48-bd43-19eea46f79cd",
+                                    "style": {
+                                      "minWidth": "100px"
+                                    },
+                                    "drag": false,
+                                    "cssClass": "gt-align-center",
+                                    "gap": "l",
+                                    "orientation": "horizontal"
+                                  }
+                                },
+                                "partials": [
+                                  {
+                                    "component": {
+                                      "type": "gt-img-ultimate",
+                                      "props": {
+                                        "id": "gt-img-ultimate-1-ec4b9a82-d146-44c6-b956-3bb2ac768c3e",
+                                        "src": "https://media.licdn.com/dms/image/v2/D5603AQFliouRArEVqA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1690912311589?e=2147483647&v=beta&t=3R6d4y2CEqot1PA6hNeSf-Suk1_RuCsgE-z_F0t7yjY",
+                                        "alt": "Placeholder image",
+                                        "style": {
+                                          "width": "40px",
+                                          "height": "40%",
+                                          "objectFit": "cover",
+                                          "border-top-left-radius": "50px",
+                                          "border-top-right-radius": "50px",
+                                          "border-bottom-left-radius": "50px",
+                                          "border-bottom-right-radius": "50px",
+                                          "border-style": "solid",
+                                          "border-width": "1px",
+                                          "border-color": "#2e4f7a"
+                                        }
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "component": {
+                                      "type": "gt-text-ultimate",
+                                      "props": {
+                                        "id": "gt-text-ultimate-1-2c0d72f3-9272-481f-94ea-1131a27d93ae",
+                                        "value": "Geeth Mohan Chowdary Marathi",
+                                        "size": "s",
+                                        "style": {
+                                          "color": "#4899cb",
+                                          "fontWeight": "600"
+                                        }
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-card-ultimate",
+                              "props": {
+                                "id": "gt-card-ultimate-1-b087f052-b870-41c7-ab6e-32420e214612",
+                                "style": {
+                                  "minWidth": "100px"
+                                },
+                                "builderMode": false,
+                                "drag": false,
+                                "cssClass": "gt-box-shadow gt-padding-l",
+                                "gap": "m"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-img-ultimate",
+                                  "props": {
+                                    "id": "gt-img-ultimate-1-b40d1c45-6d1e-46cb-9f48-9da6a00952fb",
+                                    "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/blog-images/AI-powered+development+in+focus.png",
+                                    "alt": "Placeholder image",
+                                    "style": {
+                                      "width": "100%",
+                                      "height": "100%",
+                                      "objectFit": "cover"
+                                    },
+                                    "cssClass": "gt-width-100 gt-round-border-m"
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-text-ultimate-1-a29ae72c-08df-43ec-9086-86b1480ef260",
+                                    "value": "company",
+                                    "size": "s",
+                                    "style": {
+                                      "color": "#528dcb",
+                                      "border-top-left-radius": "40px",
+                                      "border-top-right-radius": "40px",
+                                      "border-bottom-left-radius": "40px",
+                                      "border-bottom-right-radius": "40px",
+                                      "border-style": "solid",
+                                      "border-width": "1px",
+                                      "border-color": "#3b8dc4",
+                                      "backgroundColor": "#e5f5ff",
+                                      "paddingTop": "2px",
+                                      "paddingBottom": "4px",
+                                      "paddingRight": "9px",
+                                      "paddingLeft": "9px"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-text-ultimate-2-31e138eb-c147-4b4c-8f0b-ab93af1877e1",
+                                    "value": "AI-Powered Development Leverage artificial intelligence",
+                                    "size": "m",
+                                    "style": {
+                                      "color": "#50a1d3",
+                                      "fontWeight": "600"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-text-ultimate-1-8adb9452-3634-46e0-b8ff-ecf968bf8e4f",
+                                    "value": "Discover how artificial intelligence enables smarter development by automating processes, improving decision making, and helping teams build intelligent.",
+                                    "size": "s"
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-container-ultimate",
+                                  "props": {
+                                    "id": "gt-container-ultimate-1-5b4d40d0-c791-464d-9a39-38bb27ff6799",
+                                    "style": {
+                                      "minWidth": "100px"
+                                    },
+                                    "drag": false,
+                                    "gap": "l",
+                                    "cssClass": "gt-align-center",
+                                    "orientation": "horizontal"
+                                  }
+                                },
+                                "partials": [
+                                  {
+                                    "component": {
+                                      "type": "gt-img-ultimate",
+                                      "props": {
+                                        "id": "gt-img-ultimate-1-79dc4df8-7701-4f01-9ddd-d20cac16f8e5",
+                                        "src": "https://media.licdn.com/dms/image/v2/D5603AQFliouRArEVqA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1690912311589?e=2147483647&v=beta&t=3R6d4y2CEqot1PA6hNeSf-Suk1_RuCsgE-z_F0t7yjY",
+                                        "alt": "Placeholder image",
+                                        "style": {
+                                          "width": "40px",
+                                          "height": "40px",
+                                          "objectFit": "cover",
+                                          "border-top-left-radius": "50px",
+                                          "border-top-right-radius": "50px",
+                                          "border-bottom-left-radius": "50px",
+                                          "border-bottom-right-radius": "50px",
+                                          "border-style": "solid",
+                                          "border-width": "1px",
+                                          "border-color": "#2e4f7a"
+                                        }
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "component": {
+                                      "type": "gt-text-ultimate",
+                                      "props": {
+                                        "id": "gt-text-ultimate-1-594084f1-bed5-4103-9f14-afebaafd0706",
+                                        "value": "Geeth Mohan Chowdary Marathi",
+                                        "size": "s",
+                                        "style": {
+                                          "color": "#4899cb",
+                                          "fontWeight": "600"
+                                        }
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-card-ultimate",
+                              "props": {
+                                "id": "gt-card-ultimate-1-445fd01e-68fe-4fef-bab8-a70d4e31d337",
+                                "style": {
+                                  "minWidth": "100px"
+                                },
+                                "builderMode": false,
+                                "drag": false,
+                                "cssClass": "gt-box-shadow gt-padding-l",
+                                "gap": "m"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-img-ultimate",
+                                  "props": {
+                                    "id": "gt-img-ultimate-1-52acc0c0-612d-466f-b8a9-2df7f8ca51a3",
+                                    "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/blog-images/ERP-level+systems+in+action.png",
+                                    "alt": "Placeholder image",
+                                    "style": {
+                                      "width": "100%",
+                                      "height": "100%",
+                                      "objectFit": "cover"
+                                    },
+                                    "cssClass": "gt-width-100 gt-round-border-m"
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-text-ultimate-1-32640ff1-5054-4739-a3d3-1c041d4faeba",
+                                    "value": "company",
+                                    "size": "s",
+                                    "style": {
+                                      "color": "#528dcb",
+                                      "border-top-left-radius": "40px",
+                                      "border-top-right-radius": "40px",
+                                      "border-bottom-left-radius": "40px",
+                                      "border-bottom-right-radius": "40px",
+                                      "border-style": "solid",
+                                      "border-width": "1px",
+                                      "border-color": "#3b8dc4",
+                                      "paddingTop": "2px",
+                                      "paddingBottom": "4px",
+                                      "paddingRight": "9px",
+                                      "paddingLeft": "9px",
+                                      "backgroundColor": "#e5f5ff"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-text-ultimate-2-bfb6d895-09e3-4271-b702-ada2009d0727",
+                                    "value": "ERP-Level Systems: Build Scalable Enterprise Applications",
+                                    "size": "m",
+                                    "style": {
+                                      "color": "#50a1d3",
+                                      "fontWeight": "600"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-text-ultimate-1-2f1292e9-e8b7-4d8f-896f-8bbf309d11c2",
+                                    "value": "Create powerful ERP systems, dashboards, and internal tools to manage complex business operations efficiently with scalable architecture, advanced customization, and high-performance.",
+                                    "size": "s"
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-container-ultimate",
+                                  "props": {
+                                    "id": "gt-container-ultimate-1-11f1732e-c708-436f-8833-7568ca086d28",
+                                    "style": {
+                                      "minWidth": "100px"
+                                    },
+                                    "drag": false,
+                                    "cssClass": "gt-align-center",
+                                    "gap": "l",
+                                    "orientation": "horizontal"
+                                  }
+                                },
+                                "partials": [
+                                  {
+                                    "component": {
+                                      "type": "gt-img-ultimate",
+                                      "props": {
+                                        "id": "gt-img-ultimate-1-57783b99-1253-4b85-9523-fd2be5a53109",
+                                        "src": "https://media.licdn.com/dms/image/v2/D5603AQFliouRArEVqA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1690912311589?e=2147483647&v=beta&t=3R6d4y2CEqot1PA6hNeSf-Suk1_RuCsgE-z_F0t7yjY",
+                                        "alt": "Placeholder image",
+                                        "style": {
+                                          "width": "40px",
+                                          "height": "40px",
+                                          "objectFit": "cover",
+                                          "border-top-left-radius": "50px",
+                                          "border-top-right-radius": "50px",
+                                          "border-bottom-left-radius": "50px",
+                                          "border-bottom-right-radius": "50px",
+                                          "border-style": "solid",
+                                          "border-width": "1px",
+                                          "border-color": "#2e4f7a"
+                                        }
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "component": {
+                                      "type": "gt-text-ultimate",
+                                      "props": {
+                                        "id": "gt-text-ultimate-1-88b2be01-b7f6-4674-8d57-126277d1e150",
+                                        "value": "Geeth Mohan Chowdary Marathi",
+                                        "size": "s",
+                                        "style": {
+                                          "color": "#4899cb",
+                                          "fontWeight": "600"
+                                        }
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-card-ultimate",
+                              "props": {
+                                "id": "gt-card-ultimate-1-52f7e41d-02f6-4e15-a5b1-b76f93de22bf",
+                                "style": {
+                                  "minWidth": "100px"
+                                },
+                                "builderMode": false,
+                                "drag": false,
+                                "cssClass": "gt-box-shadow gt-padding-l",
+                                "gap": "m"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-img-ultimate",
+                                  "props": {
+                                    "id": "gt-img-ultimate-1-0146e010-83c1-4e04-b332-4fe960f8b887",
+                                    "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/blog-images/DevOps+management+for+efficient+deployments.png",
+                                    "alt": "Placeholder image",
+                                    "style": {
+                                      "width": "100%",
+                                      "height": "100%",
+                                      "objectFit": "cover"
+                                    },
+                                    "cssClass": "gt-width-100 gt-round-border-m"
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-text-ultimate-1-f16e550f-db37-41f3-8dda-5aa2301e65ac",
+                                    "value": "company",
+                                    "size": "s",
+                                    "style": {
+                                      "color": "#528dcb",
+                                      "border-top-left-radius": "40px",
+                                      "border-top-right-radius": "40px",
+                                      "border-bottom-left-radius": "40px",
+                                      "border-bottom-right-radius": "40px",
+                                      "border-style": "solid",
+                                      "border-width": "1px",
+                                      "border-color": "#2e4f7a",
+                                      "paddingTop": "2px",
+                                      "paddingBottom": "4px",
+                                      "paddingRight": "9px",
+                                      "paddingLeft": "9px",
+                                      "backgroundColor": "#e5f5ff"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-title-ultimate",
+                                  "props": {
+                                    "id": "gt-title-ultimate-1-bdbb93b6-006f-400a-9483-8eeb41be06fa",
+                                    "value": "DevOps Management for Faster and Reliable Deployments",
+                                    "size": "m",
+                                    "style": {
+                                      "color": "#50a1d3",
+                                      "fontWeight": "600"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-text-ultimate-1-587dbb82-376c-4fae-9cff-288813cb56d2",
+                                    "value": "Deploy applications faster with efficient DevOps management that supports multi-cloud environments, automated pipelines, and simple deployment processes anyone can manage easily.",
+                                    "size": "s"
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-container-ultimate",
+                                  "props": {
+                                    "id": "gt-container-ultimate-1-8449e3de-f339-4680-a356-776333d3264a",
+                                    "style": {
+                                      "minWidth": "100px"
+                                    },
+                                    "drag": false,
+                                    "cssClass": "gt-align-center",
+                                    "orientation": "horizontal",
+                                    "gap": "l"
+                                  }
+                                },
+                                "partials": [
+                                  {
+                                    "component": {
+                                      "type": "gt-img-ultimate",
+                                      "props": {
+                                        "id": "gt-img-ultimate-1-6c59bc4e-10ea-4f07-9ff2-05f790b2c2c4",
+                                        "src": "https://media.licdn.com/dms/image/v2/D5603AQFliouRArEVqA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1690912311589?e=2147483647&v=beta&t=3R6d4y2CEqot1PA6hNeSf-Suk1_RuCsgE-z_F0t7yjY",
+                                        "alt": "Placeholder image",
+                                        "style": {
+                                          "width": "40px",
+                                          "height": "40px",
+                                          "objectFit": "cover",
+                                          "border-top-left-radius": "50px",
+                                          "border-top-right-radius": "50px",
+                                          "border-bottom-left-radius": "50px",
+                                          "border-bottom-right-radius": "50px",
+                                          "border-style": "solid",
+                                          "border-width": "1px",
+                                          "border-color": "#2e4f7a"
+                                        }
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "component": {
+                                      "type": "gt-text-ultimate",
+                                      "props": {
+                                        "id": "gt-text-ultimate-1-34f9c753-873c-4379-a39a-06a8aeb09237",
+                                        "value": "Geeth Mohan Chowdary Marathi",
+                                        "size": "s",
+                                        "style": {
+                                          "color": "#4899cb",
+                                          "fontWeight": "600"
+                                        }
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-card-ultimate",
+                              "props": {
+                                "id": "gt-card-ultimate-1-40e16191-3229-457a-804e-6f843ea2c829",
+                                "style": {
+                                  "minWidth": "100px"
+                                },
+                                "builderMode": false,
+                                "drag": false,
+                                "cssClass": "gt-box-shadow gt-padding-l",
+                                "gap": "m"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-img-ultimate",
+                                  "props": {
+                                    "id": "gt-img-ultimate-1-28bf8904-84ad-42df-add7-fb483c47c887",
+                                    "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/blog-images/Modern+HRMS+solutions+for+a+smarter+workforce.png",
+                                    "alt": "Placeholder image",
+                                    "style": {
+                                      "width": "100%",
+                                      "height": "100%",
+                                      "objectFit": "cover"
+                                    },
+                                    "cssClass": "gt-width-100 gt-round-border-m"
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-text-ultimate-1-b60bf226-5c7f-4fd3-a69f-f9ef831bb310",
+                                    "value": "company",
+                                    "size": "s",
+                                    "style": {
+                                      "color": "#528dcb",
+                                      "border-top-left-radius": "40px",
+                                      "border-top-right-radius": "40px",
+                                      "border-bottom-left-radius": "40px",
+                                      "border-bottom-right-radius": "40px",
+                                      "border-style": "solid",
+                                      "border-width": "1px",
+                                      "border-color": "#3b8dc4",
+                                      "paddingTop": "2px",
+                                      "paddingBottom": "4px",
+                                      "paddingRight": "9px",
+                                      "marginLeft": "1px",
+                                      "paddingLeft": "9px",
+                                      "backgroundColor": "#e5f5ff"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-text-ultimate-2-d0b1eb7c-59ab-432d-80b6-927dc2fd6db4",
+                                    "value": "Modern HRMS Solutions for Smart Workforce Management",
+                                    "size": "m",
+                                    "style": {
+                                      "color": "#50a1d3",
+                                      "fontWeight": "600"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-text-ultimate-1-d87394d9-9a28-4db4-8efe-a7b5627e9802",
+                                    "value": "Manage employees, recruitment, payroll, and performance in one powerful HRMS platform designed to simplify HR operations and improve productivity using modern technology.",
+                                    "size": "s"
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-container-ultimate",
+                                  "props": {
+                                    "id": "gt-container-ultimate-1-9a21e089-1ce8-43f4-a8ee-519aae5c0cc0",
+                                    "style": {
+                                      "minWidth": "100px"
+                                    },
+                                    "drag": false,
+                                    "cssClass": "gt-align-center",
+                                    "orientation": "horizontal",
+                                    "gap": "l"
+                                  }
+                                },
+                                "partials": [
+                                  {
+                                    "component": {
+                                      "type": "gt-img-ultimate",
+                                      "props": {
+                                        "id": "gt-img-ultimate-1-e6526065-828f-4527-a145-227ea9ed3c5e",
+                                        "src": "https://media.licdn.com/dms/image/v2/D5603AQFliouRArEVqA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1690912311589?e=2147483647&v=beta&t=3R6d4y2CEqot1PA6hNeSf-Suk1_RuCsgE-z_F0t7yjY",
+                                        "alt": "Placeholder image",
+                                        "style": {
+                                          "width": "40px",
+                                          "height": "40px",
+                                          "objectFit": "cover",
+                                          "border-top-left-radius": "50px",
+                                          "border-top-right-radius": "50px",
+                                          "border-bottom-left-radius": "50px",
+                                          "border-bottom-right-radius": "50px",
+                                          "border-style": "solid",
+                                          "border-width": "1px",
+                                          "border-color": "#2e4f7a"
+                                        }
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "component": {
+                                      "type": "gt-text-ultimate",
+                                      "props": {
+                                        "id": "gt-text-ultimate-1-9ca49b98-85d3-4686-b7fc-80c2e46ca085",
+                                        "value": "Geeth Mohan Chowdary Marathi",
+                                        "size": "s",
+                                        "style": {
+                                          "color": "#4899cb",
+                                          "fontWeight": "600"
+                                        }
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "conditions": []
+}

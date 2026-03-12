@@ -119,6 +119,33 @@
                       }
                     ]
                   },
+                   {
+                    "component": {
+                      "type": "gt-button-ultimate",
+                      "props": {
+                        "id": "gt-button-ultimate-one-blogs-59e6b2ff-3d97-4f9c-a294-478f635e6b2b",
+                        "color": "primary",
+                        "variant": "clear",
+                        "handleableEvents": [
+                          "click"
+                        ],
+                        "drag": false,
+                        "builderMode": false
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-text-ultimate",
+                          "props": {
+                            "id": "gt-button-ultimate-text-one-blogs-60603572-3120-4d46-ad9e-3badb32ff9e8",
+                            "value": "Blogs",
+                            "size": "s"
+                          }
+                        }
+                      }
+                    ]
+                  },
                   {
                     "component": {
                       "type": "gt-button-ultimate",
@@ -1303,6 +1330,64 @@
             "type": "navigate",
             "props": {
               "to": "/products"
+            }
+          }
+        ],
+        "run": []
+      }
+    },
+    {
+      "name": "",
+      "description": "",
+      "when": {
+        "ref": {
+          "id": "gt-button-ultimate-one-blogs-59e6b2ff-3d97-4f9c-a294-478f635e6b2b",
+          "accessor": ""
+        }
+      },
+      "on": {
+        "events": [
+          {
+            "type": "click"
+          }
+        ],
+        "directives": []
+      },
+      "then": {
+        "effect": [
+          {
+            "type": "navigate",
+            "props": {
+              "to": "/blogs"
+            }
+          }
+        ],
+        "run": []
+      }
+    },
+      {
+      "name": "",
+      "description": "",
+      "when": {
+        "ref": {
+          "id": "gt-button-ultimate-one-aaf7e0c3-16bd-49c1-829f-574bea74923b",
+          "accessor": ""
+        }
+      },
+      "on": {
+        "events": [
+          {
+            "type": "click"
+          }
+        ],
+        "directives": []
+      },
+      "then": {
+        "effect": [
+          {
+            "type": "navigate",
+            "props": {
+              "to": "/blogs"
             }
           }
         ],
