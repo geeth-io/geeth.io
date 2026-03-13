@@ -319,149 +319,9 @@
                 "component": {
                   "type": "gt-iterator-ultimate",
                   "props": {
-                    "id": "jobs-iterator-b5095ee1-f665-4a6d-bc9f-0f60207fb6c5",
-                    "register": "JobPostingData",
-                    "cssClass": "gt-grid-3-col",
-                    "value": {
-                      "total": 4,
-                      "data": [
-                        {
-                          "_id": "69afeed7d4a6c1e6cfb0b2bf",
-                          "id": "ENG-003",
-                          "title": "Backend Engineer",
-                          "level": "Mid-level",
-                          "type": "Full-time",
-                          "location": "Pune, India",
-                          "remote": false,
-                          "about": "Develop scalable APIs and backend services to power reliable and high-performance web and mobile applications.",
-                          "responsibilities": [
-                            "Develop and maintain RESTful APIs using Node.js and Express",
-                            "Design and maintain database schemas using PostgreSQL",
-                            "Write scalable and secure backend services",
-                            "Collaborate with frontend developers to define API contracts",
-                            "Implement caching and performance optimizations",
-                            "Write automated tests and participate in code reviews"
-                          ],
-                          "requirements": [
-                            "3+ years of backend development experience",
-                            "Strong experience with Node.js and Express or NestJS",
-                            "Experience working with relational databases such as PostgreSQL or MySQL",
-                            "Understanding of authentication systems such as JWT and OAuth",
-                            "Experience with Docker and cloud platforms (AWS preferred)",
-                            "Knowledge of CI/CD practices"
-                          ],
-                          "postedAt": "2026-02-25",
-                          "closingDate": "2026-04-20",
-                          "status": "open",
-                          "createdAt": "2026-03-10T10:13:43.561Z",
-                          "updatedAt": "2026-03-10T10:13:43.561Z",
-                          "__v": 0
-                        },
-                        {
-                          "_id": "69afee7ad4a6c1e6cfb0b2bd",
-                          "id": "ENG-004",
-                          "title": "DevOps Engineer",
-                          "level": "Senior",
-                          "type": "Full-time",
-                          "location": "Chennai, India",
-                          "remote": true,
-                          "about": "Build and maintain scalable infrastructure and automate deployment pipelines for reliable systems.",
-                          "responsibilities": [
-                            "Design and manage cloud infrastructure using AWS",
-                            "Build and maintain CI/CD pipelines using GitHub Actions",
-                            "Automate infrastructure provisioning using Terraform",
-                            "Monitor system performance and implement reliability improvements",
-                            "Manage containerized workloads using Docker and Kubernetes",
-                            "Collaborate with engineering teams to improve deployment processes"
-                          ],
-                          "requirements": [
-                            "5+ years of DevOps or infrastructure engineering experience",
-                            "Strong experience with AWS services (EC2, S3, RDS, CloudWatch)",
-                            "Hands-on experience with Docker and Kubernetes",
-                            "Experience with Infrastructure as Code tools such as Terraform",
-                            "Experience building CI/CD pipelines",
-                            "Strong scripting skills with Bash or Python"
-                          ],
-                          "postedAt": "2026-03-03",
-                          "closingDate": "2026-04-30",
-                          "status": "open",
-                          "createdAt": "2026-03-10T10:12:10.105Z",
-                          "updatedAt": "2026-03-10T10:12:10.105Z",
-                          "__v": 0
-                        },
-                        {
-                          "_id": "69afcc2dd4a6c1e6cfb0b23e",
-                          "id": "ENG-002",
-                          "title": "Frontend Engineer",
-                          "level": "Mid-level",
-                          "type": "Full-time",
-                          "location": "Bengaluru, India",
-                          "remote": true,
-                          "about": "Build modern, high-performance web interfaces using Angular and deliver seamless user experiences.",
-                          "responsibilities": [
-                            "Develop responsive user interfaces using React and TypeScript",
-                            "Collaborate with UX designers to implement pixel-perfect designs",
-                            "Optimize applications for maximum speed and scalability",
-                            "Write unit and integration tests using Jest and React Testing Library",
-                            "Work with backend engineers to integrate REST and GraphQL APIs",
-                            "Participate in code reviews and contribute to frontend architecture discussions"
-                          ],
-                          "requirements": [
-                            "3+ years of frontend development experience",
-                            "Strong experience with React, JavaScript, and TypeScript",
-                            "Experience with modern CSS frameworks such as Tailwind or Styled Components",
-                            "Familiarity with REST APIs and frontend state management (Redux, Zustand, or similar)",
-                            "Experience with Git and collaborative development workflows",
-                            "Good communication and teamwork skills"
-                          ],
-                          "postedAt": "2026-02-20",
-                          "closingDate": "2026-04-10",
-                          "status": "open",
-                          "createdAt": "2026-03-10T07:45:49.781Z",
-                          "updatedAt": "2026-03-10T07:45:49.781Z",
-                          "__v": 0
-                        },
-                        {
-                          "_id": "69afcc08d4a6c1e6cfb0b23c",
-                          "id": "QA-001",
-                          "title": "Senior QA Engineer",
-                          "level": "Senior",
-                          "type": "Full-time",
-                          "location": "Hyderabad, India",
-                          "remote": false,
-                          "about": "Ensure software quality through testing, automation, and continuous validation of features.",
-                          "responsibilities": [
-                            "Design and execute detailed test plans, test cases, and testing strategies for new and existing features",
-                            "Build and maintain automated test suites for web applications and APIs",
-                            "Collaborate with product managers and developers to understand requirements and define acceptance criteria",
-                            "Perform functional, regression, integration, and end-to-end testing",
-                            "Identify, document, and track bugs and ensure timely resolution",
-                            "Integrate automated tests into CI/CD pipelines to support continuous delivery",
-                            "Participate in sprint planning, reviews, and retrospectives to advocate for product quality",
-                            "Analyze test results and work closely with engineers to resolve defects",
-                            "Continuously improve QA processes, tools, and testing frameworks"
-                          ],
-                          "requirements": [
-                            "4+ years of experience in software quality assurance or testing",
-                            "Strong experience with automated testing frameworks such as Playwright, Cypress, or Selenium",
-                            "Proficiency in JavaScript or TypeScript for writing automated tests",
-                            "Experience testing RESTful APIs using tools like Postman, Supertest, or similar",
-                            "Solid understanding of software development lifecycle (SDLC) and Agile methodologies",
-                            "Experience working with CI/CD pipelines such as GitHub Actions, GitLab CI, or Jenkins",
-                            "Strong debugging, analytical, and problem-solving skills",
-                            "Excellent written and verbal communication skills"
-                          ],
-                          "postedAt": "2026-03-01",
-                          "closingDate": "2026-04-15",
-                          "status": "open",
-                          "createdAt": "2026-03-10T07:45:12.526Z",
-                          "updatedAt": "2026-03-10T07:45:12.526Z",
-                          "__v": 0
-                        }
-                      ]
-                    },
-                    "drag": false,
-                    "builderMode": false
+                    "id": "jobs-iterator",
+                    "register": "jobdata",
+                    "gap": "m"
                   }
                 },
                 "partials": [
@@ -469,14 +329,12 @@
                     "component": {
                       "type": "gt-card-fairy-ultimate",
                       "props": {
-                        "id": "card-job-2f3cb432-1dec-46f5-9f75-365b3499a411",
-                        "cssClass": "gt-padding-l",
+                        "id": "card-job",
+                        "cssClass": "gt-padding-l gt-content-center",
                         "gap": "s",
                         "style": {
                           "backgroundColor": "#fafdff"
-                        },
-                        "drag": false,
-                        "builderMode": false
+                        }
                       }
                     },
                     "partials": [
@@ -484,13 +342,11 @@
                         "component": {
                           "type": "gt-title-ultimate",
                           "props": {
-                            "id": "job-title-72cedf08-616a-48cf-ac52-9de83dcb197d",
+                            "id": "job-title",
                             "size": "s",
                             "color": "primary",
-                            "register": "JobPostingData.data.title",
-                            "cssClass": "gt-text-extrabold",
-                            "drag": false,
-                            "builderMode": false
+                            "register": "jobdata.data.title",
+                            "cssClass": "gt-text-extrabold"
                           }
                         }
                       },
@@ -498,11 +354,9 @@
                         "component": {
                           "type": "gt-container-ultimate",
                           "props": {
-                            "id": "job-details-165e0fa6-0a19-4628-9d5d-cd47c8e14917",
+                            "id": "job-details",
                             "orientation": "horizontal",
-                            "gap": "m",
-                            "drag": false,
-                            "builderMode": false
+                            "gap": "m"
                           }
                         },
                         "partials": [
@@ -510,12 +364,10 @@
                             "component": {
                               "type": "gt-chip-ultimate",
                               "props": {
-                                "id": "job-chip-location-ebdaaa04-7f7f-4f1a-b650-5bda36aa4504",
+                                "id": "job-chip-location",
                                 "orientation": "horizontal",
                                 "size": "s",
-                                "gap": "s",
-                                "drag": false,
-                                "builderMode": false
+                                "gap": "s"
                               }
                             },
                             "partials": [
@@ -523,11 +375,9 @@
                                 "component": {
                                   "type": "gt-icon-ultimate",
                                   "props": {
-                                    "id": "job-icon-location-36535a0b-0863-47c2-9e22-970e348a7ab8",
+                                    "id": "job-icon-location",
                                     "name": "location-outline",
-                                    "size": "s",
-                                    "drag": false,
-                                    "builderMode": false
+                                    "size": "s"
                                   }
                                 }
                               },
@@ -535,11 +385,9 @@
                                 "component": {
                                   "type": "gt-text-ultimate",
                                   "props": {
-                                    "id": "job-location-a6815575-da88-40b9-9de9-fff2ce29fb07",
-                                    "register": "JobPostingData.data.location",
-                                    "size": "xs",
-                                    "drag": false,
-                                    "builderMode": false
+                                    "id": "job-location",
+                                    "register": "jobdata.data.location",
+                                    "size": "xs"
                                   }
                                 }
                               }
@@ -549,12 +397,10 @@
                             "component": {
                               "type": "gt-chip-ultimate",
                               "props": {
-                                "id": "job-chip-level-5a158f17-a4da-4d75-8dbd-e6818675bac2",
+                                "id": "job-chip-level",
                                 "orientation": "horizontal",
                                 "size": "s",
-                                "gap": "s",
-                                "drag": false,
-                                "builderMode": false
+                                "gap": "s"
                               }
                             },
                             "partials": [
@@ -562,11 +408,9 @@
                                 "component": {
                                   "type": "gt-icon-ultimate",
                                   "props": {
-                                    "id": "job-icon-level-8d7f5fc7-4499-4ba3-93f1-3467c2275f6a",
+                                    "id": "job-icon-level",
                                     "name": "signal",
-                                    "size": "s",
-                                    "drag": false,
-                                    "builderMode": false
+                                    "size": "s"
                                   }
                                 }
                               },
@@ -574,11 +418,9 @@
                                 "component": {
                                   "type": "gt-text-ultimate",
                                   "props": {
-                                    "id": "job-level-201b855e-6edc-4ac7-bd30-7cff7c649284",
-                                    "register": "JobPostingData.data.level",
-                                    "size": "xs",
-                                    "drag": false,
-                                    "builderMode": false
+                                    "id": "job-level",
+                                    "register": "jobdata.data.level",
+                                    "size": "xs"
                                   }
                                 }
                               }
@@ -590,31 +432,100 @@
                         "component": {
                           "type": "gt-text-ultimate",
                           "props": {
-                            "id": "job-about-37911681-ff1e-449a-a38d-db9d4ca33481",
-                            "register": "JobPostingData.data.about",
+                            "id": "job-about",
+                            "register": "jobdata.data.about",
                             "size": "s",
                             "style": {
                               "fontSize": "14px"
-                            },
-                            "handleableEvents": [
-                              "load"
-                            ],
-                            "drag": false,
-                            "builderMode": false
+                            }
                           }
                         }
                       },
                       {
                         "component": {
-                          "type": "gt-fab-ultimate",
+                          "type": "gt-button-ultimate",
                           "props": {
-                            "id": "apply-now-6b46aad7-0ea4-4046-8074-e83dd4872553",
+                            "id": "apply-now",
                             "variant": "clear",
-                            "color": "warning",
-                            "cssClass": "gt-float-right gt-padding-l",
+                            "cssClass": "gt-float-right",
                             "size": "s",
-                            "drag": false,
-                            "builderMode": false
+                            "gap": "s",
+                            "orientation": "horizontal",
+                            "register": "jobdata.data",
+                            "handleableEvents": ["click"]
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "Apply-Btn",
+                                "value": "View Details",
+                                "size": "s"
+                              }
+                            }
+                          },
+                          {
+                            "component": {
+                              "type": "gt-icon-ultimate",
+                              "props": {
+                                "id": "apply-button-icon",
+                                "name": "arrow-forward",
+                                "color": "primary"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "component": {
+                  "type": "gt-modal-ultimate",
+                  "props": {
+                    "id": "job-detail-modal",
+                    "isVisible": false,
+                    "isOverlay": false,
+                    "register": "jobDetailsModal",
+                    "gap": "m",
+                    "cssClass": "gt-padding-l",
+                    "style": {
+                      "maxWidth": "60%"
+                    }
+                  }
+                },
+                "partials": [
+                  {
+                    "component": {
+                      "type": "gt-container-ultimate",
+                      "props": {
+                        "id": "modal-header-row",
+                        "orientation": "horizontal",
+                        "cssClass": "gt-justify-between gt-align-center gt-border-bottom gt-padding-m"
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-title-ultimate",
+                          "props": {
+                            "id": "modal-job-title",
+                            "size": "s",
+                            "cssClass": "gt-text-extrabold",
+                            "register": "jobDetailsModal.title"
+                          }
+                        }
+                      },
+                      {
+                        "component": {
+                          "type": "gt-button-ultimate",
+                          "props": {
+                            "id": "modal-close-btn",
+                            "variant": "clear",
+                            "handleableEvents": ["click"]
                           }
                         },
                         "partials": [
@@ -622,12 +533,515 @@
                             "component": {
                               "type": "gt-icon-ultimate",
                               "props": {
-                                "id": "apply-button-text-f907e010-07b6-4a94-9d86-d2f8ac04ef1b",
-                                "name": "arrow-forward",
+                                "id": "modal-close-icon",
+                                "name": "close",
+                                "size": "m"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "component": {
+                      "type": "gt-container-ultimate",
+                      "props": {
+                        "id": "modal-body",
+                        "orientation": "vertical",
+                        "gap": "m",
+                        "cssClass": "gt-padding-m",
+                        "style": {
+                          "overflowY": "auto",
+                          "maxHeight": "65vh"
+                        }
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-container-ultimate",
+                          "props": {
+                            "id": "modal-chips-row",
+                            "orientation": "horizontal",
+                            "gap": "m"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-chip-ultimate",
+                              "props": {
+                                "id": "modal-chip-location",
+                                "orientation": "horizontal",
+                                "size": "s",
+                                "gap": "s"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-icon-ultimate",
+                                  "props": {
+                                    "id": "modal-icon-location",
+                                    "name": "location-outline",
+                                    "size": "s"
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "modal-location",
+                                    "size": "xs",
+                                    "register": "jobDetailsModal.location"
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-chip-ultimate",
+                              "props": {
+                                "id": "modal-chip-level",
+                                "orientation": "horizontal",
+                                "size": "s",
+                                "gap": "s"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-icon-ultimate",
+                                  "props": {
+                                    "id": "modal-icon-level",
+                                    "name": "signal",
+                                    "size": "s"
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "modal-level",
+                                    "size": "xs",
+                                    "register": "jobDetailsModal.level"
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-chip-ultimate",
+                              "props": {
+                                "id": "modal-chip-type",
+                                "orientation": "horizontal",
+                                "size": "s",
+                                "gap": "s"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-icon-ultimate",
+                                  "props": {
+                                    "id": "modal-icon-type",
+                                    "name": "location-outline",
+                                    "size": "s"
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "modal-type",
+                                    "size": "xs",
+                                    "register": "jobDetailsModal.type"
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-title-ultimate",
+                          "props": {
+                            "id": "modal-about-description",
+                            "value": "Description",
+                            "size": "s",
+                            "cssClass": "gt-text-extrabold"
+                          }
+                        }
+                      },
+                      {
+                        "component": {
+                          "type": "gt-text-ultimate",
+                          "props": {
+                            "id": "modal-description",
+                            "size": "s",
+                            "register": "jobDetailsModal.descriptions"
+                          }
+                        }
+                      },
+                      {
+                        "component": {
+                          "type": "gt-title-ultimate",
+                          "props": {
+                            "id": "modal-about-heading",
+                            "value": "About the Job",
+                            "size": "s",
+                            "cssClass": "gt-text-extrabold"
+                          }
+                        }
+                      },
+                      {
+                        "component": {
+                          "type": "gt-text-ultimate",
+                          "props": {
+                            "id": "modal-about",
+                            "size": "s",
+                            "register": "jobDetailsModal.about"
+                          }
+                        }
+                      },
+                      {
+                        "component": {
+                          "type": "gt-title-ultimate",
+                          "props": {
+                            "id": "modal-resp-heading",
+                            "value": "Responsibilities",
+                            "size": "s",
+                            "cssClass": "gt-text-extrabold"
+                          }
+                        }
+                      },
+                      {
+                        "component": {
+                          "type": "gt-text-ultimate",
+                          "props": {
+                            "id": "modal-responsibilities",
+                            "size": "s",
+                            "register": "jobDetailsModal.responsibilities"
+                          }
+                        }
+                      },
+                      {
+                        "component": {
+                          "type": "gt-title-ultimate",
+                          "props": {
+                            "id": "modal-req-heading",
+                            "value": "Requirements",
+                            "size": "s",
+                            "cssClass": "gt-text-extrabold"
+                          }
+                        }
+                      },
+                      {
+                        "component": {
+                          "type": "gt-text-ultimate",
+                          "props": {
+                            "id": "modal-requirements",
+                            "size": "s",
+                            "register": "jobDetailsModal.requirements"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "component": {
+                      "type": "gt-container-ultimate",
+                      "props": {
+                        "id": "modal-footer",
+                        "orientation": "horizontal",
+                        "cssClass": "gt-justify-end gt-border-top gt-padding-m",
+                        "gap": "m"
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-button-ultimate",
+                          "props": {
+                            "id": "modal-cancel-btn",
+                            "variant": "clear",
+                            "color": "dark",
+                            "size": "m",
+                            "handleableEvents": ["click"]
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "modal-cancel-text",
+                                "value": "Cancel",
+                                "size": "s"
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-button-ultimate",
+                          "props": {
+                            "id": "modal-apply-btn",
+                            "variant": "flat",
+                            "color": "primary",
+                            "size": "m",
+                            "handleableEvents": ["click"]
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "modal-apply-text",
+                                "value": "Apply Now",
+                                "size": "s",
+                                "color": "light"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "component": {
+                  "type": "gt-modal-ultimate",
+                  "props": {
+                    "id": "apply-form-modal",
+                    "isVisible": false,
+                    "isOverlay": true,
+                    "style": {
+                      "maxWidth": "520px"
+                    }
+                  }
+                },
+                "partials": [
+                  {
+                    "component": {
+                      "type": "gt-container-ultimate",
+                      "props": {
+                        "id": "apply-modal-wrapper",
+                        "orientation": "vertical",
+                        "gap": "none"
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-container-ultimate",
+                          "props": {
+                            "id": "apply-modal-close-row",
+                            "orientation": "horizontal",
+                            "cssClass": "gt-justify-end gt-padding-s"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-button-ultimate",
+                              "props": {
+                                "id": "form-modal-close-btn",
+                                "variant": "clear",
+                                "handleableEvents": ["click"]
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-icon-ultimate",
+                                  "props": {
+                                    "id": "form-close-icon",
+                                    "name": "close",
+                                    "size": "m"
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-container-ultimate",
+                          "props": {
+                            "id": "apply-modal-hero",
+                            "orientation": "vertical",
+                            "gap": "l",
+                            "cssClass": "gt-align-center gt-content-center gt-padding"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-container-ultimate",
+                              "props": {
+                                "id": "apply-icon-circle",
+                                "cssClass": "gt-align-center gt-text-center"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-fab-ultimate",
+                                  "props": {
+                                    "id": "apply-hero-icon",
+                                    "size": "xl"
+                                  }
+                                },
+                                "partials": [
+                                  {
+                                    "component": {
+                                      "type": "gt-icon-ultimate",
+                                      "props": {
+                                        "id": "apply-email-icon",
+                                        "name": "email",
+                                        "color": "light"
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-title-ultimate",
+                              "props": {
+                                "id": "apply-modal-heading",
+                                "value": "Ready to Apply?",
                                 "size": "m",
-                                "color": "primary",
-                                "drag": false,
-                                "builderMode": false
+                                "cssClass": "gt-text-extrabold gt-text-center"
+                              }
+                            }
+                          },
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "apply-modal-sub",
+                                "value": "Send your resume and we'll get back to you as soon as possible.",
+                                "size": "s",
+                                "color": "secondary",
+                                "cssClass": "gt-text-center",
+                                "style": {
+                                  "lineHeight": "1.6"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "component": {
+                              "type": "gt-container-ultimate",
+                              "props": {
+                                "id": "apply-divider",
+                                "style": {
+                                  "width": "100%",
+                                  "height": "1px",
+                                  "backgroundColor": "#e0e0e0"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "component": {
+                              "type": "gt-container-ultimate",
+                              "props": {
+                                "id": "apply-email-card",
+                                "cssClass": "gt-align-center",
+                                "style": {
+                                  "backgroundColor": "#f4f9ff",
+                                  "border": "1.5px dashed #1591ea",
+                                  "borderRadius": "12px",
+                                  "padding": "20px 32px",
+                                  "width": "100%"
+                                }
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-container-ultimate",
+                                  "props": {
+                                    "id": "apply-email-inner",
+                                    "orientation": "horizontal",
+                                    "gap": "s",
+                                    "cssClass": "gt-align-center gt-text-center"
+                                  }
+                                },
+                                "partials": [
+                                  {
+                                    "component": {
+                                      "type": "gt-icon-ultimate",
+                                      "props": {
+                                        "id": "apply-email-icon-2",
+                                        "name": "email",
+                                        "size": "s",
+                                        "color": "primary"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "component": {
+                                      "type": "gt-text-ultimate",
+                                      "props": {
+                                        "id": "apply-email-address",
+                                        "value": "geeth@geethsoft.com",
+                                        "size": "m",
+                                        "cssClass": "gt-text-extrabold gt-text-center",
+                                        "style": {
+                                          "color": "#1591ea",
+                                          "letterSpacing": "1.5px"
+                                        }
+                                      }
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "apply-email-hint",
+                                    "value": "Attach your resume (PDF, DOC, DOCX)",
+                                    "size": "xs",
+                                    "color": "secondary",
+                                    "cssClass": "gt-text-center",
+                                    "style": {
+                                      "marginTop": "8px"
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "apply-modal-note",
+                                "value": "Use the job title as your email subject line for faster processing.",
+                                "size": "xs",
+                                "cssClass": "gt-text-center",
+                                "style": {
+                                  "color": "#888",
+                                  "lineHeight": "1.5"
+                                }
                               }
                             }
                           }
@@ -645,34 +1059,70 @@
   },
   "conditions": [
     {
-      "name": "",
-      "description": "",
-      "when": {
-        "ref": {
-          "id": "job-about-37911681-ff1e-449a-a38d-db9d4ca33481",
-          "accessor": ""
-        }
-      },
-      "on": {
-        "events": [
-          {
-            "type": "load"
-          }
-        ],
-        "directives": []
-      },
+      "when": { "ref": { "id": "jobs-iterator" } },
+      "on": { "events": [{ "type": "load" }] },
       "then": {
-        "effect": [
-          {
-            "type": "api",
-            "props": {
-              "key": "JobPostingData",
-              "method": "GET",
-              "url": "https://apis.maya.geeth.io//careers"
-            }
-          }
-        ],
-        "run": []
+        "effect": [{
+          "type": "api",
+          "props": { "key": "jobdata", "method": "GET", "url": "https://apis.maya.geeth.io/careers" }
+        }]
+      }
+    },
+    {
+      "name": "Open job detail modal",
+      "when": { "ref": { "id": "apply-now" } },
+      "on": { "events": [{ "type": "click" }] },
+      "then": {
+        "set": [
+          { "ref": { "id": "job-detail-modal" }, "props": { "isVisible": true, "isOverlay": true } },
+          { "register": "jobDetailsModal", "value": { "ref": { "id": "apply-now", "accessor": "value" } } }
+        ]
+      }
+    },
+    {
+      "name": "Close modal on X click",
+      "when": { "ref": { "id": "modal-close-btn" } },
+      "on": { "events": [{ "type": "click" }] },
+      "then": {
+        "set": [{ "ref": { "id": "job-detail-modal" }, "props": { "isVisible": false, "isOverlay": false } }]
+      }
+    },
+    {
+      "name": "Close modal on Cancel click",
+      "when": { "ref": { "id": "modal-cancel-btn" } },
+      "on": { "events": [{ "type": "click" }] },
+      "then": {
+        "set": [{ "ref": { "id": "job-detail-modal" }, "props": { "isVisible": false, "isOverlay": false } }]
+      }
+    },
+    {
+      "name": "Open application form modal",
+      "when": { "ref": { "id": "modal-apply-btn" } },
+      "on": { "events": [{ "type": "click" }] },
+      "then": {
+        "set": [
+          { "ref": { "id": "job-detail-modal" }, "props": { "isVisible": false, "isOverlay": false } },
+          { "ref": { "id": "apply-form-modal" }, "props": { "isVisible": true, "isOverlay": true } }
+        ]
+      }
+    },
+    {
+      "name": "Close form modal",
+      "when": { "ref": { "id": "form-modal-close-btn" } },
+      "on": { "events": [{ "type": "click" }] },
+      "then": {
+        "set": [{ "ref": { "id": "apply-form-modal" }, "props": { "isVisible": false, "isOverlay": false } }]
+      }
+    },
+    {
+      "name": "Back to job details",
+      "when": { "ref": { "id": "form-back-btn" } },
+      "on": { "events": [{ "type": "click" }] },
+      "then": {
+        "set": [
+          { "ref": { "id": "apply-form-modal" }, "props": { "isVisible": false, "isOverlay": false } },
+          { "ref": { "id": "job-detail-modal" }, "props": { "isVisible": true, "isOverlay": true } }
+        ]
       }
     }
   ]
