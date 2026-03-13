@@ -7,7 +7,10 @@
             "component": {
               "type": "gt-container-ultimate",
               "props": {
-                "cssClass": "gt-padding-l"
+                "cssClass": "gt-padding-l",
+                "style":{
+                   "marginTop": "120px"
+                }
               }
             },
             "partials": [
@@ -20,15 +23,11 @@
                       "minWidth": "100px",
                       "letterSpacing": "2px",
                       "height": "300px",
-                      "marginTop": "120px",
-                      "paddingBottom": "1px",
-                      "paddingTop": "50px",
-                      "paddingLeft": "20px",
                       "border-radius":"24px",
                       "backgroundImage": "linear-gradient(to right, #6a11cb 0%, #2575fc 100%)"
                     },
                     "drag": false,
-                    "cssClass": "gt-text-center",
+                    "cssClass": "gt-text-center gt-justify-center",
                     "builderMode": false
                   }
                 },
@@ -44,9 +43,6 @@
                           "color": "#ffffff",
                           "fontWeight": "800",
                           "fontSize": "4rem",
-                          "width": "",
-                          "padding": "",
-                          "margin": "",
                           "letterSpacing": "2px"
                         }
                       }
