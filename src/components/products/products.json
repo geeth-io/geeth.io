@@ -188,7 +188,8 @@
                      "border-radius":"24px",
                       "border-style": "none",
                       "border-width": "1px",
-                      "border-color": "#d5d5d5"
+                      "border-color": "#d5d5d5",
+                      "marginTop":"60px"
                     },
                     "drag": false,
                     "cssClass": "gt-padding-l",
@@ -441,7 +442,7 @@
                                   "type": "gt-img-ultimate",
                                   "props": {
                                     "id": "gt-img-ultimate-1-e9c54c5b-9be0-4be5-91a0-c18e28ddd688",
-                                    "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/product-page-images/devops.logo.jpg",
+                                    "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/product-page-images/devops-tool-logo.png",
                                     "alt": "Placeholder image",
                                     "style": {
                                       "width": "60px",
@@ -939,7 +940,8 @@
                      "border-radius":"24px",
                       "border-style": "none",
                       "border-width": "1px",
-                      "border-color": "#d5d5d5"
+                      "border-color": "#d5d5d5",
+                      "marginTop":"60px"
                     },
                     "drag": false,
                     "cssClass": "gt-padding-l gt-content-center"
@@ -1048,7 +1050,7 @@
                               "type": "gt-text-ultimate",
                               "props": {
                                 "id": "gt-text-ultimate-2-8fd8632f-fcdd-49b6-9a89-cec781602140",
-                                "value": "Intelligent agents and chatbots provide complete AI services to enhance customer engagement.",
+                                "value": "Intelligent agents and chatbots provide complete AI services.",
                                 "size": "m",
                                 "color": "dark",
                                 "style": {
@@ -1270,7 +1272,7 @@
                               "type": "gt-text-ultimate",
                               "props": {
                                 "id": "gt-text-ultimate-2-1-d025ebfb-cc7b-4e4d-a291-a0825f023765",
-                                "value": "Works closely with real-time data to provide instant insights and actionable intelligence.",
+                                "value": "Works closely with real-time data to provide insights and actionable intelligence.",
                                 "size": "m",
                                 "style": {
                                   "fontSize": "24px"
@@ -1335,7 +1337,7 @@
                               "type": "gt-text-ultimate",
                               "props": {
                                 "id": "gt-text-ultimate-2-1-d244cc36-6484-4d43-8b16-fd668e6cf02b",
-                                "value": "Users can develop any type of APIs literally with comprehensive documentation and SDKs.",
+                                "value": "Users can develop any type of APIs with comprehensive documentation and SDKs.",
                                 "size": "m",
                                 "style": {
                                   "fontSize": "24px"
@@ -1364,7 +1366,7 @@
                               "type": "gt-img-ultimate",
                               "props": {
                                 "id": "gt-img-ultimate-1-a855116b-157e-44d4-b86a-e38d5e351a29",
-                                "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/product-page-images/automation.jpg",
+                                "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/product-page-images/automatin-adv.png",
                                 "alt": "Placeholder image",
                                 "style": {
                                   "width": "40px",
@@ -1386,7 +1388,7 @@
                               "type": "gt-title-ultimate",
                               "props": {
                                 "id": "gt-title-ultimate-1-67c7b341-f6d6-4e30-b00d-b2d42ea4ac8e",
-                                "value": "Advanced Automation",
+                                "value": "Automation",
                                 "size": "l",
                                 "style": {
                                   "fontWeight": "600",
@@ -1421,7 +1423,8 @@
                     "id": "gt-container-ultimate-1-d587ebc0-43c4-443f-bc6a-4205254ee2e6",
                     "style": {
                       "minWidth": "100px",
-                      "padding": "24px"
+                      "padding": "24px",
+                      "marginTop": "60px"
                     },
                     "drag": false,
                     "cssClass": ""
@@ -1439,7 +1442,8 @@
                             "border-radius":"24px",
                           "border-style": "solid",
                           "border-width": "1px",
-                          "border-color": "#d5d5d5"
+                          "border-color": "#d5d5d5",
+                          "padding": "48px"
                         },
                         "drag": false,
                         "cssClass": "gt-align-center gt-padding-l",
