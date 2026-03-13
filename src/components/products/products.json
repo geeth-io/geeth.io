@@ -1272,7 +1272,7 @@
                               "type": "gt-text-ultimate",
                               "props": {
                                 "id": "gt-text-ultimate-2-1-d025ebfb-cc7b-4e4d-a291-a0825f023765",
-                                "value": "Works closely with real-time data to provide insights and actionable intelligence.",
+                                "value": "Works closely with real-time data to provide insights.",
                                 "size": "m",
                                 "style": {
                                   "fontSize": "24px"
