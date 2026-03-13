@@ -4,7 +4,7 @@ import { Store } from '@ngrx/store';
 import BlogsJson from './blogs.json';
 
 @Component({
-    selector: 'app-careers',
+    selector: 'app-blogs',
     templateUrl: './blogs.html',
     standalone: true,
     imports: [GtContainerUltimateComponent]

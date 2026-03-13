@@ -923,7 +923,7 @@
           {
             "type": "navigate",
             "props": {
-              "to": "/dashboard"
+              "to": "/products"
             }
           }
         ],

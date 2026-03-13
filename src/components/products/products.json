@@ -1,0 +1,1547 @@
+{
+  "layout": {
+    "sections": [
+      {
+        "partials": [
+          {
+            "component": {
+              "type": "gt-container-ultimate",
+              "props": {
+                "id": "gt-container-ultimate-1-1773228130533-8se225n7i-b89248a4-5202-4bc8-940e-d545ceed9e90-b9bf50fe-618c-4030-80c6-a7890444f549",
+                "style": {
+                  "minWidth": "100px",
+                  "marginTop":"120px"
+                },
+                "drag": false,
+                "gap": "l",
+                "cssClass": "gt-padding-l"
+              }
+            },
+            "partials": [
+              {
+                "component": {
+                  "type": "gt-container-ultimate",
+                  "props": {
+                    "id": "gt-container-ultimate-1-e62b8a7d-42d2-4b26-9ac6-b8055854d1a1",
+                    "style": {
+                      "minWidth": "100px"
+                    },
+                    "drag": false,
+                    "orientation": "horizontal",
+                    "cssClass": "gt-padding gt-container-fill-child gt-align-center",
+                    "responsive": "true"
+                  }
+                },
+                "partials": [
+                  {
+                    "component": {
+                      "type": "gt-container-ultimate",
+                      "props": {
+                        "id": "gt-container-ultimate-1-03b752f4-def8-4c18-8f12-a3a7689e1297",
+                        "style": {
+                          "minWidth": "100px"
+                        },
+                        "drag": false,
+                        "cssClass": "gt-padding-l gt-container-fill-child",
+                        "gap": "s",
+                        "responsive": "true"
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-title-ultimate",
+                          "props": {
+                            "id": "gt-title-ultimate-1-9acf7b0b-7844-4ad9-957f-5dc4009173b0",
+                            "value": "Transform Your Business with Intelligent Enterprise Tools",
+                            "size": "l",
+                            "style": {
+                              "color": "#000000",
+                              "fontWeight": "600"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "component": {
+                          "type": "gt-text-ultimate",
+                          "props": {
+                            "id": "gt-text-ultimate-2-bae009a3-2a51-407c-bf88-ae04afae1c2c",
+                            "value": "Discover comprehensive solutions for finance, AI automation, DevOps, project management, and full-stack development. Build, deploy, and scale your operations with our integrated platform suite.",
+                            "size": "m",
+                            "style": {
+                              "fontSize": "24px"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "component": {
+                          "type": "gt-container-ultimate",
+                          "props": {
+                            "id": "gt-container-ultimate-1-0a39a28a-921e-4d29-bd4f-1df5da9df329",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "drag": false,
+                            "cssClass": "gt-padding",
+                            "orientation": "horizontal",
+                            "gap": "l",
+                            "responsive": "true"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-button-ultimate",
+                              "props": {
+                                "id": "gt-button-ultimate-one-00cbc8b2-4900-4ff7-85c4-d36cf9c4ac46",
+                                "color": "primary",
+                                "variant": "flat"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-button-ultimate-text-one-6d3b2418-00d9-4181-aecf-1ac5dbcade1a",
+                                    "value": "Explore Products",
+                                    "size": "s"
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-button-ultimate",
+                              "props": {
+                                "id": "gt-button-ultimate-one-49fc335a-ad84-46ec-8b83-304cad2cc4e6",
+                                "color": "primary",
+                                "variant": "outline"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-button-ultimate-text-one-5a1a7fd3-6048-45cb-9170-56478f0ccae5",
+                                    "value": "Request Demo",
+                                    "size": "s"
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "component": {
+                      "type": "gt-container-ultimate",
+                      "props": {
+                        "id": "gt-container-ultimate-1-bd88019d-1110-4244-b50c-2a2f3a222d95",
+                        "style": {
+                          "minWidth": "100px"
+                        },
+                        "drag": false
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-img-ultimate",
+                          "props": {
+                            "id": "gt-img-ultimate-1-04ec514d-5f57-45a4-8d7a-4826648ed625",
+                            "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/product-page-images/Futuristic+technology+and+enterprise+tools+landscape.png",
+                            "alt": "Placeholder image",
+                            "style": {
+                              "width": "100%",
+                              "height": "100%",
+                              "objectFit": "cover",
+                              "border-top-left-radius": "12px",
+                              "border-top-right-radius": "12px",
+                              "border-bottom-left-radius": "12px",
+                              "border-bottom-right-radius": "12px",
+                              "border-style": "none",
+                              "border-width": "1px",
+                              "border-color": "#d5d5d5"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "component": {
+                  "type": "gt-container-ultimate",
+                  "props": {
+                    "id": "gt-container-ultimate-1-ea0bfd4d-18da-4405-b087-2eab078588dd",
+                    "style": {
+                      "minWidth": "100px",
+                      "backgroundColor": "#1591ea",
+                     "border-radius":"24px",
+                      "border-style": "none",
+                      "border-width": "1px",
+                      "border-color": "#d5d5d5"
+                    },
+                    "drag": false,
+                    "cssClass": "gt-padding-l",
+                    "gap": "s"
+                  }
+                },
+                "partials": [
+                  {
+                    "component": {
+                      "type": "gt-container-ultimate",
+                      "props": {
+                        "id": "gt-container-ultimate-1-fb386de9-40ac-4d8a-a7d5-577e324b6eb2",
+                        "style": {
+                          "minWidth": "100px"
+                        },
+                        "drag": false,
+                        "cssClass": "gt-align-center"
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-title-ultimate",
+                          "props": {
+                            "id": "gt-title-ultimate-2-edfd7de5-8394-4ee3-ab85-d31a8487b7a2",
+                            "value": "Our Products",
+                            "size": "l",
+                            "color": "light"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "component": {
+                      "type": "gt-container-ultimate",
+                      "props": {
+                        "id": "gt-container-ultimate-1-b20a7e83-c15e-407d-a6b4-37c3dea37fe8",
+                        "style": {
+                          "minWidth": "100px"
+                        },
+                        "drag": false,
+                        "gap": "m",
+                        "cssClass": "gt-padding gt-container-fill-child",
+                        "orientation": "horizontal",
+                        "responsive": "true"
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-card-fairy-ultimate",
+                          "props": {
+                            "id": "gt-card-fairy-ultimate-1-efaf3e5c-0061-4823-a6d9-a7a0c16c6f6a",
+                            "style": {
+                              "minWidth": "100px",
+                              "paddingBottom": "20px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-l"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-container-ultimate",
+                              "props": {
+                                "id": "gt-container-ultimate-1-4b379517-03f4-4251-911a-926f946d6ab6",
+                                "style": {
+                                  "minWidth": "100px"
+                                },
+                                "drag": false,
+                                "orientation": "horizontal",
+                                "gap": "m",
+                                "cssClass": "gt-padding gt-align-center"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-img-ultimate",
+                                  "props": {
+                                    "id": "gt-img-ultimate-1-2af24db7-8ad9-41a4-a8b7-726bde4dc34e",
+                                    "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/product-page-images/geeth.ai.png",
+                                    "alt": "Placeholder image",
+                                    "style": {
+                                      "width": "60px",
+                                      "height": "60px",
+                                      "objectFit": "cover",
+                                      "border-top-left-radius": "24px",
+                                      "border-top-right-radius": "24px",
+                                      "border-bottom-left-radius": "24px",
+                                      "border-bottom-right-radius": "24px",
+                                      "border-style": "none",
+                                      "border-width": "1px",
+                                      "border-color": "#d5d5d5",
+                                      "padding": "8px"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-title-ultimate",
+                                  "props": {
+                                    "id": "gt-title-ultimate-1-59bd75db-7515-4747-b566-d125302db132",
+                                    "value": "Geeth.AI",
+                                    "size": "l",
+                                    "color": "primary",
+                                    "style": {
+                                      "fontSize": "32px"
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-text-ultimate-2-c15401a9-524b-48d9-abfa-50440ab11d35",
+                                "value": "AI-powered automation and intelligent insights platform that transforms your business operations. Leverage machine learning, smart analytics, and predictive models to make data-driven decisions.",
+                                "size": "m",
+                                "style": {
+                                  "fontSize": "24px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-fairy-ultimate",
+                          "props": {
+                            "id": "gt-card-fairy-ultimate-1-bc727ece-b479-4603-bc87-6ccf20a8db39",
+                            "style": {
+                              "minWidth": "100px",
+                              "paddingBottom": "20px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-l"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-container-ultimate",
+                              "props": {
+                                "id": "gt-container-ultimate-1-f2d35a72-70d0-4fa0-9983-20459f19b140",
+                                "style": {
+                                  "minWidth": "100px"
+                                },
+                                "drag": false,
+                                "cssClass": "gt-padding gt-align-center",
+                                "orientation": "horizontal",
+                                "gap": "m"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-img-ultimate",
+                                  "props": {
+                                    "id": "gt-img-ultimate-1-27bb9393-72d5-4fd6-83f0-a7131f2c2e05",
+                                    "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/product-page-images/geeth.io.png",
+                                    "alt": "Placeholder image",
+                                    "style": {
+                                      "width": "60px",
+                                      "height": "60px",
+                                      "objectFit": "cover",
+                                      "border-top-left-radius": "24px",
+                                      "border-top-right-radius": "24px",
+                                      "border-bottom-left-radius": "24px",
+                                      "border-bottom-right-radius": "24px",
+                                      "border-style": "none",
+                                      "border-width": "1px",
+                                      "border-color": "#d5d5d5",
+                                      "padding": "8px"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-title-ultimate",
+                                  "props": {
+                                    "id": "gt-title-ultimate-1-c196c336-0e49-40af-8f39-30870c6d0d22",
+                                    "value": "Geeth.io",
+                                    "size": "l",
+                                    "color": "primary",
+                                    "style": {
+                                      "fontSize": "32px"
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-text-ultimate-2-8974b43d-6e59-4d90-b2e6-b25a9ae6828a",
+                                "value": "No-code website builder with drag-and-drop functionality for creating full-stack web applications. Build beautiful, responsive websites with both frontend and backend capabilities without writing code.",
+                                "size": "m",
+                                "style": {
+                                  "fontSize": "24px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-fairy-ultimate",
+                          "props": {
+                            "id": "gt-card-fairy-ultimate-1-3db69c80-3c6e-46bd-ace8-61ffa2a24474",
+                            "style": {
+                              "minWidth": "100px",
+                              "paddingBottom": "20px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-l"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-container-ultimate",
+                              "props": {
+                                "id": "gt-container-ultimate-1-db7ecff0-40ad-4f4b-9352-4f00fa24609e",
+                                "style": {
+                                  "minWidth": "100px"
+                                },
+                                "drag": false,
+                                "orientation": "horizontal",
+                                "gap": "m",
+                                "cssClass": "gt-padding gt-align-center"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-img-ultimate",
+                                  "props": {
+                                    "id": "gt-img-ultimate-1-e9c54c5b-9be0-4be5-91a0-c18e28ddd688",
+                                    "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/product-page-images/devops.logo.jpg",
+                                    "alt": "Placeholder image",
+                                    "style": {
+                                      "width": "60px",
+                                      "height": "60px",
+                                      "objectFit": "cover",
+                                      "border-top-left-radius": "24px",
+                                      "border-top-right-radius": "24px",
+                                      "border-bottom-left-radius": "24px",
+                                      "border-bottom-right-radius": "24px",
+                                      "border-style": "none",
+                                      "border-width": "1px",
+                                      "border-color": "#d5d5d5",
+                                      "padding": "8px"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-title-ultimate",
+                                  "props": {
+                                    "id": "gt-title-ultimate-1-7a907c05-0fd4-465b-9490-042f9b45ad1c",
+                                    "value": "Devops Tool",
+                                    "size": "l",
+                                    "color": "primary",
+                                    "style": {
+                                      "fontSize": "32px"
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-text-ultimate-2-15c3ae1d-8f41-4bd6-978a-55075318837e",
+                                "value": "Streamline your development and deployment workflows with our comprehensive DevOps solution. Automate CI/CD pipelines, monitor application performance, and manage containerized environments. ",
+                                "size": "m",
+                                "style": {
+                                  "fontSize": "24px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-fairy-ultimate",
+                          "props": {
+                            "id": "gt-card-fairy-ultimate-1-6a4edb6d-416a-4b60-b9e2-c042bf90ea92",
+                            "style": {
+                              "minWidth": "100px",
+                              "paddingBottom": "20px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-l"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-container-ultimate",
+                              "props": {
+                                "id": "gt-container-ultimate-1-8dd60221-b0d8-4aac-b477-f514ddb8af46",
+                                "style": {
+                                  "minWidth": "100px"
+                                },
+                                "drag": false,
+                                "orientation": "horizontal",
+                                "gap": "m",
+                                "cssClass": "gt-align-center gt-padding"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-img-ultimate",
+                                  "props": {
+                                    "id": "gt-img-ultimate-1-f3a4c344-9ce0-44ba-845b-c4359de8f5ee",
+                                    "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/product-page-images/accounting.logo.jpg",
+                                    "alt": "Placeholder image",
+                                    "style": {
+                                      "width": "60px",
+                                      "height": "60px",
+                                      "objectFit": "cover",
+                                      "border-top-left-radius": "24px",
+                                      "border-top-right-radius": "24px",
+                                      "border-bottom-left-radius": "24px",
+                                      "border-bottom-right-radius": "24px",
+                                      "border-style": "none",
+                                      "border-width": "1px",
+                                      "border-color": "#d5d5d5",
+                                      "padding": "8px"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-title-ultimate",
+                                  "props": {
+                                    "id": "gt-title-ultimate-1-60709378-fa27-45cc-b4d4-f269fe2a9034",
+                                    "value": "Finance",
+                                    "size": "l",
+                                    "color": "primary",
+                                    "style": {
+                                      "fontSize": "32px"
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-text-ultimate-2-74497b2d-2e72-4256-b260-7010ac940e3f",
+                                "value": "Complete financial management solution for modern businesses and enterprises. Handle accounting, invoicing, expense tracking, and financial reporting in one unified platform. ",
+                                "size": "m",
+                                "style": {
+                                  "fontSize": "24px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "component": {
+                      "type": "gt-container-ultimate",
+                      "props": {
+                        "id": "gt-container-ultimate-1-3e716e8c-169b-4378-bc02-cde027bb9e52",
+                        "style": {
+                          "minWidth": "100px"
+                        },
+                        "drag": false,
+                        "orientation": "horizontal",
+                        "responsive": "true",
+                        "cssClass": "gt-padding gt-container-fill-child",
+                        "gap": "m"
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-card-fairy-ultimate",
+                          "props": {
+                            "id": "gt-card-fairy-ultimate-1-9fe196c5-bd72-41f4-a78d-22a08ab61d94",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-l"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-container-ultimate",
+                              "props": {
+                                "id": "gt-container-ultimate-1-b783a065-00b6-4a22-85e3-d7a78a269196",
+                                "style": {
+                                  "minWidth": "100px"
+                                },
+                                "drag": false,
+                                "gap": "m",
+                                "cssClass": "gt-padding gt-align-center",
+                                "orientation": "horizontal"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-img-ultimate",
+                                  "props": {
+                                    "id": "gt-img-ultimate-1-1d2c8c52-ee3b-4da2-b92c-18897b5898d3",
+                                    "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/product-page-images/erp.logo.png",
+                                    "alt": "Placeholder image",
+                                    "style": {
+                                      "width": "60px",
+                                      "height": "60px",
+                                      "objectFit": "cover",
+                                      "border-top-left-radius": "24px",
+                                      "border-top-right-radius": "24px",
+                                      "border-bottom-left-radius": "24px",
+                                      "border-bottom-right-radius": "24px",
+                                      "border-style": "none",
+                                      "border-width": "1px",
+                                      "border-color": "#d5d5d5",
+                                      "padding": "8px"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-title-ultimate",
+                                  "props": {
+                                    "id": "gt-title-ultimate-2-55e6d412-779a-4ace-8d1e-5a38bc008846",
+                                    "value": "ERP Tool",
+                                    "size": "m",
+                                    "color": "primary",
+                                    "style": {
+                                      "fontSize": "32px"
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-text-ultimate-2-94c51131-9aee-4dbc-b286-0a8badc3ff89",
+                                "value": "Enterprise resource planning system that unifies all your business operations. Manage inventory, sales, supply chain, and resources from a single dashboard. ",
+                                "size": "m",
+                                "style": {
+                                  "fontSize": "24px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-fairy-ultimate",
+                          "props": {
+                            "id": "gt-card-fairy-ultimate-1-ca946c02-15e5-4685-bb9a-73774b9b6952",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-l"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-container-ultimate",
+                              "props": {
+                                "id": "gt-container-ultimate-1-7dce3487-003e-4e54-bde6-f49774114cf5",
+                                "style": {
+                                  "minWidth": "100px"
+                                },
+                                "drag": false,
+                                "cssClass": "gt-padding gt-align-center",
+                                "orientation": "horizontal",
+                                "gap": "m"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-img-ultimate",
+                                  "props": {
+                                    "id": "gt-img-ultimate-1-936b363d-b343-4e03-8c82-5101352ef3cf",
+                                    "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/product-page-images/hrms.png",
+                                    "alt": "Placeholder image",
+                                    "style": {
+                                      "width": "60px",
+                                      "height": "60px",
+                                      "objectFit": "cover",
+                                      "border-top-left-radius": "24px",
+                                      "border-top-right-radius": "24px",
+                                      "border-bottom-left-radius": "24px",
+                                      "border-bottom-right-radius": "24px",
+                                      "border-style": "none",
+                                      "border-width": "1px",
+                                      "border-color": "#d5d5d5",
+                                      "padding": "8px"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-title-ultimate",
+                                  "props": {
+                                    "id": "gt-title-ultimate-2-60b59820-65e3-4e8f-b14a-9355192a0eae",
+                                    "value": "HRMS",
+                                    "size": "m",
+                                    "color": "primary",
+                                    "style": {
+                                      "fontSize": "32px"
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-text-ultimate-2-f7f0584d-73d5-4bed-afd1-bc2d86f8c44c",
+                                "value": "Human resource management system for the modern workplace. Streamline recruitment, employee onboarding, payroll, attendance, and performance management.",
+                                "size": "m",
+                                "style": {
+                                  "fontSize": "24px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-fairy-ultimate",
+                          "props": {
+                            "id": "gt-card-fairy-ultimate-1-42728c9b-4e23-4b41-a150-7596a8eae6be",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-l"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-container-ultimate",
+                              "props": {
+                                "id": "gt-container-ultimate-1-551c6d76-3e03-457a-a70e-4bcd1ec66e4f",
+                                "style": {
+                                  "minWidth": "100px"
+                                },
+                                "drag": false,
+                                "cssClass": "gt-padding gt-align-center",
+                                "orientation": "horizontal",
+                                "gap": "m"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-img-ultimate",
+                                  "props": {
+                                    "id": "gt-img-ultimate-1-279ca5b3-a0c5-4739-96e1-fbeccd5a5448",
+                                    "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/product-page-images/project-magahement.png",
+                                    "alt": "Placeholder image",
+                                    "style": {
+                                      "width": "60px",
+                                      "height": "60px",
+                                      "objectFit": "cover",
+                                      "border-top-left-radius": "24px",
+                                      "border-top-right-radius": "24px",
+                                      "border-bottom-left-radius": "24px",
+                                      "border-bottom-right-radius": "24px",
+                                      "border-style": "none",
+                                      "border-width": "1px",
+                                      "border-color": "#d5d5d5",
+                                      "padding": "8px"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-title-ultimate",
+                                  "props": {
+                                    "id": "gt-title-ultimate-2-ce867a1b-dd56-47ee-9df4-d25ea674a4bc",
+                                    "value": "Project Management",
+                                    "size": "m",
+                                    "color": "primary",
+                                    "style": {
+                                      "fontSize": "32px"
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-text-ultimate-2-86a11692-5dc2-4192-a716-3ce409a84cc8",
+                                "value": "Collaborative project management platform for teams of any size. Plan, track, and deliver projects on time with task management, timeline views, and resource allocation.",
+                                "size": "m",
+                                "style": {
+                                  "fontSize": "24px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-fairy-ultimate",
+                          "props": {
+                            "id": "gt-card-fairy-ultimate-1-1ef3b8da-d3d5-4b71-815e-e44960f863b7",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-l"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-container-ultimate",
+                              "props": {
+                                "id": "gt-container-ultimate-1-b4c8ae28-d1eb-4f7a-b21c-51b72f56da9d",
+                                "style": {
+                                  "minWidth": "100px"
+                                },
+                                "drag": false,
+                                "cssClass": "gt-padding gt-align-center",
+                                "orientation": "horizontal",
+                                "gap": "m"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-img-ultimate",
+                                  "props": {
+                                    "id": "gt-img-ultimate-1-8ecc940d-9404-477e-a850-56c659456d28",
+                                    "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/product-page-images/devloper-api.png",
+                                    "alt": "Placeholder image",
+                                    "style": {
+                                      "width": "60px",
+                                      "height": "60px",
+                                      "objectFit": "cover",
+                                      "border-top-left-radius": "24px",
+                                      "border-top-right-radius": "24px",
+                                      "border-bottom-left-radius": "24px",
+                                      "border-bottom-right-radius": "24px",
+                                      "border-style": "none",
+                                      "border-width": "1px",
+                                      "border-color": "#d5d5d5",
+                                      "padding": "8px"
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "component": {
+                                  "type": "gt-title-ultimate",
+                                  "props": {
+                                    "id": "gt-title-ultimate-2-bacc1daf-f07e-4e10-bf97-ab8168cb808f",
+                                    "value": "Developers tool",
+                                    "size": "m",
+                                    "color": "primary",
+                                    "style": {
+                                      "fontSize": "32px"
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-text-ultimate-2-ab678339-07b4-405e-906d-20f0585d6edb",
+                                "value": "Developer-focused toolkit for building, testing, and deploying applications faster. Access powerful APIs, code libraries, debugging tools, and integrations.",
+                                "size": "m",
+                                "style": {
+                                  "fontSize": "24px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "component": {
+                  "type": "gt-container-ultimate",
+                  "props": {
+                    "id": "gt-container-ultimate-1-7b31278a-e660-4d75-ad6b-336ae22ac2ed",
+                    "style": {
+                      "minWidth": "100px",
+                      "backgroundColor": "#f3f8ff",
+                     "border-radius":"24px",
+                      "border-style": "none",
+                      "border-width": "1px",
+                      "border-color": "#d5d5d5"
+                    },
+                    "drag": false,
+                    "cssClass": "gt-padding-l gt-content-center"
+                  }
+                },
+                "partials": [
+                  {
+                    "component": {
+                      "type": "gt-container-ultimate",
+                      "props": {
+                        "id": "gt-container-ultimate-1-d5dfdd12-3872-4821-a2da-b476ba9aed6f",
+                        "style": {
+                          "minWidth": "100px"
+                        },
+                        "drag": false,
+                        "cssClass": "gt-align-center gt-padding"
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-title-ultimate",
+                          "props": {
+                            "id": "gt-title-ultimate-1-88540b19-1765-4912-bc08-dcbcc338aa21",
+                            "value": "Key Features",
+                            "size": "m",
+                            "color": "primary",
+                            "style": {
+                              "fontSize": "32px"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "component": {
+                      "type": "gt-container-ultimate",
+                      "props": {
+                        "id": "gt-container-ultimate-1-24f40072-5ec0-4246-bd51-750ae618619e",
+                        "style": {
+                          "minWidth": "100px"
+                        },
+                        "drag": false,
+                        "orientation": "horizontal",
+                        "gap": "m",
+                        "responsive": "true",
+                        "cssClass": "gt-padding-l gt-container-fill-child"
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-card-fairy-ultimate",
+                          "props": {
+                            "id": "gt-card-fairy-ultimate-1-ef6d610a-605c-4227-bcd7-19d144af4779",
+                            "style": {
+                              "minWidth": "100px",
+                              "backgroundColor": "#ffffff"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-l gt-text-center"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-303059b8-7793-462b-897b-a5bf64f437e4",
+                                "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/product-page-images/ai-powered.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "40px",
+                                  "height": "40px",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "24px",
+                                  "border-top-right-radius": "24px",
+                                  "border-bottom-left-radius": "24px",
+                                  "border-bottom-right-radius": "24px",
+                                  "border-style": "none",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "component": {
+                              "type": "gt-title-ultimate",
+                              "props": {
+                                "id": "gt-title-ultimate-1-9ad3f688-82c3-43d5-a556-e50550ff5be3",
+                                "value": "AI Powered",
+                                "size": "l",
+                                "color": "dark",
+                                "style": {
+                                  "fontWeight": "600",
+                                  "fontSize": "32px"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-text-ultimate-2-8fd8632f-fcdd-49b6-9a89-cec781602140",
+                                "value": "Intelligent agents and chatbots provide complete AI services to enhance customer engagement.",
+                                "size": "m",
+                                "color": "dark",
+                                "style": {
+                                  "fontSize": "24px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-fairy-ultimate",
+                          "props": {
+                            "id": "gt-card-fairy-ultimate-1-ad2b65ed-ae32-455c-8320-c35131a5ef03",
+                            "style": {
+                              "minWidth": "100px",
+                              "backgroundColor": "#ffffff"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-l gt-text-center"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-54976ddd-837f-45f4-87b5-59a4d2ef9d17",
+                                "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/product-page-images/enterprise-securtiy.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "40px",
+                                  "height": "40px",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "24px",
+                                  "border-top-right-radius": "24px",
+                                  "border-bottom-left-radius": "24px",
+                                  "border-bottom-right-radius": "24px",
+                                  "border-style": "none",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "component": {
+                              "type": "gt-title-ultimate",
+                              "props": {
+                                "id": "gt-title-ultimate-1-a0f7a2e6-40d7-44bd-a9ea-916436c21953",
+                                "value": "Enterprice Security",
+                                "size": "l",
+                                "style": {
+                                  "color": "#000000",
+                                  "fontWeight": "700",
+                                  "fontSize": "32px"
+                                },
+                                "color": "dark"
+                              }
+                            }
+                          },
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-text-ultimate-2-157122c0-f2d1-448f-b042-2730e90153aa",
+                                "value": "Complete management of enterprise-grade security across all applications. ",
+                                "size": "m",
+                                "color": "dark",
+                                "style": {
+                                  "fontSize": "24px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-fairy-ultimate",
+                          "props": {
+                            "id": "gt-card-fairy-ultimate-1-d4b09079-1240-448f-b10a-d353a59c14f1",
+                            "style": {
+                              "minWidth": "100px",
+                              "backgroundColor": "#ffffff"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-l gt-text-center"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-cbe4b691-384d-4e8a-8371-67b1ec7023c8",
+                                "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/product-page-images/cloud-scalability.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "40px",
+                                  "height": "40px",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "24px",
+                                  "border-top-right-radius": "24px",
+                                  "border-bottom-left-radius": "24px",
+                                  "border-bottom-right-radius": "24px",
+                                  "border-style": "none",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "component": {
+                              "type": "gt-title-ultimate",
+                              "props": {
+                                "id": "gt-title-ultimate-1-322507a7-6e8b-4f57-9f0a-7258cf5720f3",
+                                "value": "Cloud Scalability",
+                                "size": "l",
+                                "style": {
+                                  "color": "#000000",
+                                  "fontWeight": "600",
+                                  "fontSize": "32px"
+                                },
+                                "color": "dark"
+                              }
+                            }
+                          },
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-text-ultimate-2-9f4b7c01-cc1b-4336-af51-2c4baeeafb0a",
+                                "value": "All types of cloud services are available with seamless scalability and flexibility. ",
+                                "size": "m",
+                                "color": "dark",
+                                "style": {
+                                  "fontSize": "24px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "component": {
+                      "type": "gt-container-ultimate",
+                      "props": {
+                        "id": "gt-container-ultimate-1-77ffd3ab-1142-475d-8345-78e187a7b914",
+                        "style": {
+                          "minWidth": "100px"
+                        },
+                        "drag": false,
+                        "gap": "m",
+                        "responsive": "true",
+                        "cssClass": "gt-padding-l gt-container-fill-child",
+                        "orientation": "horizontal"
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-card-fairy-ultimate",
+                          "props": {
+                            "id": "gt-card-fairy-ultimate-1-1f3665d8-a947-4bac-a518-16d889e32c97",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-l gt-text-center"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-fdb82dae-d2fc-448a-8e09-6e73a8d5cc28",
+                                "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/product-page-images/real-time.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "40px",
+                                  "height": "40px",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "24px",
+                                  "border-top-right-radius": "24px",
+                                  "border-bottom-left-radius": "24px",
+                                  "border-bottom-right-radius": "24px",
+                                  "border-style": "none",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "component": {
+                              "type": "gt-title-ultimate",
+                              "props": {
+                                "id": "gt-title-ultimate-1-9e184267-6e34-453e-bb08-bdf71b9703e5",
+                                "value": "Real-Time Analytics",
+                                "size": "l",
+                                "style": {
+                                  "fontSize": "32px",
+                                  "fontWeight": "600"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-text-ultimate-2-1-d025ebfb-cc7b-4e4d-a291-a0825f023765",
+                                "value": "Works closely with real-time data to provide instant insights and actionable intelligence.",
+                                "size": "m",
+                                "style": {
+                                  "fontSize": "24px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-fairy-ultimate",
+                          "props": {
+                            "id": "gt-card-fairy-ultimate-1-4e8b37d4-478c-4fd7-891a-e793aad8b987",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-l gt-text-center"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-044ffb22-0d17-4032-9422-89d82f8c440c",
+                                "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/product-page-images/devlerop-apis.png",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "40px",
+                                  "height": "40px",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "24px",
+                                  "border-top-right-radius": "24px",
+                                  "border-bottom-left-radius": "24px",
+                                  "border-bottom-right-radius": "24px",
+                                  "border-style": "none",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "component": {
+                              "type": "gt-title-ultimate",
+                              "props": {
+                                "id": "gt-title-ultimate-1-04d41d81-0608-4a17-883f-34527229cc81",
+                                "value": "Developer APIs",
+                                "size": "l",
+                                "style": {
+                                  "fontWeight": "600",
+                                  "fontSize": "32px"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-text-ultimate-2-1-d244cc36-6484-4d43-8b16-fd668e6cf02b",
+                                "value": "Users can develop any type of APIs literally with comprehensive documentation and SDKs.",
+                                "size": "m",
+                                "style": {
+                                  "fontSize": "24px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "component": {
+                          "type": "gt-card-fairy-ultimate",
+                          "props": {
+                            "id": "gt-card-fairy-ultimate-1-8d8cf69c-fd85-4633-91c9-707d21ddf2d6",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "builderMode": false,
+                            "drag": false,
+                            "cssClass": "gt-padding-l gt-text-center"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-img-ultimate",
+                              "props": {
+                                "id": "gt-img-ultimate-1-a855116b-157e-44d4-b86a-e38d5e351a29",
+                                "src": "https://geeth-logo.s3.us-east-2.amazonaws.com/product-page-images/automation.jpg",
+                                "alt": "Placeholder image",
+                                "style": {
+                                  "width": "40px",
+                                  "height": "40px",
+                                  "objectFit": "cover",
+                                  "border-top-left-radius": "24px",
+                                  "border-top-right-radius": "24px",
+                                  "border-bottom-left-radius": "24px",
+                                  "border-bottom-right-radius": "24px",
+                                  "border-style": "none",
+                                  "border-width": "1px",
+                                  "border-color": "#d5d5d5"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "component": {
+                              "type": "gt-title-ultimate",
+                              "props": {
+                                "id": "gt-title-ultimate-1-67c7b341-f6d6-4e30-b00d-b2d42ea4ac8e",
+                                "value": "Advanced Automation",
+                                "size": "l",
+                                "style": {
+                                  "fontWeight": "600",
+                                  "fontSize": "32px"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "component": {
+                              "type": "gt-text-ultimate",
+                              "props": {
+                                "id": "gt-text-ultimate-2-1-13a20d7e-bc3e-44cc-963f-8b3d6dbfd43e",
+                                "value": "Automate repetitive tasks and workflows across all business operations.",
+                                "size": "m",
+                                "style": {
+                                  "fontSize": "24px"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "component": {
+                  "type": "gt-container-ultimate",
+                  "props": {
+                    "id": "gt-container-ultimate-1-d587ebc0-43c4-443f-bc6a-4205254ee2e6",
+                    "style": {
+                      "minWidth": "100px",
+                      "padding": "24px"
+                    },
+                    "drag": false,
+                    "cssClass": ""
+                  }
+                },
+                "partials": [
+                  {
+                    "component": {
+                      "type": "gt-container-ultimate",
+                      "props": {
+                        "id": "gt-container-ultimate-1-32fc6487-d842-43de-a606-b9c6a519e50b",
+                        "style": {
+                          "minWidth": "100px",
+                          "backgroundColor": "#2f3e63",
+                            "border-radius":"24px",
+                          "border-style": "solid",
+                          "border-width": "1px",
+                          "border-color": "#d5d5d5"
+                        },
+                        "drag": false,
+                        "cssClass": "gt-align-center gt-padding-l",
+                        "gap": "m",
+                        "responsive": "true"
+                      }
+                    },
+                    "partials": [
+                      {
+                        "component": {
+                          "type": "gt-title-ultimate",
+                          "props": {
+                            "id": "gt-title-ultimate-1-0585ac47-b22f-4f68-bc12-a2bfd89a75ab",
+                            "value": "Start building with our tools today ",
+                            "size": "l",
+                            "color": "light"
+                          }
+                        }
+                      },
+                      {
+                        "component": {
+                          "type": "gt-container-ultimate",
+                          "props": {
+                            "id": "gt-container-ultimate-1-20693eab-e114-4c71-bb4e-905115713989",
+                            "style": {
+                              "minWidth": "100px"
+                            },
+                            "drag": false,
+                            "orientation": "horizontal",
+                            "gap": "l",
+                            "responsive": "true"
+                          }
+                        },
+                        "partials": [
+                          {
+                            "component": {
+                              "type": "gt-button-ultimate",
+                              "props": {
+                                "id": "gt-button-ultimate-one-ca6d6c80-b9e5-42c4-bb0c-52ac527bbccc",
+                                "color": "primary",
+                                "variant": "flat"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-button-ultimate-text-one-a288c67f-4e39-45a2-8850-b1b7a9f39439",
+                                    "value": "Try Demo",
+                                    "size": "s",
+                                    "style": {
+                                      "paddingLeft": "32px",
+                                      "paddingRight": "32px",
+                                      "paddingTop": "4px",
+                                      "marginBottom": "4px"
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "component": {
+                              "type": "gt-button-ultimate",
+                              "props": {
+                                "id": "gt-button-ultimate-one-1fc87730-8cc5-4d4b-a853-0d081ef149b3",
+                                "color": "success",
+                                "variant": "flat"
+                              }
+                            },
+                            "partials": [
+                              {
+                                "component": {
+                                  "type": "gt-text-ultimate",
+                                  "props": {
+                                    "id": "gt-button-ultimate-text-one-2683ba27-1e8b-4e12-84e0-d81b60199ec8",
+                                    "value": "Contact Us",
+                                    "size": "s",
+                                    "color": "light",
+                                    "style": {
+                                      "paddingRight": "32px",
+                                      "paddingLeft": "32px",
+                                      "paddingTop": "4px",
+                                      "paddingBottom": "4px"
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "conditions": []
+}
