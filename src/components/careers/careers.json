@@ -1075,7 +1075,7 @@
       "then": {
         "set": [
           { "ref": { "id": "job-detail-modal" }, "props": { "isVisible": true, "isOverlay": true } },
-          { "register": "jobDetailsModal", "value": { "ref": { "id": "apply-now", "accessor": "value" } } }
+          { "ref": { "id": "job-detail-modal" }, "props": { "ref": { "id": "apply-now", "accessor": "value" } } }
         ]
       }
     },

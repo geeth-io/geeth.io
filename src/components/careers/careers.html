@@ -1,3 +1,4 @@
-@for(section of CAREERS_PAGE.layout.sections; track section){
+@let layout = layout$ | async;
+@for(section of layout?.sections ?? []; track $index){
 <gt-container-ultimate [partials]="section.partials"></gt-container-ultimate>
 }
