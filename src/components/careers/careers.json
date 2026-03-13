@@ -668,7 +668,7 @@
             "props": {
               "key": "JobPostingData",
               "method": "GET",
-              "url": "http://localhost:3000/careers"
+              "url": "https://apis.maya.geeth.io//careers"
             }
           }
         ],

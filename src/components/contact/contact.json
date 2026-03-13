@@ -695,7 +695,7 @@
             "props": {
               "key": "contact_us",
               "method": "POST",
-              "url": "http://localhost:3000/contact-us"
+              "url": "https://apis.maya.geeth.io/contact-us"
             }
           }
         ],
