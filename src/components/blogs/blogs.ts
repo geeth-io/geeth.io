@@ -1,5 +1,5 @@
 import { Component} from '@angular/core';
-import { GtContainerUltimateComponent, Page, setPage } from '@geeth-io/ultimate';
+import { GtContainerUltimateComponent, Page, setPage } from '@geeth.io/ultimate';
 import { Store } from '@ngrx/store';
 import BlogsJson from './blogs.json';
 
