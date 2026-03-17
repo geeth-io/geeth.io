@@ -475,7 +475,7 @@
                     "gap": "m",
                     "cssClass": "gt-padding-l",
                     "style": {
-                      "maxWidth": "60%"
+                      "maxWidth": "520px"
                     }
                   }
                 },
@@ -991,7 +991,7 @@
                                       "type": "gt-text-ultimate",
                                       "props": {
                                         "id": "apply-email-address",
-                                        "value": "geeth@geethsoft.com",
+                                        "value": "admin@geethsoft.com",
                                         "size": "m",
                                         "cssClass": "gt-text-extrabold gt-text-center",
                                         "style": {

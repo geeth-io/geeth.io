@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { AsyncPipe } from '@angular/common';
-import { GtContainerUltimateComponent, Layout, Page, selectLayout, setPage } from '@geeth.io/ultimate';
+import { GtContainerUltimateComponent, Layout, Page, selectLayout, setPage } from '@geeth-io/ultimate';
 import { Store } from '@ngrx/store';
 import { Observable } from 'rxjs';
 import CareersJson from './careers.json';
