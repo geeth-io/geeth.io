@@ -1337,7 +1337,7 @@
                               "type": "gt-text-ultimate",
                               "props": {
                                 "id": "gt-text-ultimate-2-1-d244cc36-6484-4d43-8b16-fd668e6cf02b",
-                                "value": "Users can develop any type of APIs with comprehensive documentation and SDKs.",
+                                "value": "Users can develop any type of APIs with comprehensive documentation, SDKs, and integrations.",
                                 "size": "m",
                                 "style": {
                                   "fontSize": "24px"
