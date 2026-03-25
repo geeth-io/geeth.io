@@ -363,7 +363,7 @@
                         "id": "gt-form-group-ultimate-63199c93-bce8-4535-8948-1e2e79e558dd",
                         "drag": false,
                         "builderMode": false,
-                        "formGroupName": "contact_us",
+                        "register": "contact_us",
                         "style": {
                           "marginTop": "16px",
                           "width": "",
