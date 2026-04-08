@@ -386,16 +386,6 @@
                             "partials": [
                               {
                                 "component": {
-                                  "type": "gt-icon-ultimate",
-                                  "props": {
-                                    "id": "job-icon-level",
-                                    "name": "signal",
-                                    "size": "s"
-                                  }
-                                }
-                              },
-                              {
-                                "component": {
                                   "type": "gt-text-ultimate",
                                   "props": {
                                     "id": "job-level",
@@ -431,7 +421,7 @@
                             "size": "s",
                             "gap": "s",
                             "orientation": "horizontal",
-                            "register": "jobdata.data",
+                            "register": "jobdata.data._id",
                             "handleableEvents": [
                               "click"
                             ]
@@ -598,16 +588,6 @@
                             "partials": [
                               {
                                 "component": {
-                                  "type": "gt-icon-ultimate",
-                                  "props": {
-                                    "id": "modal-icon-level",
-                                    "name": "signal",
-                                    "size": "s"
-                                  }
-                                }
-                              },
-                              {
-                                "component": {
                                   "type": "gt-text-ultimate",
                                   "props": {
                                     "id": "modal-level",
@@ -629,16 +609,6 @@
                               }
                             },
                             "partials": [
-                              {
-                                "component": {
-                                  "type": "gt-icon-ultimate",
-                                  "props": {
-                                    "id": "modal-icon-type",
-                                    "name": "location-outline",
-                                    "size": "s"
-                                  }
-                                }
-                              },
                               {
                                 "component": {
                                   "type": "gt-text-ultimate",
@@ -671,48 +641,6 @@
                             "id": "modal-description",
                             "size": "s",
                             "register": "jobDetailsModal.descriptions"
-                          }
-                        }
-                      },
-                      {
-                        "component": {
-                          "type": "gt-title-ultimate",
-                          "props": {
-                            "id": "modal-about-heading",
-                            "value": "About the Job",
-                            "size": "s",
-                            "cssClass": "gt-text-extrabold"
-                          }
-                        }
-                      },
-                      {
-                        "component": {
-                          "type": "gt-text-ultimate",
-                          "props": {
-                            "id": "modal-about",
-                            "size": "s",
-                            "register": "jobDetailsModal.about"
-                          }
-                        }
-                      },
-                      {
-                        "component": {
-                          "type": "gt-title-ultimate",
-                          "props": {
-                            "id": "modal-resp-heading",
-                            "value": "Responsibilities",
-                            "size": "s",
-                            "cssClass": "gt-text-extrabold"
-                          }
-                        }
-                      },
-                      {
-                        "component": {
-                          "type": "gt-text-ultimate",
-                          "props": {
-                            "id": "modal-responsibilities",
-                            "size": "s",
-                            "register": "jobDetailsModal.responsibilities"
                           }
                         }
                       },
@@ -1090,8 +1018,17 @@
       },
       "then": {
         "set": [
-          { "ref": { "id": "job-detail-modal" }, "props": { "isVisible": true, "isOverlay": true } },
-          { "ref": { "id": "job-detail-modal" }, "props": { "ref": { "id": "apply-now", "accessor": "value" } } }
+          { "ref": { "id": "job-detail-modal" }, "props": { "isVisible": true, "isOverlay": true } }
+        ],
+        "effect": [
+          {
+            "type": "api",
+            "props": {
+              "key": "jobDetailsModal",
+              "method": "GET",
+              "url": "https://apis.maya.geeth.io/careers/{{value}}"
+            }
+          }
         ]
       }
     },
@@ -1248,6 +1185,62 @@
             "props": {
               "isVisible": true,
               "isOverlay": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Close job detail modal on overlay click",
+      "when": {
+        "ref": {
+          "id": "job-detail-modal"
+        }
+      },
+      "on": {
+        "events": [
+          {
+            "type": "change"
+          }
+        ]
+      },
+      "then": {
+        "set": [
+          {
+            "ref": {
+              "id": "job-detail-modal"
+            },
+            "props": {
+              "isVisible": false,
+              "isOverlay": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Close apply form modal on overlay click",
+      "when": {
+        "ref": {
+          "id": "apply-form-modal"
+        }
+      },
+      "on": {
+        "events": [
+          {
+            "type": "change"
+          }
+        ]
+      },
+      "then": {
+        "set": [
+          {
+            "ref": {
+              "id": "apply-form-modal"
+            },
+            "props": {
+              "isVisible": false,
+              "isOverlay": false
             }
           }
         ]

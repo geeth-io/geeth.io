@@ -3,7 +3,7 @@ import { ApplicationConfig, provideBrowserGlobalErrorListeners, provideZonelessC
 import { PreloadAllModules, provideRouter, withPreloading } from '@angular/router';
 
 import { provideClientHydration, withEventReplay } from '@angular/platform-browser';
-import { ApiHandlerService, GtConditionsEffects, GtPageConditionsEffects, pageReducer } from '@geeth.io/ultimate';
+import { ApiHandlerService, GtConditionsEffects, pageReducer } from '@geeth-io/ultimate';
 import { provideEffects } from '@ngrx/effects';
 import { provideRouterStore, routerReducer } from '@ngrx/router-store';
 import { provideStore } from '@ngrx/store';
@@ -21,7 +21,7 @@ export const appConfig: ApplicationConfig = {
       page: pageReducer,
     }),
     provideRouterStore(),
-    provideEffects([ GtConditionsEffects, GtPageConditionsEffects ]),
+    provideEffects([ GtConditionsEffects ]),
     provideHttpClient(withFetch()),
     provideStoreDevtools(),
     ApiHandlerService,
