@@ -44,10 +44,10 @@ Company: Geeth Limited Liability Co. (Geeth LLC). 1431 Mohican Trl, Waukesha, WI
 
 ## The company’s websites
 
-- [GEETH Consulting](https://geeth-consulting.github.io/geeth.consulting/): Consulting, recruitment and software engineering, from Waukesha, Wisconsin.
-- [Geeth Design](https://geeth-design.github.io/geeth.design/): One canvas for print, documents, websites, CAD, 3D and video.
-- [Geeth World](https://geeth.world/): Sign-in, single sign-on and roles for the apps a company runs.
-- [GeethDB](https://geethdb.github.io/geethdb.com/): One lightweight engine for SQL, documents, vectors and big data jobs.
+- [GEETH Consulting](https://geeth.consulting/): Consulting, recruitment and software engineering, from Waukesha, Wisconsin.
+- [Geeth Design](https://geeth.design/): One canvas for print, documents, websites, CAD, 3D and video.
+- [Geeth World](https://www.geeth.world/): Sign-in, single sign-on and roles for the apps a company runs.
+- [GeethDB](https://geethdb.com/): One lightweight engine for SQL, documents, vectors and big data jobs.
 
 ## Optional
 
