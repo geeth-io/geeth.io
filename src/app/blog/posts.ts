@@ -1,13 +1,82 @@
 // The posts, newest first. Plain data: the pages, the feed and the files for AI assistants are made from it.
 
 export type Block = { h: string } | { p: string } | { list: string[] };
-export interface Post { slug: string; title: string; description: string; date: string; tags: string[]; icon: string; body: Block[]; see: [name: string, path: string] }
+export interface Post { slug: string; title: string; description: string; date: string; tags: string[]; icon: string; body: Block[]; see: [name: string, path: string];
+  /** The parts of the ERP it is about: their pages and the post link to each other. */
+  parts: string[] }
 
 export const POSTS: Post[] = [
   {
-    slug: 'what-an-erp-does', title: 'What an ERP does, without the jargon', date: '2026-12-28', tags: ['ERP'], icon: 'orbit',
+    slug: 'dynamic-ui-one-description', title: 'Dynamic UI: one description, many screens', date: '2026-12-30', tags: ['Maya', 'Dynamic UI'], icon: 'blocks',
+    description: 'What a dynamic user interface is, why business software gains from screens drawn from a description, and where it stops helping.',
+    see: ['Try it with a list of fields', '/maya'],
+    parts: [],
+    body: [
+      { p: 'In most programs a screen is written by hand: this box here, that button there. In a dynamic user interface, the screen is drawn while the program runs, from a description of what should be on it.' },
+      { h: 'What the description holds' },
+      { list: ['Which parts are on the page, and in what order', 'Where each part gets its data', 'What happens when someone presses, types or picks a row', 'Which look the page has'] },
+      { h: 'Why business software gains' },
+      { p: 'Much of the software inside a company is forms, lists and records that look alike. When they are described and not written one by one, a change to a shared part reaches every screen that uses it. A new field means a new line in the description.' },
+      { p: 'The description can also be read by a program. A builder can edit it by drag and drop, and an assistant can propose a change that a person can look at before it is kept.' },
+      { h: 'Where it stops' },
+      { p: 'A description is good at what it has words for. An unusual interaction still needs a developer, who writes a component once and adds it to the parts that can be described.' },
+      { p: 'In Maya, a whole app is one JSON description, drawn by components in three layers: mini, pro and ultimate.' },
+    ],
+  },
+  {
+    slug: 'what-belongs-in-an-hr-record', title: 'What belongs in an employee record', date: '2026-12-29', tags: ['HRMS'], icon: 'people',
+    description: 'One record for each person saves typing and mistakes. What to put in it, what to keep apart, and who should be able to see it.',
+    see: ['See HRMS in GEETH IO', '/erp/hrms'],
+    parts: ['hrms', 'payroll'],
+    body: [
+      { p: 'In many companies a new colleague is typed in several times: into a spreadsheet, into payroll, into the list for laptops and into the door system. A year later, the lists disagree about the job title.' },
+      { h: 'What many teams need' },
+      { list: ['Name and the number the company gave the person', 'Job title, team and manager', 'Start date, and the end date when there is one', 'Where to reach the person at work'] },
+      { h: 'What few should see' },
+      { p: 'Pay, bank account, tax numbers, health and home address are needed for particular tasks only. Keep them apart, give access by role, and note who changed what. The law where you work may set rules here, so ask someone who knows them.' },
+      { h: 'What not to collect' },
+      { p: 'If nobody can say which task needs a field, leave it out. An empty field needs no guard.' },
+      { h: 'Time is a record too' },
+      { p: 'Days worked, leave and sick days belong to the same person, and an approver should confirm them. In GEETH IO, timesheets by week or month with an approver work today. Leave balances are planned.' },
+    ],
+  },
+  {
+    slug: 'closing-the-month', title: 'Closing the month: a short list that works', date: '2026-12-27', tags: ['Accounting', 'Finance'], icon: 'ledger',
+    description: 'A month-end close in seven steps that work in any accounting system, and the habits that make the next close shorter.',
+    see: ['See Accounting in GEETH IO', '/erp/accounting'],
+    parts: ['accounting', 'finance'],
+    body: [
+      { p: 'Closing a month means agreeing that its numbers are complete, and then leaving them alone. A written list matters more than the software it is done in.' },
+      { h: 'Seven steps' },
+      { list: ['Collect the missing receipts and supplier bills', 'Send the invoices for work that is done', 'Match every bank and card line with a record', 'Look at what customers owe you, oldest first', 'Look at what you owe, and what falls due next', 'Check wages and taxes against the payslips', 'Compare the totals with last month, and explain the large differences'] },
+      { h: 'Then lock it' },
+      { p: 'A figure that can still change is not a result. If something turns up later, record it in the new month with a note, unless your accountant says otherwise.' },
+      { h: 'Make the next one shorter' },
+      { p: 'Note what you had to chase. A photo of a receipt on the day of the purchase, and a bank statement read every week, remove most of the chasing.' },
+      { p: 'In GEETH IO, matching bank statement lines with receipts works today. A general ledger and a guided close are in development.' },
+    ],
+  },
+  {
+    slug: 'projects-that-know-their-cost', title: 'A task should know its hours and its cost', date: '2026-12-24', tags: ['Project management'], icon: 'kanban',
+    description: 'Boards show what is done, not what it cost. Three numbers to keep for every project, and how to collect them without extra work.',
+    see: ['See project management in GEETH IO', '/erp/projects'],
+    parts: ['projects', 'finance'],
+    body: [
+      { p: 'A project can have a tidy board, every card in the right column, and still lose money. The board knows what is being done. It does not know what it costs.' },
+      { h: 'Three numbers' },
+      { list: ['Hours planned and hours used', 'Money spent outside of wages: materials, travel, services', 'What the customer will pay, or what the result is worth to you'] },
+      { h: 'Collect them where the work is' },
+      { p: 'Nobody likes to report twice. Hours should come from the timesheet people already fill in, and expenses from the receipt they already photograph. Each needs only one extra choice: which project.' },
+      { h: 'Look early' },
+      { p: 'Compare planned and used when a third of the time has passed. A project that is late then can still be changed. At the end it can only be explained.' },
+      { p: 'Project management in GEETH IO is in development. A Gantt chart can be placed in an app today, and hours on a timesheet can name the company they are billed to. Putting hours on tasks comes next.' },
+    ],
+  },
+  {
+    slug: 'what-an-erp-does', title: 'What an ERP does, without the jargon', date: '2026-12-28', tags: ['ERP'], icon: 'book',
     description: 'An ERP is one record of a business that every team shares. What that means in practice, and how to tell if you need one.',
     see: ['See every part of the ERP', '/erp'],
+    parts: [],
     body: [
       { p: 'ERP stands for enterprise resource planning. The name says little. What it does is simple: it keeps one record of the business, and every team works from that record.' },
       { h: 'One event, many teams' },
@@ -27,6 +96,7 @@ export const POSTS: Post[] = [
     slug: 'leaving-an-old-erp', title: 'How to leave an old ERP without losing a month', date: '2026-12-26', tags: ['ERP', 'Migration'], icon: 'swap',
     description: 'A calm plan for changing your ERP: what to move, what to leave behind, how to run both side by side, and when to switch.',
     see: ['What to check for your current system', '/switch'],
+    parts: [],
     body: [
       { p: 'Changing an ERP has a bad name, mostly because companies try to move everything at once. A smaller plan works better, whatever system you come from.' },
       { h: 'First, list what is really used' },
@@ -47,6 +117,7 @@ export const POSTS: Post[] = [
     slug: 'context-switching-with-ai', title: 'Why an AI needs to switch context in an ERP', date: '2026-12-22', tags: ['AI', 'MCP', 'Maya'], icon: 'context-switch',
     description: 'An AI that sees everything is slow and unsafe. How a context switch gives it only the tools and records a task needs.',
     see: ['Try the context switch', '/maya'],
+    parts: [],
     body: [
       { p: 'Ask an assistant why the margin fell in May, and it needs invoices and purchases. Ask who is on leave next week, and it needs a calendar and a team. Give it everything for both questions, and three things go wrong.' },
       { list: ['It gets slower, because it reads far more than it needs', 'It gets less precise, because similar words mean different things in different teams', 'It becomes a risk, because a question about leave should never be able to reach salaries'] },
@@ -65,6 +136,7 @@ export const POSTS: Post[] = [
     slug: 'drag-and-drop-with-real-structure', title: 'Drag and drop is easy. The structure behind it is not', date: '2026-12-18', tags: ['Maya', 'Low-code'], icon: 'drag',
     description: 'What makes an app from a visual builder last: one structure behind the screens, parts that follow a theme, and data that has rules.',
     see: ['See how Maya works', '/maya'],
+    parts: [],
     body: [
       { p: 'Every visual builder looks good in the first ten minutes. You drag a table to the page, and there it is. The interesting question comes a year later: can you still change the app?' },
       { h: 'Pages as data' },
@@ -81,6 +153,7 @@ export const POSTS: Post[] = [
     slug: 'receipt-scanning-that-you-can-trust', title: 'Receipt scanning that you can trust', date: '2026-12-15', tags: ['Finance', 'AI'], icon: 'smart-scan',
     description: 'Reading a receipt by camera is quick. Trusting the result takes a review step, a match with the bank, and a record of both.',
     see: ['See what Finance does today', '/erp/finance'],
+    parts: ['finance'],
     body: [
       { p: 'Paper receipts get lost, fade, and arrive in a shoe box in the last week of the year. A photo on the day of the purchase solves most of that. Then a program has to read it.' },
       { h: 'Reading is a guess' },
@@ -97,6 +170,7 @@ export const POSTS: Post[] = [
     slug: 'payroll-people-understand', title: 'Payroll that people understand', date: '2026-12-11', tags: ['Payroll', 'HRMS'], icon: 'payslip',
     description: 'Most questions about pay come from payslips that hide how the number was made. How clear records make payroll calmer.',
     see: ['See Payroll in GEETH IO', '/erp/payroll'],
+    parts: ['payroll', 'hrms'],
     body: [
       { p: 'People forgive a late report. They do not forgive a wrong payslip, because it is about their rent. Payroll is the part of a company where being almost right is not good enough.' },
       { h: 'Where the mistakes come from' },
@@ -114,6 +188,7 @@ export const POSTS: Post[] = [
     slug: 'supply-chain-and-finance', title: 'Your supply chain is a finance problem too', date: '2026-12-08', tags: ['Supply chain', 'Finance'], icon: 'forklift',
     description: 'Stock is money on a shelf. Why buying, storing and paying belong in one record, and three checks that work in any system.',
     see: ['Read the plan for the supply chain module', '/erp/supply-chain'],
+    parts: ['supply-chain', 'finance'],
     body: [
       { p: 'A shelf full of parts looks like safety. In the books it is money that cannot pay a salary. An empty shelf is worse, because then a customer waits. Good supply chain work means finding the place in between, and it needs numbers from both sides.' },
       { h: 'Check one: compare three papers' },
@@ -130,6 +205,7 @@ export const POSTS: Post[] = [
     slug: 'your-first-cloud-launch', title: 'Your first cloud launch: five decisions', date: '2026-12-04', tags: ['DevOps', 'Cloud'], icon: 'deploy',
     description: 'Which cloud, whose account, which keys, how much, and how to go back: five decisions to make before you put an app online.',
     see: ['See DevOps in GEETH IO', '/erp/devops'],
+    parts: ['devops'],
     body: [
       { p: 'Putting an app online used to need a specialist and a long list of commands. Much of that can be guided now. The decisions are still yours, and there are five of them.' },
       { h: 'Which cloud' },

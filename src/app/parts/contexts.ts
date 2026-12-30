@@ -42,8 +42,8 @@ const CONTEXTS = [
         </dl>
       </div>
       <div class="g-card talk" aria-live="polite">
-        <p class="me"><span class="g-visually-hidden">Question: </span>{{ now().question }}</p>
-        <p class="ai"><span class="g-visually-hidden">Answer: </span>{{ now().answer }}</p>
+        <p class="me"><span class="g-only-read">Question: </span>{{ now().question }}</p>
+        <p class="ai"><span class="g-only-read">Answer: </span>{{ now().answer }}</p>
         <p class="g-note">Sample data and prepared answers. The context switch is in development.</p>
       </div>
     </div>

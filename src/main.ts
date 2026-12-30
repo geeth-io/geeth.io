@@ -1,3 +1,4 @@
+import '@geeth.io/seo/plugin';
 import '@geeth.io/theme/plugin';
 import { bootstrapApplication } from '@angular/platform-browser';
 

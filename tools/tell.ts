@@ -1,9 +1,10 @@
 // Runs the tests, and shows on GitHub's page of the run which ones have failed and why: node tools/tell.ts
 
+import { readdirSync } from 'node:fs';
 import { run } from 'node:test';
 import { spec } from 'node:test/reporters';
 
-const files = ['test/website.test.ts'];
+const files = readdirSync('test').filter((name) => name.endsWith('.test.ts')).map((name) => `test/${name}`);
 const events = run({ files });
 events.on('test:fail', ({ name, details }) => {
   process.exitCode = 1;

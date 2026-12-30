@@ -21,7 +21,7 @@ const QUESTIONS: [string, string][] = [
     <section class="g-page-hero"><div class="g-container g-split">
       <div><span class="g-eyebrow">ERP</span><h1>One core, eight parts</h1><p class="g-lead">Something happens once in your business. It should be written down once, too.</p>
         <div class="g-btns"><a class="g-btn g-primary" [href]="demo">Ask for a demo</a><a class="g-btn g-ghost" routerLink="/switch">Coming from another system?</a></div></div>
-      <div class="g-orbit" aria-hidden="true"><b>Core</b><ul>@for (area of areas; track area.slug) { <li><span>{{ short(area.name) }}</span></li> }</ul></div>
+      <img class="closed" src="/book-phone.webp" alt="A pop-up book standing open as a star, with a part of the business between every two pages" width="780" height="900">
     </div></section>
 
     @for (group of groups; track group.state) {
@@ -53,7 +53,6 @@ export class Erp {
   protected readonly questions = QUESTIONS;
   protected readonly groups = ([['preview', 'You can use this today'], ['building', 'Partly there, and growing'], ['planned', 'On the drawing board']] as [State, string][])
     .map(([state, title]) => ({ state, title, areas: AREAS.filter((one) => one.state === state) }));
-  protected readonly short = (name: string) => ({ 'Customers and service': 'Customers', 'Project management': 'Projects' })[name] ?? name;
 
   constructor() {
     about('ERP software: finance, payroll, HR, supply chain | GEETH IO', 'The eight parts of GEETH IO ERP: finance, accounting, payroll, HRMS, supply chain, customers, projects and DevOps. What works now, and what is next.', 'erp/', { crumbs: [['ERP', 'erp/']], questions: QUESTIONS, type: 'CollectionPage' });

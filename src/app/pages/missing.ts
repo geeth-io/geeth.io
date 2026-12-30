@@ -7,7 +7,7 @@ import { about } from '../about.ts';
   selector: 'gio-missing',
   imports: [RouterLink],
   template: `
-    <section class="g-page-hero"><div class="g-container"><span class="g-eyebrow">404</span><h1>This page has left orbit</h1><p class="g-lead">The address may be old or mistyped. These pages are still here.</p>
+    <section class="g-page-hero"><div class="g-container"><span class="g-eyebrow">404</span><h1>This page is not in the book</h1><p class="g-lead">The address may be old or mistyped. These pages are still here.</p>
       <div class="g-btns"><a class="g-btn g-primary" routerLink="/">Home</a><a class="g-btn g-ghost" routerLink="/erp">ERP</a><a class="g-btn g-ghost" routerLink="/maya">Maya</a><a class="g-btn g-ghost" routerLink="/blog">Blog</a></div></div></section>
   `,
 })

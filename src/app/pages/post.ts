@@ -3,6 +3,7 @@ import { ActivatedRoute, RouterLink } from '@angular/router';
 
 import { about } from '../about.ts';
 import { dateOf, minutesOf, POSTS, wordsOf } from '../blog/posts.ts';
+import { area } from '../erp.ts';
 
 @Component({
   selector: 'gio-post',
@@ -22,6 +23,7 @@ import { dateOf, minutesOf, POSTS, wordsOf } from '../blog/posts.ts';
           @else { <ul>@for (line of block.list; track line) { <li>{{ line }}</li> }</ul> }
         }
         <p class="turn"><a class="g-btn g-primary" [routerLink]="post.see[1]">{{ post.see[0] }}</a></p>
+        @if (parts.length) { <p>In the ERP: @for (part of parts; track part.slug; let last = $last) { <a [routerLink]="['/erp', part.slug]">{{ part.name }}</a>{{ last ? '' : ' · ' }} }</p> }
       </div></div>
     </article>
     <section class="g-section g-soft"><div class="g-container"><h2>Read next</h2>
@@ -32,6 +34,7 @@ import { dateOf, minutesOf, POSTS, wordsOf } from '../blog/posts.ts';
 export class BlogPost {
   private readonly index = POSTS.findIndex((one) => one.slug === inject(ActivatedRoute).snapshot.data['slug']);
   protected readonly post = POSTS[this.index]!;
+  protected readonly parts = this.post.parts.map(area);
   protected readonly others = [1, 2, 3].map((step) => POSTS[(this.index + step) % POSTS.length]!);
   protected readonly date = dateOf(this.post);
   protected readonly minutes = minutesOf(this.post);

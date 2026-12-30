@@ -49,7 +49,7 @@ const PARTS: { kind: Kind; name: string; icon: string; data: object }[] = [
         <pre class="g-code" tabindex="0" aria-label="The page as JSON">{{ json() }}</pre>
       </div>
     </div>
-    <p class="g-note" role="status">{{ said() }}</p>
+    <p class="g-note g-mt-3" role="status">{{ said() }}</p>
   `,
 })
 export class Builder {

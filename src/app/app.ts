@@ -3,7 +3,7 @@ import { Component, CUSTOM_ELEMENTS_SCHEMA, DOCUMENT, inject } from '@angular/co
 import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 
 import { COMPANY, DEMO, SITES } from './company.ts';
-import { AREAS } from './erp.ts';
+import { AREAS, NOT_AFFILIATED } from './erp.ts';
 
 @Component({
   selector: 'gio-root',
@@ -16,7 +16,9 @@ import { AREAS } from './erp.ts';
         <a class="g-navbar-brand" routerLink="/"><img src="favicon.svg" alt="" width="32" height="32" />GEETH IO</a>
         <nav aria-label="Main">
           @for (link of links; track link[1]) { <a [routerLink]="link[1]" routerLinkActive="here" ariaCurrentWhenActive="page">{{ link[0] }}</a> }
+          <a routerLink="/" fragment="try">Try it</a>
         </nav>
+        <geeth-seo label="SEO"></geeth-seo>
         <geeth-theme theme="geeth" mode="dark" font-folder="typefaces/"></geeth-theme>
       </div>
     </header>
@@ -38,7 +40,7 @@ import { AREAS } from './erp.ts';
           @for (site of sites; track site.name) { <a [href]="site.url">{{ site.name }}</a> }
           <a href="blog/feed.xml">RSS</a><a href="licences.txt">Licences</a>
         </nav>
-        <p class="rights">© 2026 Geeth LLC. All rights reserved.</p>
+        <p class="rights">© 2026 Geeth LLC. All rights reserved. {{ note }}</p>
       </div>
     </footer>
   `,
@@ -47,6 +49,7 @@ export class App {
   protected readonly links = [['ERP', '/erp'], ['Maya', '/maya'], ['Switch', '/switch'], ['Blog', '/blog']] as const;
   protected readonly company = COMPANY;
   protected readonly demo = DEMO;
+  protected readonly note = NOT_AFFILIATED;
   protected readonly areas = AREAS;
   protected readonly sites = SITES.filter((one) => one.url && !one.here);
   private readonly page = inject(DOCUMENT);

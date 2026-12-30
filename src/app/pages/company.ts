@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 import { about } from '../about.ts';
 import { ABOUT, COMPANY, SITES } from '../company.ts';
@@ -6,9 +7,9 @@ import { Icon } from '../parts/icon.ts';
 
 @Component({
   selector: 'gio-company',
-  imports: [Icon],
+  imports: [Icon, RouterLink],
   template: `
-    <section class="g-page-hero"><div class="g-container"><span class="g-eyebrow">Company</span><h1>GEETH, from Milwaukee</h1><p class="g-lead">{{ text }}</p></div></section>
+    <section class="g-page-hero"><div class="g-container"><span class="g-eyebrow">Company</span><h1>GEETH, from Waukesha</h1><p class="g-lead">{{ text }}</p></div></section>
     <section class="g-section"><div class="g-container">
       <div class="g-section-head"><span class="g-kicker">What we do</span><h2>People first, then software</h2></div>
       <div class="g-grid g-three">
@@ -25,7 +26,7 @@ import { Icon } from '../parts/icon.ts';
       </div>
     </div></section>
     <section class="g-section" id="contact"><div class="g-container g-split">
-      <div><h2>Write, call or visit</h2><p>Tell us what you work with today and what gets in your way. A few lines are enough.</p></div>
+      <div><h2>Write, call or visit</h2><p>Tell us what you work with today and what gets in your way. A few lines are enough.</p><p>Or look first at <a routerLink="/erp">the ERP</a>, <a routerLink="/maya">Maya</a> and <a routerLink="/" fragment="try">the samples to try</a>.</p></div>
       <address class="g-card">{{ company.legalName }}<br />{{ company.street }}<br />{{ company.city }}, {{ company.region }} {{ company.postalCode }}, {{ company.countryName }}<br /><br />
         <a [href]="'mailto:' + company.email">{{ company.email }}</a><br /><a [href]="'tel:' + company.phoneLink">{{ company.phone }}</a></address>
     </div></section>
@@ -42,6 +43,6 @@ export class Company {
   ] as const;
 
   constructor() {
-    about('Company: Geeth LLC, Milwaukee, Wisconsin | GEETH IO', 'Geeth LLC makes GEETH IO. Business and technology consulting, recruitment and software engineering from Milwaukee, Wisconsin. Address and contact.', 'company/', { crumbs: [['Company', 'company/']], type: 'AboutPage' });
+    about('Company: Geeth LLC, Waukesha, Wisconsin | GEETH IO', 'Geeth LLC makes GEETH IO. Business and technology consulting, recruitment and software engineering from Waukesha, Wisconsin. Address and contact.', 'company/', { crumbs: [['Company', 'company/']], type: 'AboutPage' });
   }
 }

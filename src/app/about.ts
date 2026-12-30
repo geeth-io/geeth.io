@@ -49,7 +49,7 @@ export function about(title: string, description: string, path: string, options:
     questions && faq(site, path, questions),
   ];
   applyTags(pageTags({
-    site, path, title, description, siteName: NAME, image: 'og.png', imageAlt: 'GEETH IO: your whole business, in one orbit',
+    site, path, title, description, siteName: NAME, image: 'og.png', imageAlt: 'GEETH IO: your whole business, in one book',
     ...(article && { published: article.date }), ...(options.hidden && { hidden: true }), data: graph(...nodes),
   }), document);
 

@@ -2,13 +2,17 @@ import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 import { about } from '../about.ts';
+import { POSTS } from '../blog/posts.ts';
 import { DEMO } from '../company.ts';
 import { Builder } from '../parts/builder.ts';
 import { Contexts } from '../parts/contexts.ts';
+import { Fields } from '../parts/fields.ts';
 import { Icon } from '../parts/icon.ts';
+import { Themes } from '../parts/themes.ts';
 
 const QUESTIONS: [string, string][] = [
-  ['Do I need to write code?', 'Not for pages, forms, lists and dashboards. A developer can write a special component, and everyone else can then drag it like the others.'],
+  ['Do I need to write code?', 'Not to lay out pages, forms, lists and dashboards, or for common rules such as showing a field or adding up lines. Some checks and calculations are still written as small scripts, and we are reducing them.'],
+  ['What is a theme, and what is a layer?', 'A theme is the whole look: colors, typefaces, corners and shadows. The components of Maya come in three layers, called mini, pro and ultimate. A theme can be given to the whole app or to one layer.'],
   ['What is MCP?', 'The Model Context Protocol is an open standard that connects AI models with tools and data. We build on it, so that each part of the ERP can offer its actions to the assistant.'],
   ['Does the assistant change my data by itself?', 'No. In our design, it can read and suggest. Actions that change something wait until a person has confirmed them.'],
   ['Which AI is behind it?', 'Geeth.AI, our own AI product. It is in development and will have its own website.'],
@@ -16,21 +20,36 @@ const QUESTIONS: [string, string][] = [
 
 @Component({
   selector: 'gio-maya',
-  imports: [Builder, Contexts, Icon, RouterLink],
+  imports: [Builder, Contexts, Fields, Icon, RouterLink, Themes],
   template: `
     <section class="g-page-hero"><div class="g-container">
       <span class="g-eyebrow">Maya, powered by Geeth.AI</span><h1>Build the page your ERP is missing</h1>
-      <p class="g-lead">Maya is one platform for apps, projects and releases. You put a page together by hand, and it runs on the same core as the ERP.</p>
-      <div class="g-btns"><a class="g-btn g-primary" [href]="demo">Ask for a demo</a><a class="g-btn g-ghost" routerLink="/maya" fragment="context">See the context switch</a></div>
+      <p class="g-lead">Maya is one platform for apps, projects and releases. You put a page together by hand, choose its look, and connect it to data.</p>
+      <div class="g-btns"><a class="g-btn g-primary" [href]="demo">Ask for a demo</a><a class="g-btn g-ghost" routerLink="/maya" fragment="api">From fields to an API</a><a class="g-btn g-ghost" routerLink="/maya" fragment="context">The context switch</a></div>
     </div></section>
 
     <section class="g-section"><div class="g-container">
-      <div class="g-section-head"><span class="g-kicker">Drag and drop, in preview</span><h2>Try the idea</h2><p>A page is a structure that people can read. The builder and the finished app draw it with the same components.</p></div>
+      <div class="g-section-head g-fly"><span class="g-kicker">Drag and drop, in preview</span><h2>A whole app is one description</h2><p>Menus, pages, forms and the rules between them are written down in one JSON structure. The builder and the finished app draw it with the same components. Try a small model of the idea.</p></div>
       <gio-builder />
     </div></section>
 
-    <section class="g-section g-soft"><div class="g-container">
-      <div class="g-section-head"><span class="g-kicker">In one place</span><h2>From an idea to a running app</h2></div>
+    <section class="g-section g-soft leaf"><div class="g-container">
+      <div class="g-section-head g-fly"><span class="g-kicker">Three layers</span><h2>Mini, pro and ultimate</h2><p>Each layer builds on the one below, so a part is made once and used everywhere.</p></div>
+      <div class="g-grid g-three">@for (one of layers; track one[0]) { <div class="g-card g-glow g-fly"><gio-icon class="g-icon" [name]="one[1]" /><h3>{{ one[0] }}</h3><p>{{ one[2] }}</p></div> }</div>
+    </div></section>
+
+    <section class="g-section" id="themes"><div class="g-container">
+      <div class="g-section-head g-fly"><span class="g-kicker">Themes, in preview</span><h2>One choice, a new look</h2><p>Give a theme to the whole sample app, or only to its buttons, its chart or its table.</p></div>
+      <gio-themes />
+    </div></section>
+
+    <section class="g-section g-soft leaf" id="api"><div class="g-container">
+      <div class="g-section-head g-fly"><span class="g-kicker">API builder, in development</span><h2>List the fields, get the API</h2><p>You say what a record holds. Maya’s API builder makes an API that creates, searches, changes and deletes such records, checks what is required, takes files, makes PDFs and sends email. Sign-in and roles for these APIs are being built in.</p></div>
+      <gio-fields />
+    </div></section>
+
+    <section class="g-section"><div class="g-container">
+      <div class="g-section-head g-fly"><span class="g-kicker">In one place</span><h2>From an idea to a running app</h2></div>
       <div class="g-bento">
         @for (one of parts; track one.name) {
           <div class="g-card g-glow g-fly" [class.g-wide]="one.wide"><gio-icon class="g-icon" [name]="one.icon" /><h3>{{ one.name }}</h3><p>{{ one.says }}</p><span class="g-status" [class.g-available]="one.works">{{ one.works ? 'In preview' : 'In development' }}</span></div>
@@ -38,10 +57,14 @@ const QUESTIONS: [string, string][] = [
       </div>
     </div></section>
 
-    <section class="g-section" id="context"><div class="g-container">
-      <div class="g-section-head"><span class="g-kicker">Context switch, in development</span><h2>The right tools for the task, and no others</h2><p>An ERP has hundreds of actions. Offering all of them makes an assistant slow and unsafe. The context switch connects what belongs to the task and the person.</p></div>
+    <section class="g-section g-soft leaf" id="context"><div class="g-container">
+      <div class="g-section-head g-fly"><span class="g-kicker">Context switch, in development</span><h2>The right tools for the task, and no others</h2><p>An ERP has hundreds of actions. Offering all of them makes an assistant slow and unsafe. The context switch connects what belongs to the task and the person.</p></div>
       <gio-contexts />
-      <p class="turn"><a routerLink="/blog/context-switching-with-ai">Why an AI needs to switch context</a></p>
+    </div></section>
+
+    <section class="g-section"><div class="g-container">
+      <h2>Read more</h2>
+      <div class="g-grid g-three">@for (post of posts; track post.slug) { <a class="g-card g-fly" [routerLink]="['/blog', post.slug]"><gio-icon class="g-icon" [name]="post.icon" /><h3>{{ post.title }}</h3><p>{{ post.description }}</p></a> }</div>
     </div></section>
 
     <section class="g-section g-soft"><div class="g-narrow">
@@ -54,10 +77,16 @@ const QUESTIONS: [string, string][] = [
 export class Maya {
   protected readonly demo = DEMO;
   protected readonly questions = QUESTIONS;
+  protected readonly posts = POSTS.filter((post) => post.tags.includes('Maya'));
+  protected readonly layers = [
+    ['Mini', 'cube', 'The base parts, such as buttons and fields. Size, spacing, border and shadow work the same on each.'],
+    ['Pro', 'layers', 'Builds on mini and adds richer parts, such as a text editor, charts and a Gantt chart.'],
+    ['Ultimate', 'blocks', 'Parts driven by the app’s description, which put mini and pro together for a whole job.'],
+  ] as const;
   protected readonly parts = [
-    { name: 'Pages', icon: 'dashboard', says: 'Sections, layouts and elements that you drag into place, for a computer, a tablet and a phone.', works: true, wide: true },
+    { name: 'Pages', icon: 'dashboard', says: 'Sections, layouts and elements that you drag into place, with views for a computer, a tablet and a phone.', works: true, wide: true },
     { name: 'Themes', icon: 'palette', says: 'Colors, corners and typefaces in one place. Every page follows.', works: true },
-    { name: 'Conditions', icon: 'condition', says: 'Show a field only when it is needed, without a line of code.', works: true },
+    { name: 'Conditions', icon: 'condition', says: 'When this happens, then do that: show, open, fill in, add up, save.', works: true },
     { name: 'Charts and tables', icon: 'column-chart', says: 'Connected to your data.', works: true },
     { name: 'Assistant', icon: 'agent', says: 'Describe a page, and get a first version to change by hand.' },
     { name: 'Stories and plans', icon: 'story', says: 'Why a page exists stands beside the page itself, with its tasks and dates.', wide: true },
@@ -66,6 +95,6 @@ export class Maya {
   ] as { name: string; icon: string; says: string; works?: boolean; wide?: boolean }[];
 
   constructor() {
-    about('Maya: drag-and-drop app platform for ERP | GEETH IO', 'Maya builds business apps by drag and drop on the core of your ERP, with projects, DevOps and an AI context switch based on MCP in development.', 'maya/', { crumbs: [['Maya', 'maya/']], questions: QUESTIONS, offers: { name: 'Maya', description: 'A drag-and-drop app platform for business apps, powered by Geeth.AI.' } });
+    about('Maya: drag-and-drop app platform for ERP | GEETH IO', 'Maya builds business apps by drag and drop: one description per app, themes for every part, an API from a list of fields, and an AI context switch.', 'maya/', { crumbs: [['Maya', 'maya/']], questions: QUESTIONS, offers: { name: 'Maya', description: 'A drag-and-drop app platform for business apps, powered by Geeth.AI.' } });
   }
 }

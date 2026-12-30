@@ -31,7 +31,7 @@ import { Icon } from '../parts/icon.ts';
     <section class="g-section g-soft"><div class="g-container">
       <div class="g-section-head"><span class="g-kicker">When to wait</span><h2>We may not be the right choice yet</h2></div>
       <ul class="plans">
-        <li>You run a warehouse with scanners and need it to work next month: our supply chain part is planned, not built.</li>
+        <li>You run a warehouse with scanners and need it to work next month: our <a routerLink="/erp/supply-chain">supply chain part</a> is planned, not built.</li>
         <li>You need payroll taxes filed for you: payslips work for India today, and filing is not included.</li>
         <li>Your auditors ask for a certified system: talk to us before you plan a move.</li>
       </ul>

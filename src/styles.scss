@@ -6,7 +6,6 @@ address { font-style: normal; }
 gio-icon:not(.g-icon) { display: inline-grid; width: 1.2em; height: 1.2em; vertical-align: -0.22em; }
 gio-icon:not(.g-icon) svg { width: 100%; height: 100%; }
 h2.small { font-size: 1.35rem; }
-.g-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 // The bar and the end of the page
 .top { position: sticky; top: 0; z-index: 20; }
@@ -14,7 +13,7 @@ h2.small { font-size: 1.35rem; }
 .top nav a { padding-block: 0.3rem; text-decoration: none; border-bottom: 2px solid transparent; }
 .top nav a:is(:hover, .here) { border-color: var(--g-banner-accent); }
 .top .g-navbar-brand { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; }
-@media (max-width: 46rem) { .top nav { order: 3; width: 100%; justify-content: space-between; } }
+@media (max-width: 46rem) { .top { top: -3.6rem; } .top nav { order: 3; width: 100%; justify-content: space-between; } }
 .bottom .g-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 2.5rem; }
 .bottom nav { display: grid; align-content: start; gap: 0.5rem; }
 .bottom h2, .bottom .name { font: 700 1.05rem var(--g-font-heading); margin: 0 0 0.3rem; color: var(--g-heading); }
@@ -22,39 +21,59 @@ h2.small { font-size: 1.35rem; }
 .bottom a:hover { text-decoration: underline; }
 .bottom .rights { grid-column: 1 / -1; margin: 0; color: var(--g-muted); }
 
-// The voyage: always a night sky, whatever the mode. A painted sky stands in until the 3D scene is ready, or for good.
-.voyage {
-  --night: color-mix(in oklab, var(--g-banner) 20%, #07060c);
-  --g-heading: #fff; --g-text: #f3edea; --g-muted: #cfc4c1; --g-link: #fff; --g-banner-text: #e6dcd9; --g-line: rgb(255 255 255 / 0.35);
-  margin-top: -71px; color: var(--g-text); background: var(--night);
-}
-.voyage .g-story-stage { background: radial-gradient(90% 60% at 70% 118%, color-mix(in oklab, var(--g-banner) 60%, var(--night)) 0 58%, color-mix(in oklab, var(--g-banner) 80%, #fff) 58.4%, color-mix(in oklab, var(--g-banner) 45%, var(--night)) 61%, transparent 85%), var(--night); }
-.voyage canvas { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 0.9s; }
-.voyage canvas.drawn { opacity: 1; }
-// A shade behind the words keeps them clear of the picture.
-.voyage .g-story-stage::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, color-mix(in oklab, var(--night) 88%, transparent), transparent 58%); }
-.voyage .words { max-width: 35rem; }
-.voyage h1, .voyage h2 { font-size: clamp(2.5rem, 5.6vw, 4.9rem); line-height: 1; letter-spacing: -0.035em; text-wrap: balance; }
-.voyage .g-kicker { color: color-mix(in oklab, var(--g-accent) 35%, #fff); }
-.voyage .g-btn.g-primary { color: #2a0a0d; background: #fff4e6; border-color: transparent; }
-.voyage .g-btn.g-outline { color: #fff; background: rgb(0 0 0 / 0.25); border-color: rgb(255 255 255 / 0.55); }
+// The pop-up book of the home page. It lies on a table in the theme's colors, and the words stand beside it. A still
+// picture takes its place without WebGL, with less motion or to save data.
+.book { margin-top: -71px; background: radial-gradient(80% 70% at 68% 40%, var(--g-page), var(--g-soft)); }
+.book canvas { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 0.9s; }
+.book canvas.drawn { opacity: 1; }
+.book picture img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: right center; }
+.book .words { max-width: min(35rem, 40vw); }
+.book h1, .book h2 { font-size: clamp(2.3rem, 4.6vw, 4.3rem); line-height: 1.04; text-wrap: balance; }
 @media (prefers-reduced-motion: no-preference) {
-  .voyage .words { transition: opacity 0.5s, translate 0.7s cubic-bezier(0.2, 0.7, 0.2, 1); }
-  .voyage:has([data-now]) .g-story-chapters > :not([data-now]) .words { opacity: 0.12; translate: 0 2.5rem; }
+  .book .words { transition: opacity 0.5s, translate 0.7s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .book:has([data-now]) .g-story-chapters > :not([data-now]) .words { opacity: 0.12; translate: 0 2.5rem; }
 }
+// Narrow: the book has the upper part of the window to itself, and the words pass below it.
 @media (max-width: 900px) {
-  .voyage .g-story-chapters > * { align-content: end; padding-bottom: 9svh; }
-  .voyage .g-story-stage::after { background: linear-gradient(0deg, color-mix(in oklab, var(--night) 94%, transparent) 30%, transparent 72%); }
+  .book { background: var(--g-soft); }
+  .book .g-story-stage { z-index: 1; height: 54svh; background: linear-gradient(var(--g-soft), var(--g-page) 45%, var(--g-soft) 96%); }
+  .book picture img { object-position: center bottom; object-fit: contain; }
+  .book .g-story-chapters { margin-top: -54svh; }
+  .book .g-story-chapters > * { align-content: end; min-height: 100svh; padding-bottom: 3.5rem; }
+  .book .words { max-width: none; }
+  .book h1, .book h2 { font-size: clamp(1.9rem, 8vw, 2.8rem); }
 }
 
+// Where one is in the story, and the way to any chapter of it.
+.book .rail { position: absolute; right: 1.25rem; bottom: 1.25rem; }
+.book .rail ol { display: flex; gap: 0.2rem; margin: 0; padding: 0.3rem 0.5rem; list-style: none; background: var(--g-surface); border: 1px solid var(--g-line); border-radius: var(--g-radius-pill); }
+.book .rail button { display: grid; place-items: center; width: 1.6rem; height: 1.6rem; padding: 0; background: none; border: 0; cursor: pointer; }
+.book .rail button::before { content: ''; width: 0.55rem; height: 0.55rem; background: var(--g-field-line); border-radius: var(--g-radius-pill); transition: width 0.3s, background-color 0.3s; }
+.book .rail button[aria-current]::before { width: 1.3rem; background: var(--g-accent); }
+.book .rail button:focus-visible { outline: 2px solid var(--g-link); border-radius: var(--g-radius-pill); }
+@media (max-width: 900px) { .book .rail { right: 50%; bottom: 0.3rem; translate: 50% 0; } }
+
+// One spread of the book, at the head of a page.
+.spread { display: block; width: 100%; aspect-ratio: 18 / 13; }
+.spread :is(canvas, img) { display: block; width: 100%; height: 100%; object-fit: contain; }
+.spread canvas { opacity: 0; transition: opacity 0.6s; }
+.spread canvas.drawn { opacity: 1; }
+.closed { display: block; width: min(100%, 26rem); height: auto; justify-self: center; }
+
 // Pages
-.g-page-hero .g-orbit { --g-text: var(--g-on-banner); }
 .g-page-hero .g-crumbs { margin-bottom: 1.5rem; }
-.g-page-hero .by { margin: 1.5rem 0 0; color: var(--g-banner-text); }
+.g-page-hero .by { margin: 1.5rem 0 0; }
 .areas .g-card, .g-bento .g-card { display: flex; flex-direction: column; align-items: flex-start; }
 .areas .g-card > p, .g-bento .g-card > :is(p, ul) { margin-bottom: 1rem; }
 .areas .g-status, .g-bento > .g-card > :last-child { margin-top: auto; }
 .areas .own { border-style: dashed; }
+@media (max-width: 1010px) { .areas .own { grid-column: 1 / -1; } }
+@media (max-width: 40rem) {
+  .areas.g-grid, .family.g-grid { grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+  .areas .g-card, .family .g-card { padding: 1rem; }
+  .areas .g-card:not(.own) > p, .family .g-card > p { display: none; }
+  .areas h3, .family h3 { font-size: 1.05rem; }
+}
 .step { display: grid; grid-template-columns: auto 1fr; gap: 1.5rem 2rem; align-items: center; }
 .step b, .flow b { font: 800 3rem/1 var(--g-font-heading); color: var(--g-link); }
 .flow { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1.25rem; margin: 0; padding: 0; }
@@ -65,10 +84,56 @@ h2.small { font-size: 1.35rem; }
 .links li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.7rem; }
 .turn { margin-top: 2.5rem; font-weight: 600; }
 
+// The sections below the story are leaves of the same book: the edge of the pages above, and a fold in the middle.
+.leaf { border-top: 1px solid var(--g-line); box-shadow: inset 0 4px 0 var(--g-surface), inset 0 5px 0 var(--g-line-soft), inset 0 9px 0 var(--g-surface), inset 0 10px 0 var(--g-line-soft); background-image: linear-gradient(90deg, transparent calc(50% - 3rem), color-mix(in oklab, var(--g-accent) 6%, transparent) 50%, transparent calc(50% + 3rem)); }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .ripple li { animation: travel 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) calc(var(--i) * 0.18s) both; }
+  }
+}
+@keyframes travel { from { opacity: 0; translate: -3rem 0; } }
+
+// One thing happens, and travels along a line to each part.
+.ripple { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 3rem; align-items: center; margin-top: 1.5rem; }
+.ripple .start { display: grid; justify-items: start; gap: 0.4rem; margin: 0; font-size: 1.25rem; }
+.ripple ol { list-style: none; display: grid; gap: 0.75rem; margin: 0; padding: 0; }
+.ripple li { position: relative; }
+.ripple li::before { content: ''; position: absolute; right: 100%; top: 50%; width: 3rem; border-top: 2px dashed var(--g-accent); }
+.ripple a { display: grid; grid-template-columns: auto 1fr auto; gap: 0.9rem; align-items: center; padding: 0.8rem 1.1rem; }
+@media (max-width: 46rem) {
+  .ripple { grid-template-columns: 1fr; gap: 1.5rem; }
+  .ripple li::before { display: none; }
+  .ripple a { grid-template-columns: auto 1fr; }
+  .ripple a .g-status { grid-column: 2; justify-self: start; }
+}
+
+// Things to try
+.g-btn gio-icon { margin-right: 0.45rem; }
+.paper { position: relative; display: grid; gap: 0.3rem; align-content: start; width: min(100%, 19rem); justify-self: center; padding: 1.5rem; overflow: hidden; color: var(--g-text); background: var(--g-surface); border: 1px solid var(--g-line); box-shadow: var(--g-shadow); font-family: var(--g-font-code); rotate: -1.5deg; }
+.paper p { display: flex; justify-content: space-between; gap: 1rem; margin: 0; }
+.paper .sum { margin-top: 0.5rem; padding-top: 0.5rem; border-top: 2px dashed var(--g-line); font-weight: 700; }
+.paper .fold { text-decoration: underline wavy color-mix(in oklab, var(--g-warn) 80%, transparent); }
+.paper.scanning::after { content: ''; position: absolute; inset: 0 0 auto; height: 3px; top: 55%; background: var(--g-accent); box-shadow: 0 0 1.2rem 0.4rem color-mix(in oklab, var(--g-accent) 55%, transparent); }
+@media (prefers-reduced-motion: no-preference) { .paper.scanning::after { animation: scan 1.8s ease-in-out infinite alternate; } }
+@keyframes scan { from { top: 0; } to { top: 98%; } }
+.read { display: grid; grid-template-columns: auto 1fr; gap: 0.4rem 1.5rem; margin: 0; }
+.read dd { margin: 0; font-weight: 650; }
+.fields { list-style: none; display: grid; gap: 0.4rem; margin: 0; padding: 0; }
+.fields li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.fields strong { margin-right: 0.5rem; }
+gio-receipt .g-pipe { margin-bottom: 1.5rem; }
+@media (max-width: 40rem) { gio-receipt .g-pipe { font-size: 0.72rem; flex-wrap: nowrap; } gio-receipt .g-pipe li { min-width: 0; } }
+.g-form.week { max-width: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: 0.75rem; margin-block: 1rem; }
+.week fieldset { min-width: 0; margin: 0; }
+.scope { color: var(--g-text); background: var(--g-page); font-family: var(--g-font); }
+.scope.bare { background: none; flex-wrap: wrap; }
+.scope :is(h3, h4) { color: var(--g-heading); font-family: var(--g-font-heading); }
+.scope input { font: inherit; color: var(--g-text); background: var(--g-surface); border: 1px solid var(--g-field-line); border-radius: var(--g-radius-small); padding: 0.4rem 0.7rem; min-width: 0; }
+.g-spark.tall { height: 6rem; }
+
 // The drawings of the product
 .sample { margin: 0; color: var(--g-text); }
 .sample figcaption { margin-top: 0.6rem; text-align: center; }
-.g-page-hero .sample figcaption { color: var(--g-banner-text); }
 .sample .g-split.tight { gap: 1.5rem; }
 .sample .g-table { margin: 0; }
 .builder { display: grid; grid-template-columns: 10rem minmax(0, 1fr) minmax(0, 19rem); gap: 1rem; min-height: 24rem; }
