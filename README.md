@@ -1,59 +1,60 @@
-# GeethIo
+# geeth.io
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.1.1.
+The website of GEETH IO: the ERP, and Maya to shape it by drag and drop. It opens with a 3D story that follows the scroll wheel, from a city of separate systems to one craft in orbit.
 
-## Development server
+Angular makes every page ahead as plain HTML. Colors, typefaces and components come from [Geeth Theme](https://github.com/geeth-core/theme), drawings from [Geeth Icons](https://github.com/geeth-core/icons), and everything search engines read from [Geeth SEO](https://github.com/geeth-core/seo).
 
-To start a local development server, run:
+## Run it
 
-```bash
-ng serve
-```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+You need Node 24 or newer. The website uses the core libraries from the folders beside it (`../libs/theme`, `../libs/icons`, `../libs/seo`), so clone the root repository, not only this one:
 
 ```bash
-ng generate component component-name
+git clone --recurse-submodules https://github.com/geeth-io/root-maya.geeth.io.git
+cd root-maya.geeth.io/geeth.io
+npm install
+npm start          # http://localhost:4200, reloads when you save
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Before you push:
 
 ```bash
-ng generate --help
+npm run build
+npm test
 ```
 
-## Building
+## Change it
 
-To build the project run:
+| To change | Edit |
+|---|---|
+| A part of the ERP: its text, its questions, how far it is | `src/app/erp.ts` |
+| The company, its address, its other websites | `src/app/company.ts` |
+| A blog post, or a new one | `src/app/blog/posts.ts` |
+| The words of the 3D story | `src/app/pages/home.ts` |
+| The 3D scene | `src/app/parts/orbit.ts` |
+| A page | `src/app/pages/` |
 
-```bash
-ng build
-```
+A new part or post gets its own page, and is added to the sitemap, the feed and `llms.txt` by itself.
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+**Keep the status labels true.** Each part of the ERP is marked "In preview", "In development" or "Planned" (`state` in `erp.ts`). Change a label only when the product has changed.
 
-## Running unit tests
+Styles that belong to no single page, but that other websites could use, go into Geeth Theme. `src/styles.scss` has only what is special here.
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+`public/og.png` is the picture on link cards (1200 × 630), taken from the end of the 3D story.
 
-```bash
-ng test
-```
+## The 3D story
 
-## Running end-to-end tests
+`voyage.ts` shows the chapters and tells the scene where the visitor is; `orbit.ts` draws it with three.js. The scene is loaded after the page can be read. It takes its colors from the theme, and draws fewer pixels on a slow device. Someone who asked for less motion gets one still picture. Without WebGL, or with data saving on, a painted sky takes its place, and all words stay.
 
-For end-to-end (e2e) testing, run:
+## Putting it online
 
-```bash
-ng e2e
-```
+A push to `main` builds, tests and publishes the website with GitHub Pages. Set this up once:
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+1. **Settings > Pages > Source:** GitHub Actions. Under **Custom domain**, enter `geeth.io`.
+2. **Settings > Secrets and variables > Actions:** a secret `CORE_TOKEN`. Make it at GitHub > Settings > Developer settings > Fine-grained tokens, with read access to the contents of `geeth-core/theme`, `geeth-core/icons` and `geeth-core/seo`.
+3. At the domain's provider, point `geeth.io` to GitHub Pages ([GitHub's guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site)).
 
-## Additional Resources
+Without a domain, the website works at the address GitHub gives it: `npm run online` writes the right addresses into all pages.
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Licence
+
+Proprietary, © Geeth LLC. The licences of the packages in it are in `licences.txt` on the website.

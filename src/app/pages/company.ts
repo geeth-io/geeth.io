@@ -1,0 +1,47 @@
+import { Component } from '@angular/core';
+
+import { about } from '../about.ts';
+import { ABOUT, COMPANY, SITES } from '../company.ts';
+import { Icon } from '../parts/icon.ts';
+
+@Component({
+  selector: 'gio-company',
+  imports: [Icon],
+  template: `
+    <section class="g-page-hero"><div class="g-container"><span class="g-eyebrow">Company</span><h1>GEETH, from Milwaukee</h1><p class="g-lead">{{ text }}</p></div></section>
+    <section class="g-section"><div class="g-container">
+      <div class="g-section-head"><span class="g-kicker">What we do</span><h2>People first, then software</h2></div>
+      <div class="g-grid g-three">
+        @for (one of work; track one[1]) { <div class="g-card g-fly"><gio-icon class="g-icon" [name]="one[0]" /><h3>{{ one[1] }}</h3><p>{{ one[2] }}</p></div> }
+      </div>
+    </div></section>
+    <section class="g-section g-soft"><div class="g-container">
+      <div class="g-section-head"><span class="g-kicker">Websites</span><h2>One family</h2></div>
+      <div class="g-grid g-three">
+        @for (site of sites; track site.name) {
+          @if (site.url && !site.here) { <a class="g-card g-fly" [href]="site.url"><gio-icon class="g-icon" [name]="site.icon" /><h3>{{ site.name }}</h3><p>{{ site.says }}</p></a> }
+          @else { <div class="g-card g-fly"><gio-icon class="g-icon" [name]="site.icon" /><h3>{{ site.name }}</h3><p>{{ site.says }}</p></div> }
+        }
+      </div>
+    </div></section>
+    <section class="g-section" id="contact"><div class="g-container g-split">
+      <div><h2>Write, call or visit</h2><p>Tell us what you work with today and what gets in your way. A few lines are enough.</p></div>
+      <address class="g-card">{{ company.legalName }}<br />{{ company.street }}<br />{{ company.city }}, {{ company.region }} {{ company.postalCode }}, {{ company.countryName }}<br /><br />
+        <a [href]="'mailto:' + company.email">{{ company.email }}</a><br /><a [href]="'tel:' + company.phoneLink">{{ company.phone }}</a></address>
+    </div></section>
+  `,
+})
+export class Company {
+  protected readonly company = COMPANY;
+  protected readonly sites = SITES;
+  protected readonly text = ABOUT;
+  protected readonly work = [
+    ['handshake', 'Business and technology consulting', 'We look at how work really runs, and what should change before any software is bought.'],
+    ['recruitment', 'Recruitment', 'We connect businesses with experienced professionals, for a project or for good.'],
+    ['code', 'Software engineering', 'We build and look after software, our own products included.'],
+  ] as const;
+
+  constructor() {
+    about('Company: Geeth LLC, Milwaukee, Wisconsin | GEETH IO', 'Geeth LLC makes GEETH IO. Business and technology consulting, recruitment and software engineering from Milwaukee, Wisconsin. Address and contact.', 'company/', { crumbs: [['Company', 'company/']], type: 'AboutPage' });
+  }
+}

@@ -1,1 +1,98 @@
-/* You can add global styles to this file, and also import other style files */
+// Only what this website has and Geeth Theme does not. Colors, corners and typefaces come from the theme (--g-…).
+
+body { overflow-x: clip; }
+main:focus { outline: none; }
+address { font-style: normal; }
+gio-icon:not(.g-icon) { display: inline-grid; width: 1.2em; height: 1.2em; vertical-align: -0.22em; }
+gio-icon:not(.g-icon) svg { width: 100%; height: 100%; }
+h2.small { font-size: 1.35rem; }
+.g-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+// The bar and the end of the page
+.top { position: sticky; top: 0; z-index: 20; }
+.top nav { display: flex; gap: clamp(1rem, 2.5vw, 2rem); }
+.top nav a { padding-block: 0.3rem; text-decoration: none; border-bottom: 2px solid transparent; }
+.top nav a:is(:hover, .here) { border-color: var(--g-banner-accent); }
+.top .g-navbar-brand { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; }
+@media (max-width: 46rem) { .top nav { order: 3; width: 100%; justify-content: space-between; } }
+.bottom .g-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 2.5rem; }
+.bottom nav { display: grid; align-content: start; gap: 0.5rem; }
+.bottom h2, .bottom .name { font: 700 1.05rem var(--g-font-heading); margin: 0 0 0.3rem; color: var(--g-heading); }
+.bottom a { color: var(--g-text); text-decoration: none; }
+.bottom a:hover { text-decoration: underline; }
+.bottom .rights { grid-column: 1 / -1; margin: 0; color: var(--g-muted); }
+
+// The voyage: always a night sky, whatever the mode. A painted sky stands in until the 3D scene is ready, or for good.
+.voyage {
+  --night: color-mix(in oklab, var(--g-banner) 20%, #07060c);
+  --g-heading: #fff; --g-text: #f3edea; --g-muted: #cfc4c1; --g-link: #fff; --g-banner-text: #e6dcd9; --g-line: rgb(255 255 255 / 0.35);
+  margin-top: -71px; color: var(--g-text); background: var(--night);
+}
+.voyage .g-story-stage { background: radial-gradient(90% 60% at 70% 118%, color-mix(in oklab, var(--g-banner) 60%, var(--night)) 0 58%, color-mix(in oklab, var(--g-banner) 80%, #fff) 58.4%, color-mix(in oklab, var(--g-banner) 45%, var(--night)) 61%, transparent 85%), var(--night); }
+.voyage canvas { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 0.9s; }
+.voyage canvas.drawn { opacity: 1; }
+// A shade behind the words keeps them clear of the picture.
+.voyage .g-story-stage::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, color-mix(in oklab, var(--night) 88%, transparent), transparent 58%); }
+.voyage .words { max-width: 35rem; }
+.voyage h1, .voyage h2 { font-size: clamp(2.5rem, 5.6vw, 4.9rem); line-height: 1; letter-spacing: -0.035em; text-wrap: balance; }
+.voyage .g-kicker { color: color-mix(in oklab, var(--g-accent) 35%, #fff); }
+.voyage .g-btn.g-primary { color: #2a0a0d; background: #fff4e6; border-color: transparent; }
+.voyage .g-btn.g-outline { color: #fff; background: rgb(0 0 0 / 0.25); border-color: rgb(255 255 255 / 0.55); }
+@media (prefers-reduced-motion: no-preference) {
+  .voyage .words { transition: opacity 0.5s, translate 0.7s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .voyage:has([data-now]) .g-story-chapters > :not([data-now]) .words { opacity: 0.12; translate: 0 2.5rem; }
+}
+@media (max-width: 900px) {
+  .voyage .g-story-chapters > * { align-content: end; padding-bottom: 9svh; }
+  .voyage .g-story-stage::after { background: linear-gradient(0deg, color-mix(in oklab, var(--night) 94%, transparent) 30%, transparent 72%); }
+}
+
+// Pages
+.g-page-hero .g-orbit { --g-text: var(--g-on-banner); }
+.g-page-hero .g-crumbs { margin-bottom: 1.5rem; }
+.g-page-hero .by { margin: 1.5rem 0 0; color: var(--g-banner-text); }
+.areas .g-card, .g-bento .g-card { display: flex; flex-direction: column; align-items: flex-start; }
+.areas .g-card > p, .g-bento .g-card > :is(p, ul) { margin-bottom: 1rem; }
+.areas .g-status, .g-bento > .g-card > :last-child { margin-top: auto; }
+.areas .own { border-style: dashed; }
+.step { display: grid; grid-template-columns: auto 1fr; gap: 1.5rem 2rem; align-items: center; }
+.step b, .flow b { font: 800 3rem/1 var(--g-font-heading); color: var(--g-link); }
+.flow { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1.25rem; margin: 0; padding: 0; }
+.plans { padding-left: 1.2rem; }
+.plans li { margin-bottom: 0.7rem; }
+.links { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: 0.45rem; }
+.links a gio-icon { margin-right: 0.5rem; }
+.links li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.7rem; }
+.turn { margin-top: 2.5rem; font-weight: 600; }
+
+// The drawings of the product
+.sample { margin: 0; color: var(--g-text); }
+.sample figcaption { margin-top: 0.6rem; text-align: center; }
+.g-page-hero .sample figcaption { color: var(--g-banner-text); }
+.sample .g-split.tight { gap: 1.5rem; }
+.sample .g-table { margin: 0; }
+.builder { display: grid; grid-template-columns: 10rem minmax(0, 1fr) minmax(0, 19rem); gap: 1rem; min-height: 24rem; }
+.builder .palette { display: grid; align-content: start; gap: 0.5rem; }
+.builder button { display: flex; align-items: center; gap: 0.6rem; padding: 0.6rem 0.8rem; font: inherit; color: var(--g-text); background: var(--g-soft); border: 1px solid var(--g-line); border-radius: var(--g-radius-small); cursor: grab; }
+.builder button:hover:not(:disabled) { color: var(--g-link); border-color: currentColor; }
+.builder button:disabled { opacity: 0.4; cursor: default; }
+.builder .page { display: grid; align-content: start; gap: 0.6rem; padding: 0.8rem; border: 2px dashed var(--g-line); border-radius: var(--g-radius-small); transition: border-color 0.2s, background-color 0.2s; }
+.builder .page.over { border-color: var(--g-accent); background: color-mix(in srgb, var(--g-accent) 9%, transparent); }
+.placed { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.75rem; align-items: center; padding: 0.5rem 0.7rem; background: var(--g-surface); border: 1px solid var(--g-line); border-radius: var(--g-radius-small); }
+.placed .big { font: 750 1.3rem var(--g-font-heading); }
+.placed .as-field { padding: 0.5rem 0.8rem; color: var(--g-muted); border: 1px solid var(--g-field-line); border-radius: var(--g-radius-small); }
+.placed .tools { display: flex; gap: 0.25rem; }
+.placed .tools button { padding: 0.35rem; cursor: pointer; }
+.builder .g-code { margin: 0; max-height: 25rem; overflow: auto; font-size: 0.8rem; }
+@media (max-width: 62rem) { .builder { grid-template-columns: 1fr; } .builder .palette { grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); } }
+.g-segments { flex-wrap: wrap; }
+.contexts { margin-top: 1.5rem; }
+.contexts dt { margin-top: 0.9rem; font-weight: 650; }
+.contexts dd { margin: 0.4rem 0 0; }
+.contexts .g-chips { margin: 0; }
+.contexts .g-chips gio-icon { margin-right: 0.35rem; }
+.contexts .away li { opacity: 0.75; }
+.talk { display: grid; align-content: start; gap: 1rem; }
+.talk p { margin: 0; }
+.talk :is(.me, .ai) { max-width: 88%; padding: 0.8rem 1.1rem; background: var(--g-soft); border-radius: 1.1rem 1.1rem 1.1rem 0.25rem; }
+.talk .me { justify-self: end; color: var(--g-on-accent); background: var(--g-accent); border-radius: 1.1rem 1.1rem 0.25rem; }

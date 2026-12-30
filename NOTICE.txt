@@ -1,0 +1,9 @@
+The website of GEETH IO
+Copyright 2026 Geeth LLC. All rights reserved.
+
+This website is the proprietary property of Geeth LLC: the code, the texts, the drawings, the pictures and the mark.
+No part of it may be copied, changed or passed on without written permission from Geeth LLC.
+
+The exceptions are the works of others that it uses. They belong to their makers and stay under their own open licences:
+the typefaces (SIL Open Font License, each with its licence in the folder typefaces of the website) and the npm packages
+(all of them in licences.txt on the website). Geeth Theme, Geeth Icons and Geeth SEO belong to Geeth LLC.

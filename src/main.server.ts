@@ -1,7 +1,13 @@
+import { mergeApplicationConfig } from '@angular/core';
 import { bootstrapApplication } from '@angular/platform-browser';
-import { App } from './app/app';
-import { config } from './app/app.config.server';
+import type { BootstrapContext } from '@angular/platform-browser';
+import { provideServerRendering, RenderMode, withRoutes } from '@angular/ssr';
 
-const bootstrap = () => bootstrapApplication(App, config);
+import { App } from './app/app.ts';
+import { CONFIG } from './app/config.ts';
 
-export default bootstrap;
+// Every page is made once, when the website is built. No server runs behind it.
+const server = provideServerRendering(withRoutes([{ path: '**', renderMode: RenderMode.Prerender }]));
+const config = mergeApplicationConfig(CONFIG, { providers: [server] });
+
+export default (context: BootstrapContext) => bootstrapApplication(App, config, context);
