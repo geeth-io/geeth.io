@@ -9,7 +9,7 @@ Angular makes every page ahead as plain HTML. Colors, typefaces and components c
 You need Node 24 or newer. The website uses the core libraries from the folders beside it (`../libs/theme`, `../libs/icons`, `../libs/seo`), so clone the root repository, not only this one:
 
 ```bash
-git clone --recurse-submodules https://github.com/geeth-io/root-maya.geeth.io.git
+git clone -b main --recurse-submodules https://github.com/geeth-io/root-maya.geeth.io.git
 cd root-maya.geeth.io/geeth.io
 npm install
 npm start          # http://localhost:4200, reloads when you save
