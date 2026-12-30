@@ -29,9 +29,9 @@ export interface CompanySite { name: string; url?: string; icon: string; kind: s
 
 export const SITES: CompanySite[] = [
   { name: 'GEETH IO', url: SITE, icon: 'blocks', kind: 'ERP and app platform', says: 'This website: the ERP, and Maya to shape it by drag and drop.', here: true },
-  { name: 'GEETH Consulting', url: 'https://geeth-consulting.github.io/geeth.consulting/', icon: 'handshake', kind: 'Business and technology', says: 'Consulting, recruitment and software engineering, from Waukesha, Wisconsin.' },
-  { name: 'Geeth Design', url: 'https://geeth-design.github.io/geeth.design/', icon: 'palette', kind: 'Design studio', says: 'One canvas for print, documents, websites, CAD, 3D and video.' },
-  { name: 'Geeth World', url: 'https://geeth.world/', icon: 'fingerprint', kind: 'Identity platform', says: 'Sign-in, single sign-on and roles for the apps a company runs.' },
-  { name: 'GeethDB', url: 'https://geethdb.github.io/geethdb.com/', icon: 'geethdb', kind: 'Database', says: 'One lightweight engine for SQL, documents, vectors and big data jobs.' },
+  { name: 'GEETH Consulting', url: 'https://geeth.consulting/', icon: 'handshake', kind: 'Business and technology', says: 'Consulting, recruitment and software engineering, from Waukesha, Wisconsin.' },
+  { name: 'Geeth Design', url: 'https://geeth.design/', icon: 'palette', kind: 'Design studio', says: 'One canvas for print, documents, websites, CAD, 3D and video.' },
+  { name: 'Geeth World', url: 'https://www.geeth.world/', icon: 'fingerprint', kind: 'Identity platform', says: 'Sign-in, single sign-on and roles for the apps a company runs.' },
+  { name: 'GeethDB', url: 'https://geethdb.com/', icon: 'geethdb', kind: 'Database', says: 'One lightweight engine for SQL, documents, vectors and big data jobs.' },
   { name: 'Geeth.AI', icon: 'agent', kind: 'AI', says: 'The models, agents and Context Switcher behind Maya. It will have its own website.' },
 ];

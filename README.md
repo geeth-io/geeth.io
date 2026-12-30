@@ -55,7 +55,9 @@ A push to `main` puts the website online with GitHub Pages (**Settings > Pages >
 - **With the secret `CORE_TOKEN`**, GitHub builds, tests and publishes every push. Make a token at GitHub > Settings > Developer settings > Fine-grained tokens, with `geeth-core` as resource owner and read access to the contents of `theme`, `icons` and `seo`. Save it in this repository, under **Settings > Secrets and variables > Actions > Secrets > New repository secret**, with exactly the name `CORE_TOKEN`.
 - **Without it**, run `npm run finish` before you push. It builds and tests the website on your computer, and sends the finished pages to the branch `gh-pages`. The push then puts those online.
 
-The website works at the address that GitHub gives it: `tools/online.ts` writes the right addresses into all pages. For the domain, enter `geeth.io` under **Settings > Pages > Custom domain**, and point it to GitHub Pages at its provider ([GitHub's guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site)). Then push once more.
+The website is at [geeth.io](https://geeth.io), and `www.geeth.io` leads there. The domain is set under **Settings > Pages > Custom domain**. GitHub tells each deploy the address, and `tools/online.ts` writes it into all pages. So after a change of the domain, run the workflow `website` again (**Actions > website > Run workflow**): until then the pages name the old address.
+
+Keep **Enforce HTTPS** ticked there. Without it, somebody who types `http://` stays on a page that is not encrypted.
 
 ## Licence
 
