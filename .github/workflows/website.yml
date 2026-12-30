@@ -1,6 +1,7 @@
-# Builds and tests the website, and puts it online with GitHub Pages. Before the first run:
-# 1. Settings > Pages > Source > GitHub Actions.
-# 2. Settings > Secrets > Actions: CORE_TOKEN, a token that can read the contents of geeth-core/theme, icons and seo.
+# Puts the website online with GitHub Pages (Settings > Pages > Source: GitHub Actions).
+# With the secret CORE_TOKEN, a token that can read geeth-core/theme, icons and seo, it builds and tests the website here.
+# Without it GitHub cannot read those private libraries. Then the finished pages from the branch gh-pages go online, which
+# "npm run finish" has built, tested and sent there.
 name: website
 
 on:
@@ -33,47 +34,58 @@ jobs:
         with:
           path: geeth.io
       - name: Look for CORE_TOKEN
+        id: core
         env:
           CORE_TOKEN: ${{ secrets.CORE_TOKEN }}
         run: |
-          if [ -z "$CORE_TOKEN" ]; then
-            echo "::error::The secret CORE_TOKEN is missing. The README says how to make it, under Putting it online."
-            exit 1
+          if [ -n "$CORE_TOKEN" ]; then
+            echo "token=yes" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::This repository has no secret with the name CORE_TOKEN, so the finished pages from gh-pages go online. The README says how to add it, under Putting it online."
           fi
-      - uses: actions/checkout@v7
+      - if: steps.core.outputs.token
+        uses: actions/checkout@v7
         with:
           repository: geeth-core/theme
           token: ${{ secrets.CORE_TOKEN }}
           path: libs/theme
-      - uses: actions/checkout@v7
+      - if: steps.core.outputs.token
+        uses: actions/checkout@v7
         with:
           repository: geeth-core/icons
           token: ${{ secrets.CORE_TOKEN }}
           path: libs/icons
-      - uses: actions/checkout@v7
+      - if: steps.core.outputs.token
+        uses: actions/checkout@v7
         with:
           repository: geeth-core/seo
           token: ${{ secrets.CORE_TOKEN }}
           path: libs/seo
+      - if: ${{ !steps.core.outputs.token }}
+        uses: actions/checkout@v7
+        with:
+          ref: gh-pages
+          path: geeth.io/dist/website/browser
       - uses: actions/setup-node@v7
         with:
           node-version: 24
-          cache: npm
+          cache: ${{ steps.core.outputs.token && 'npm' || '' }}
           cache-dependency-path: geeth.io/package-lock.json
-      - run: npm ci
-      - run: npm run build
+      - if: steps.core.outputs.token
+        run: npm ci
+      - if: steps.core.outputs.token
+        run: npm run build
       - uses: actions/configure-pages@v6
         id: pages
       # The folder the website is in (/ with a domain of its own, /<repository>/ without one), and its whole address.
-      - run: npm run online
+      - run: node tools/online.ts
         env:
           BASE: ${{ steps.pages.outputs.base_path }}/
           SITE: ${{ steps.pages.outputs.base_url }}
-      - run: npm test
+      - if: steps.core.outputs.token
+        run: node tools/tell.ts
       - uses: actions/upload-pages-artifact@v5
         with:
           path: geeth.io/dist/website/browser
       - uses: actions/deploy-pages@v5
         id: online
-      # Tells the search engines that there is something new.
-      - run: node tools/tell.ts

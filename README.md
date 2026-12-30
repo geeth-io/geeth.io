@@ -47,13 +47,12 @@ Styles that belong to no single page, but that other websites could use, go into
 
 ## Putting it online
 
-A push to `main` builds, tests and publishes the website with GitHub Pages. Set this up once:
+A push to `main` puts the website online with GitHub Pages (**Settings > Pages > Source:** GitHub Actions). The core libraries are private, so there are two ways:
 
-1. **Settings > Pages > Source:** GitHub Actions. Under **Custom domain**, enter `geeth.io`.
-2. **Settings > Secrets and variables > Actions:** a secret `CORE_TOKEN`. Make it at GitHub > Settings > Developer settings > Fine-grained tokens, with read access to the contents of `geeth-core/theme`, `geeth-core/icons` and `geeth-core/seo`.
-3. At the domain's provider, point `geeth.io` to GitHub Pages ([GitHub's guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site)).
+- **With the secret `CORE_TOKEN`**, GitHub builds, tests and publishes every push. Make a token at GitHub > Settings > Developer settings > Fine-grained tokens, with `geeth-core` as resource owner and read access to the contents of `theme`, `icons` and `seo`. Save it in this repository, under **Settings > Secrets and variables > Actions > Secrets > New repository secret**, with exactly the name `CORE_TOKEN`.
+- **Without it**, run `npm run finish` before you push. It builds and tests the website on your computer, and sends the finished pages to the branch `gh-pages`. The push then puts those online.
 
-Without a domain, the website works at the address GitHub gives it: `npm run online` writes the right addresses into all pages.
+The website works at the address that GitHub gives it: `tools/online.ts` writes the right addresses into all pages. For the domain, enter `geeth.io` under **Settings > Pages > Custom domain**, and point it to GitHub Pages at its provider ([GitHub's guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site)). Then push once more.
 
 ## Licence
 

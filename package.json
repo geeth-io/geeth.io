@@ -8,6 +8,7 @@
     "start": "ng serve",
     "build": "ng build && node tools/seo.ts && node tools/licences.ts",
     "online": "node tools/online.ts",
+    "finish": "npm run build && npm test && node tools/finish.ts",
     "test": "node --test test/*.test.ts"
   },
   "dependencies": {
