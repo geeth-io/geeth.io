@@ -1,0 +1,51 @@
+# GEETH IO
+
+> An ERP on one core and Maya, an app platform to shape it by drag and drop. Made by Geeth LLC.
+
+Not everything is finished. "In preview": Works today. We show it in a demo and set it up with early customers. "In development": Parts of it work. The rest is being built now. "Planned": Designed, not built yet.
+
+GEETH connects businesses with experienced professionals and delivers technology solutions: business and technology consulting, recruitment and software engineering.
+
+Company: Geeth Limited Liability Co. (Geeth LLC). 3810 S Cherokee Way, Milwaukee, WI 53221, USA. admin@geeth.consulting, +1 (269) 217-7377.
+
+## Pages
+
+- [Home](https://geeth.io/): what GEETH IO is
+- [ERP](https://geeth.io/erp/): all eight parts
+- [Maya](https://geeth.io/maya/): the app platform and the context switch
+- [Switch](https://geeth.io/switch/): for companies that use Oracle, SAP, Zoho, ServiceNow and others
+- [Company](https://geeth.io/company/): who makes it, address and contact
+
+## Parts of the ERP
+
+- [Finance](https://geeth.io/erp/finance/): In preview. Transactions, receipts, bank statements and invoices in one place.
+- [Accounting](https://geeth.io/erp/accounting/): In development. Books that follow from the work, for one company or several.
+- [Payroll](https://geeth.io/erp/payroll/): In development. From approved hours to a payslip people understand.
+- [HRMS](https://geeth.io/erp/hrms/): In development. People, teams, time and hiring in one record.
+- [Supply chain](https://geeth.io/erp/supply-chain/): Planned. Buying, stock, warehouses and deliveries in one chain.
+- [Customers and service](https://geeth.io/erp/crm/): In development. Leads, customers and requests, next to orders and invoices.
+- [Project management](https://geeth.io/erp/projects/): In development. Stories, boards and timelines tied to time and cost.
+- [DevOps](https://geeth.io/erp/devops/): In development. From a finished screen to a running app, step by step.
+
+## Blog posts
+
+- [What an ERP does, without the jargon](https://geeth.io/blog/what-an-erp-does/): An ERP is one record of a business that every team shares. What that means in practice, and how to tell if you need one.
+- [How to leave an old ERP without losing a month](https://geeth.io/blog/leaving-an-old-erp/): A calm plan for changing your ERP: what to move, what to leave behind, how to run both side by side, and when to switch.
+- [Why an AI needs to switch context in an ERP](https://geeth.io/blog/context-switching-with-ai/): An AI that sees everything is slow and unsafe. How a context switch gives it only the tools and records a task needs.
+- [Drag and drop is easy. The structure behind it is not](https://geeth.io/blog/drag-and-drop-with-real-structure/): What makes an app from a visual builder last: one structure behind the screens, parts that follow a theme, and data that has rules.
+- [Receipt scanning that you can trust](https://geeth.io/blog/receipt-scanning-that-you-can-trust/): Reading a receipt by camera is quick. Trusting the result takes a review step, a match with the bank, and a record of both.
+- [Payroll that people understand](https://geeth.io/blog/payroll-people-understand/): Most questions about pay come from payslips that hide how the number was made. How clear records make payroll calmer.
+- [Your supply chain is a finance problem too](https://geeth.io/blog/supply-chain-and-finance/): Stock is money on a shelf. Why buying, storing and paying belong in one record, and three checks that work in any system.
+- [Your first cloud launch: five decisions](https://geeth.io/blog/your-first-cloud-launch/): Which cloud, whose account, which keys, how much, and how to go back: five decisions to make before you put an app online.
+
+## The company’s websites
+
+- [GEETH Consulting](https://geeth-consulting.github.io/geeth.consulting/): Consulting, recruitment and software engineering, from Milwaukee, Wisconsin.
+- [Geeth Design](https://geeth-design.github.io/geeth.design/): One canvas for print, documents, websites, CAD, 3D and video.
+- [Geeth World](https://geeth.world/): Sign-in, single sign-on and roles for the apps a company runs.
+- [GeethDB](https://geethdb.github.io/geethdb.com/): One lightweight engine for SQL, documents, vectors and big data jobs.
+
+## Optional
+
+- [The full text of this website](https://geeth.io/llms-full.txt)
+- [RSS feed](https://geeth.io/blog/feed.xml)

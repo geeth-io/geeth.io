@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GEETH IO blog</title>
+    <link>https://geeth.io/blog/</link>
+    <atom:link href="https://geeth.io/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Plain words about business software.</description>
+    <language>en-us</language>
+    <copyright>Copyright 2026 Geeth LLC</copyright>
+    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>What an ERP does, without the jargon</title>
+      <link>https://geeth.io/blog/what-an-erp-does/</link>
+      <guid isPermaLink="true">https://geeth.io/blog/what-an-erp-does/</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>ERP</category>
+      <description>An ERP is one record of a business that every team shares. What that means in practice, and how to tell if you need one.</description>
+    </item>
+    <item>
+      <title>How to leave an old ERP without losing a month</title>
+      <link>https://geeth.io/blog/leaving-an-old-erp/</link>
+      <guid isPermaLink="true">https://geeth.io/blog/leaving-an-old-erp/</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <category>ERP</category>
+      <category>Migration</category>
+      <description>A calm plan for changing your ERP: what to move, what to leave behind, how to run both side by side, and when to switch.</description>
+    </item>
+    <item>
+      <title>Why an AI needs to switch context in an ERP</title>
+      <link>https://geeth.io/blog/context-switching-with-ai/</link>
+      <guid isPermaLink="true">https://geeth.io/blog/context-switching-with-ai/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <category>AI</category>
+      <category>MCP</category>
+      <category>Maya</category>
+      <description>An AI that sees everything is slow and unsafe. How a context switch gives it only the tools and records a task needs.</description>
+    </item>
+    <item>
+      <title>Drag and drop is easy. The structure behind it is not</title>
+      <link>https://geeth.io/blog/drag-and-drop-with-real-structure/</link>
+      <guid isPermaLink="true">https://geeth.io/blog/drag-and-drop-with-real-structure/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Maya</category>
+      <category>Low-code</category>
+      <description>What makes an app from a visual builder last: one structure behind the screens, parts that follow a theme, and data that has rules.</description>
+    </item>
+    <item>
+      <title>Receipt scanning that you can trust</title>
+      <link>https://geeth.io/blog/receipt-scanning-that-you-can-trust/</link>
+      <guid isPermaLink="true">https://geeth.io/blog/receipt-scanning-that-you-can-trust/</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Finance</category>
+      <category>AI</category>
+      <description>Reading a receipt by camera is quick. Trusting the result takes a review step, a match with the bank, and a record of both.</description>
+    </item>
+    <item>
+      <title>Payroll that people understand</title>
+      <link>https://geeth.io/blog/payroll-people-understand/</link>
+      <guid isPermaLink="true">https://geeth.io/blog/payroll-people-understand/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Payroll</category>
+      <category>HRMS</category>
+      <description>Most questions about pay come from payslips that hide how the number was made. How clear records make payroll calmer.</description>
+    </item>
+    <item>
+      <title>Your supply chain is a finance problem too</title>
+      <link>https://geeth.io/blog/supply-chain-and-finance/</link>
+      <guid isPermaLink="true">https://geeth.io/blog/supply-chain-and-finance/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Supply chain</category>
+      <category>Finance</category>
+      <description>Stock is money on a shelf. Why buying, storing and paying belong in one record, and three checks that work in any system.</description>
+    </item>
+    <item>
+      <title>Your first cloud launch: five decisions</title>
+      <link>https://geeth.io/blog/your-first-cloud-launch/</link>
+      <guid isPermaLink="true">https://geeth.io/blog/your-first-cloud-launch/</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>DevOps</category>
+      <category>Cloud</category>
+      <description>Which cloud, whose account, which keys, how much, and how to go back: five decisions to make before you put an app online.</description>
+    </item>
+  </channel>
+</rss>

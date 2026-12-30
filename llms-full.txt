@@ -1,0 +1,1660 @@
+# GEETH IO: the full text of https://geeth.io/
+
+Company: Geeth Limited Liability Co. (Geeth LLC). 3810 S Cherokee Way, Milwaukee, WI 53221, USA. admin@geeth.consulting, +1 (269) 217-7377.
+
+---
+
+Page: https://geeth.io/
+
+ERP and app platform
+
+# Your whole business, in one orbit
+Finance, payroll, people and supply chain around one core. And Maya, to shape it all by drag and drop.
+Ask for a demo See the ERP
+
+On the ground
+
+## Every team has its own system
+Books here, stock there, holidays in a spreadsheet. Each one works. Together they make people type everything twice.
+
+Finance and accounting
+
+## First, the numbers agree
+A receipt, a bank line and an invoice become one story. What happened is recorded once, and the books follow.
+
+Payroll and people
+
+## Then, everyone is on board
+Hours, contracts and leave are one record. A payslip shows how its number came about.
+
+Supply chain
+
+## Goods find their way
+From the order to the shelf to the customer, with the bill checked before it is paid. This part is planned.
+
+Customers, projects, DevOps
+
+## Work moves without a meeting
+A request becomes a task, the task becomes a release, and the customer hears about it.
+
+Maya, powered by Geeth.AI
+
+## You steer it by hand
+Drag a table, a chart or a form to where you need it. An assistant that knows the context you work in is being built in.
+Meet Maya
+
+In orbit
+
+## One core. Every part around it.
+Start with the part that hurts the most, and add the next one when you are ready.
+Ask for a demo Coming from another system?
+
+The ERP
+
+## Eight parts, one record
+We say plainly what works today, what is being built and what is still a plan.
+
+### Finance
+Transactions, receipts, bank statements and invoices in one place.
+In preview
+
+### Accounting
+Books that follow from the work, for one company or several.
+In development
+
+### Payroll
+From approved hours to a payslip people understand.
+In development
+
+### HRMS
+People, teams, time and hiring in one record.
+In development
+
+### Supply chain
+Buying, stock, warehouses and deliveries in one chain.
+Planned
+
+### Customers and service
+Leads, customers and requests, next to orders and invoices.
+In development
+
+### Project management
+Stories, boards and timelines tied to time and cost.
+In development
+
+### DevOps
+From a finished screen to a running app, step by step.
+In development
+
+### Something of your own
+Build the page that no ERP has, in Maya.
+Meet Maya
+
+Finance, in preview
+
+## From a photo to a matched payment
+Scan a receipt, check what was read, and let the bank statement confirm it. Nothing is saved before a person has seen it.
+See what Finance does today
+
+Transactions
+Date Where Amount Bank
+May 12 Lakeshore Fuel $58.20 Matched
+May 14 Third Ward Print $240.00 Matched
+May 28 Badger Office Supply $312.40 No receipt
+
+A drawing with sample data, not a screenshot.
+
+Maya
+
+## Move the parts yourself
+This is a small working model. In Maya, the same idea builds whole apps, with your data behind them.
+
+Maya, a small model of it
+Heading Number Chart Table Field Button
+Orders today
+24 Open orders
+
+Lakeview Bakery $480
+Third Ward Cycles $1,250
+
+{ "page": "orders", "parts": [ { "part": "heading", "text": "Orders today" }, { "part": "number", "label": "Open orders", "from": "orders.count" }, { "part": "table", "from": "orders", "columns": [ "customer", "total" ] } ] }
+
+Drag a part to the page, or press it. This model saves nothing.
+
+Context switch, in development
+
+## An assistant that knows its place
+Month end needs other records than a customer call. Choose a context and see what is connected, and what stays out of reach.
+
+Month endGoods receivingTeam planningCustomer call
+
+### Month end
+It sees
+- Invoices
+- Bank statements
+- Categories
+
+It may do
+- Compare totals
+- List open items
+
+It asks first
+- Post an entry
+
+Out of reach
+- Salaries
+- Customer notes
+
+Question: Why is May not balanced?
+Answer: One bank payment of $312.40 has no receipt. It came from Badger Office Supply on May 28. Shall I ask Ben for the receipt?
+Sample data and prepared answers. The context switch is in development.
+
+Launch
+
+- Cloud
+- Keys
+- Plan
+- Cost
+- Launch
+
+- 9:40Keys checked. They may do what the launch needs, and no more.
+
+- 9:42Small plan chosen: one app, one database.
+
+A drawing with sample data, not a screenshot.
+DevOps, in development
+
+## Online in five guided steps
+Choose a cloud, connect your keys, pick a plan, check the cost, launch. The app runs in your own Amazon Web Services account.
+See DevOps
+
+How we start
+
+## Four steps, and you can stop after each
+
+1
+
+### Look
+You show us one piece of work from start to end. We write down who touches it and what is typed twice.
+
+2
+
+### Try
+We set up the part that helps the most with a copy of your data. You use it for two weeks beside your old way.
+
+3
+
+### Move
+If it helps, we bring over your customers, products, people and open items, and check the totals with you.
+
+4
+
+### Grow
+The next part joins when the first one runs. You can build your own pages in Maya at any time.
+
+Blog
+
+## Worth knowing before you buy an ERP
+All posts
+
+### What an ERP does, without the jargon
+An ERP is one record of a business that every team shares. What that means in practice, and how to tell if you need one.
+December 28, 2026 · 1 min
+
+### How to leave an old ERP without losing a month
+A calm plan for changing your ERP: what to move, what to leave behind, how to run both side by side, and when to switch.
+December 26, 2026 · 1 min
+
+### Why an AI needs to switch context in an ERP
+An AI that sees everything is slow and unsafe. How a context switch gives it only the tools and records a task needs.
+December 22, 2026 · 1 min
+
+### Drag and drop is easy. The structure behind it is not
+What makes an app from a visual builder last: one structure behind the screens, parts that follow a theme, and data that has rules.
+December 18, 2026 · 1 min
+
+### Receipt scanning that you can trust
+Reading a receipt by camera is quick. Trusting the result takes a review step, a match with the bank, and a record of both.
+December 15, 2026 · 1 min
+
+### Payroll that people understand
+Most questions about pay come from payslips that hide how the number was made. How clear records make payroll calmer.
+December 11, 2026 · 1 min
+
+### Your supply chain is a finance problem too
+Stock is money on a shelf. Why buying, storing and paying belong in one record, and three checks that work in any system.
+December 8, 2026 · 1 min
+
+### Your first cloud launch: five decisions
+Which cloud, whose account, which keys, how much, and how to go back: five decisions to make before you put an app online.
+December 4, 2026 · 1 min
+
+GEETH
+
+## The family around it
+GEETH IO is made by Geeth LLC in Milwaukee, Wisconsin. About the company
+
+### GEETH Consulting
+Consulting, recruitment and software engineering, from Milwaukee, Wisconsin.
+
+### Geeth Design
+One canvas for print, documents, websites, CAD, 3D and video.
+
+### Geeth World
+Sign-in, single sign-on and roles for the apps a company runs.
+
+### GeethDB
+One lightweight engine for SQL, documents, vectors and big data jobs.
+
+### Geeth.AI
+The models, agents and Context Switcher behind Maya. It will have its own website.
+
+## Show us the spreadsheet you want to get rid of
+We look at it together, and you see what GEETH IO can do with it today.
+Ask for a demo +1 (269) 217-7377
+
+---
+
+Page: https://geeth.io/erp/
+
+ERP
+
+# One core, eight parts
+Something happens once in your business. It should be written down once, too.
+Ask for a demo Coming from another system?
+
+Core
+- Finance
+- Accounting
+- Payroll
+- HRMS
+- Supply chain
+- Customers
+- Projects
+- DevOps
+
+In preview
+
+## You can use this today
+Works today. We show it in a demo and set it up with early customers.
+
+### Finance
+Transactions, receipts, bank statements and invoices in one place.
+
+- Record, edit and import transactions
+- Scan receipts with the camera, then check what was read before it is saved
+Finance in detail
+
+In development
+
+## Partly there, and growing
+Parts of it work. The rest is being built now.
+
+### Accounting
+Books that follow from the work, for one company or several.
+
+- Several companies side by side
+- Categories with account types, such as accounts payable
+Accounting in detail
+
+### Payroll
+From approved hours to a payslip people understand.
+
+- Payslips for employees in India, with allowances, provident fund, pension and income tax
+- Totals for the month and the year so far
+Payroll in detail
+
+### HRMS
+People, teams, time and hiring in one record.
+
+- Timesheets by week or month, with an approver
+- Days marked as present, from home, leave, sick or holiday
+HRMS in detail
+
+### Customers and service
+Leads, customers and requests, next to orders and invoices.
+
+- Contacts, shared with Finance
+- A list of products and services
+Customers and service in detail
+
+### Project management
+Stories, boards and timelines tied to time and cost.
+
+- A Gantt chart with tasks and subtasks, to place in any app
+- Hours billed to a company, from timesheets
+Project management in detail
+
+### DevOps
+From a finished screen to a running app, step by step.
+
+- A guided setup in five steps: choose a cloud, connect keys, pick a plan, check the cost, launch
+- Apps that run in your own Amazon Web Services account
+DevOps in detail
+
+Planned
+
+## On the drawing board
+Designed, not built yet.
+
+### Supply chain
+Buying, stock, warehouses and deliveries in one chain.
+Supply chain in detail
+
+## Questions
+What is an ERP?
+An ERP is one record of a business that every team works from. A sale, for example, is entered once, and the stock, the invoice and the books follow from it.
+Do I have to use all parts?
+No. Each part works alone. What they share, such as customers and employees, is there from the start, so the next part fits when you add it.
+Is it finished?
+No, and we say so. Finance is in preview. Payroll, HR, accounting, customers, projects and DevOps are in development, and some of their functions work today. Supply chain is planned.
+What does it cost?
+There is no price list yet. In a demo we talk about what you need, and you get an offer for that.
+
+## Which part would help you first?
+Tell us about one piece of work, and we show you how it would run.
+Ask for a demo
+
+---
+
+Page: https://geeth.io/erp/finance/
+
+In preview
+
+# Finance
+Take a photo of a receipt, drop in a bank statement, send an invoice. Finance puts the three together, so you always know where the money is.
+Ask for a demo
+
+Finance
+Date Where Amount Bank
+May 12 Lakeshore Fuel $58.20 Matched
+May 14 Third Ward Print $240.00 Matched
+May 28 Badger Office Supply $312.40 No receipt
+
+A drawing with sample data, not a screenshot.
+
+In preview
+
+## Today, and next
+Works today. We show it in a demo and set it up with early customers.
+
+### Works today
+
+- Record, edit and import transactions
+- Scan receipts with the camera, then check what was read before it is saved
+- Read a bank statement and match its lines with your transactions
+- Make invoices, and keep a list of products and services
+- Keep contacts, several companies, their banks and categories
+- Log trips and miles for each vehicle
+
+### Comes next
+
+- Approval of expenses
+- Projects and budgets
+- Cash forecasts
+
+The whole way
+
+## From a receipt to a matched payment
+This is the path we build toward. The list above says which steps work today.
+
+- 1
+
+### Scan
+A photo of the receipt becomes a date, a shop, an amount and a tax.
+
+- 2
+
+### Check
+You see the photo beside what was read, and correct it.
+
+- 3
+
+### Book
+It becomes a transaction with a category and a project.
+
+- 4
+
+### Match
+The bank statement comes in, and the payment finds its receipt.
+
+One record
+
+## What it shares
+
+### Accounting
+Every transaction is ready for the books.
+
+### Project management
+Costs belong to the project that caused them.
+
+### Customers and service
+Invoices use the customers you already have.
+
+## Questions
+Does the receipt scanner save things by itself?
+No. It suggests what it has read, and a person confirms it before it is saved.
+Can I bring in my bank transactions?
+Yes. You can import transactions and bank statements as files. A direct connection to banks is not available yet.
+
+Next: Accounting
+
+---
+
+Page: https://geeth.io/erp/accounting/
+
+In development
+
+# Accounting
+Good books are a result, not an extra job. When sales, purchases and payroll are recorded properly, most entries already exist.
+Ask for a demo
+
+Accounting
+
+- Income $84,200
+- Wages $44,100
+- Goods $21,300
+- Rent $8,600
+82%
+
+A drawing with sample data, not a screenshot.
+
+In development
+
+## Today, and next
+Parts of it work. The rest is being built now.
+
+### Works today
+
+- Several companies side by side
+- Categories with account types, such as accounts payable
+- Bank statements matched with transactions
+
+### Comes next
+
+- A chart of accounts and a general ledger
+- Closing a month, with a list of what is still open
+- Balance sheet, profit and loss, and cash flow
+- Receivables and payables by age
+
+The whole way
+
+## From a sale to the report
+This is the path we build toward. The list above says which steps work today.
+
+- 1
+
+### Sell
+An invoice goes out.
+
+- 2
+
+### Post
+It raises income and what the customer owes.
+
+- 3
+
+### Settle
+The payment arrives and closes the invoice.
+
+- 4
+
+### Close
+At the end of the month the open items are listed, and the books are closed.
+
+One record
+
+## What it shares
+
+### Finance
+Transactions and statements come from Finance.
+
+### Payroll
+Wages and taxes arrive as entries.
+
+### Supply chain
+Goods in and out change the value of stock.
+
+## Questions
+Does GEETH IO replace my accountant?
+No. It keeps the records in order, so that your accountant spends time on advice and not on collecting papers.
+Is the general ledger ready?
+Not yet. It is in development. Today you can record, categorise and match transactions for several companies.
+
+Next: Payroll
+
+---
+
+Page: https://geeth.io/erp/payroll/
+
+In development
+
+# Payroll
+Payroll goes wrong when hours, contracts and leave live in three places. Here they are one record, and every payslip explains how its number came about.
+Ask for a demo
+
+Payroll
+May Amount Why
+Basic salary ₹60,000 Contract
+House rent allowance ₹24,000 40% of basic
+Provident fund −₹7,200 12% of basic
+Income tax −₹4,300 Taken at source
+Net pay ₹72,500 May 31
+
+A drawing with sample data, not a screenshot.
+
+In development
+
+## Today, and next
+Parts of it work. The rest is being built now.
+
+### Works today
+
+- Payslips for employees in India, with allowances, provident fund, pension and income tax
+- Totals for the month and the year so far
+- A PDF of each payslip with your logo
+- A record of how and when each one was paid, also when the money was sent in US dollars
+
+### Comes next
+
+- A pay run for everyone at once, with a check before anything is paid
+- Pay worked out from approved timesheets
+- Overtime and bonuses as rules you can read
+- More countries, one at a time
+
+The whole way
+
+## From hours to a payslip
+This is the path we build toward. The list above says which steps work today.
+
+- 1
+
+### Record
+People fill in their hours.
+
+- 2
+
+### Approve
+Their manager approves the week.
+
+- 3
+
+### Calculate
+Pay is worked out from the contract, the hours and the leave.
+
+- 4
+
+### Explain
+The payslip shows every step of the calculation.
+
+One record
+
+## What it shares
+
+### HRMS
+Contracts, leave and managers come from HRMS.
+
+### Accounting
+The pay run becomes entries in the books.
+
+### Project management
+Hours count toward the project.
+
+## Questions
+Which countries does it support?
+Payslips are made for India today. Rules differ by place and change often, so we add countries one at a time and say which ones are ready.
+Can GEETH IO file payroll taxes?
+Not today. It shows the amounts on the payslip. The filing itself stays with you or your accountant.
+
+Next: HRMS
+
+---
+
+Page: https://geeth.io/erp/hrms/
+
+In development
+
+# HRMS
+A person joins once, and every part of the company knows: payroll, projects, equipment and access. When they change teams, that also happens once.
+Ask for a demo
+
+HRMS
+
+- Asha, director
+- Ben, sales
+- Chen, operations
+- Dana, finance
+
+A drawing with sample data, not a screenshot.
+
+In development
+
+## Today, and next
+Parts of it work. The rest is being built now.
+
+### Works today
+
+- Timesheets by week or month, with an approver
+- Days marked as present, from home, leave, sick or holiday
+- Hours billed to a company
+- Employee records that payslips use
+
+### Comes next
+
+- Hiring, from the opening to the offer
+- Onboarding lists for each role
+- Leave with balances and approvals
+- Goals and reviews
+
+The whole way
+
+## From a candidate to a colleague
+This is the path we build toward. The list above says which steps work today.
+
+- 1
+
+### Open
+A team asks for a role, with a budget.
+
+- 2
+
+### Hire
+Candidates move through interviews to an offer.
+
+- 3
+
+### Welcome
+The first-week list goes to IT, payroll and the manager.
+
+- 4
+
+### Grow
+Goals, leave and changes stay in one record.
+
+One record
+
+## What it shares
+
+### Payroll
+Contracts and leave decide the pay.
+
+### Project management
+Teams and skills help to plan the work.
+
+### DevOps
+Access starts and ends with the job.
+
+## Questions
+Is HRMS different from payroll?
+HRMS is about people and their work: teams, time, leave and hiring. Payroll works out what they are paid. In GEETH IO both use the same record.
+Do you also help to find people?
+Yes. GEETH offers recruitment as a service through GEETH Consulting, separate from the software.
+
+Next: Supply chain
+
+---
+
+Page: https://geeth.io/erp/supply-chain/
+
+Planned
+
+# Supply chain
+A late delivery is a finance problem, a customer problem and a planning problem at the same time. The supply chain belongs in the same system as all three.
+Ask for a demo
+
+Supply chain
+
+- Frames 36 days left
+- Wheels 22 days left
+- Brakes 4 days left
+Brakes need 10 days to arrive. An order for 200 is ready for you to check.
+
+A drawing with sample data, not a screenshot.
+
+Planned
+
+## Today, and next
+Designed, not built yet.
+
+### Works today
+Nothing yet. This part is planned.
+
+### Comes next
+
+- Suppliers, price lists and purchase orders
+- Stock by place, batch and serial number
+- Receiving, picking and shipping with a phone as the scanner
+- Reorder points that learn from what was sold
+- Bills of material for simple assembly
+
+The whole way
+
+## From an empty shelf to a paid supplier
+This is the path we build toward. The list above says which steps work today.
+
+- 1
+
+### Notice
+Stock falls below its point.
+
+- 2
+
+### Order
+A purchase order is suggested, and a person sends it.
+
+- 3
+
+### Receive
+The goods are scanned in, and the stock is right again.
+
+- 4
+
+### Pay
+Order, delivery and bill are compared before money leaves.
+
+One record
+
+## What it shares
+
+### Finance
+Bills are checked against orders and deliveries.
+
+### Customers and service
+Sales know what is on the shelf.
+
+### Accounting
+The value of stock is always in the books.
+
+## Questions
+Can I use the supply chain module today?
+No. It is planned. If you need it, tell us how your warehouse works, because early customers shape what we build first.
+Can Maya build a stock app until then?
+For a simple list of products and movements, yes. We tell you in a demo whether it fits your case.
+
+Next: Customers and service
+
+---
+
+Page: https://geeth.io/erp/crm/
+
+In development
+
+# Customers and service
+Before you call a customer, you want to know three things: what they bought, what they owe and what they are waiting for. That is one page here.
+Ask for a demo
+
+Customers and service
+
+### New
+Lakeview Bakery
+$4,800
+
+### Quote sent
+Third Ward Cycles
+$12,500
+Bay View Dental
+$7,200
+
+### Won
+Walker’s Point Cafe
+$3,100
+
+A drawing with sample data, not a screenshot.
+
+In development
+
+## Today, and next
+Parts of it work. The rest is being built now.
+
+### Works today
+
+- Contacts, shared with Finance
+- A list of products and services
+
+### Comes next
+
+- Leads and deals on a board
+- Quotes that become invoices
+- Service requests with times to answer
+- A help area where customers see their own requests
+
+The whole way
+
+## From a question to a happy customer
+This is the path we build toward. The list above says which steps work today.
+
+- 1
+
+### Ask
+Someone writes, and a request opens.
+
+- 2
+
+### Know
+Their orders, invoices and past requests are beside it.
+
+- 3
+
+### Solve
+It goes to the right person, with a time to answer.
+
+- 4
+
+### Learn
+Requests that come back show what to fix.
+
+One record
+
+## What it shares
+
+### Finance
+Open invoices show on the customer.
+
+### Supply chain
+Delivery dates come from the warehouse.
+
+### Project management
+A request can become a task.
+
+## Questions
+Does it include a service desk?
+Service requests are planned as part of this module. They are not ready yet.
+Can I import my contacts?
+We help with that when we set up the system. Tell us which program they are in.
+
+Next: Project management
+
+---
+
+Page: https://geeth.io/erp/projects/
+
+In development
+
+# Project management
+Most project tools know what is done. Few know what it cost. Here a task has hours and expenses, and a project has a result.
+Ask for a demo
+
+Project management
+
+### Next
+Label printer
+Count page
+
+### Doing
+Receiving page
+6 of 10 hours
+
+### Done
+Supplier list
+8 hours
+
+A drawing with sample data, not a screenshot.
+
+In development
+
+## Today, and next
+Parts of it work. The rest is being built now.
+
+### Works today
+
+- A Gantt chart with tasks and subtasks, to place in any app
+- Hours billed to a company, from timesheets
+
+### Comes next
+
+- Stories inside Maya, beside the app they describe
+- Boards with lists you name yourself
+- Hours from timesheets on each task
+- Budgets and actual costs
+- Planning by team and skill
+- Invoices from finished work
+
+The whole way
+
+## From an idea to an invoice
+This is the path we build toward. The list above says which steps work today.
+
+- 1
+
+### Write
+A story says who needs what, and why.
+
+- 2
+
+### Plan
+It gets a person, a date and an estimate.
+
+- 3
+
+### Build
+The app and its story stay side by side.
+
+- 4
+
+### Bill
+Hours and costs become an invoice.
+
+One record
+
+## What it shares
+
+### Payroll
+Hours are recorded once.
+
+### Finance
+Expenses count toward the budget.
+
+### DevOps
+A finished story leads to its release.
+
+## Questions
+Will it be only for software teams?
+No. Boards and timelines are meant for any project. Software teams will also get the link to their app and its releases.
+Will I need Maya for it?
+It is part of Maya, so both share one sign-in. You will not have to build an app to plan a project.
+
+Next: DevOps
+
+---
+
+Page: https://geeth.io/erp/devops/
+
+In development
+
+# DevOps
+Building an app is half of the way. Someone has to test it, release it and bring it back when something breaks. DevOps makes that a list you can follow.
+Ask for a demo
+
+DevOps
+
+- Cloud
+- Keys
+- Plan
+- Cost
+- Launch
+
+- 9:40Keys checked. They may do what the launch needs, and no more.
+
+- 9:42Small plan chosen: one app, one database.
+
+A drawing with sample data, not a screenshot.
+
+In development
+
+## Today, and next
+Parts of it work. The rest is being built now.
+
+### Works today
+
+- A guided setup in five steps: choose a cloud, connect keys, pick a plan, check the cost, launch
+- Apps that run in your own Amazon Web Services account
+- Help with creating the keys, and checks before they are used
+
+### Comes next
+
+- Separate places to try, check and run
+- Checks before every release
+- One step back to the version before
+- Logs and alerts in words, not codes
+- Microsoft Azure and Google Cloud
+
+The whole way
+
+## From a change to a release
+This is the path we build toward. The list above says which steps work today.
+
+- 1
+
+### Change
+Someone moves a field and saves.
+
+- 2
+
+### Check
+The app is built and tested by itself.
+
+- 3
+
+### Approve
+A person sees the difference and agrees.
+
+- 4
+
+### Release
+It goes live, and the version before stays ready.
+
+One record
+
+## What it shares
+
+### Project management
+Every release names its stories.
+
+### HRMS
+Who may release depends on the role.
+
+### Customers and service
+Customers hear when their request is solved.
+
+## Questions
+Do I need to know servers?
+Not for the guided steps. If you do know them, you can look at everything that runs.
+Where do the apps run?
+In your own AWS account today, so you see the costs and keep control. Microsoft Azure and Google Cloud are planned.
+
+Next: Finance
+
+---
+
+Page: https://geeth.io/maya/
+
+Maya, powered by Geeth.AI
+
+# Build the page your ERP is missing
+Maya is one platform for apps, projects and releases. You put a page together by hand, and it runs on the same core as the ERP.
+Ask for a demo See the context switch
+
+Drag and drop, in preview
+
+## Try the idea
+A page is a structure that people can read. The builder and the finished app draw it with the same components.
+
+Maya, a small model of it
+Heading Number Chart Table Field Button
+Orders today
+24 Open orders
+
+Lakeview Bakery $480
+Third Ward Cycles $1,250
+
+{ "page": "orders", "parts": [ { "part": "heading", "text": "Orders today" }, { "part": "number", "label": "Open orders", "from": "orders.count" }, { "part": "table", "from": "orders", "columns": [ "customer", "total" ] } ] }
+
+Drag a part to the page, or press it. This model saves nothing.
+
+In one place
+
+## From an idea to a running app
+
+### Pages
+Sections, layouts and elements that you drag into place, for a computer, a tablet and a phone.
+In preview
+
+### Themes
+Colors, corners and typefaces in one place. Every page follows.
+In preview
+
+### Conditions
+Show a field only when it is needed, without a line of code.
+In preview
+
+### Charts and tables
+Connected to your data.
+In preview
+
+### Assistant
+Describe a page, and get a first version to change by hand.
+In development
+
+### Stories and plans
+Why a page exists stands beside the page itself, with its tasks and dates.
+In development
+
+### Tests
+Checks that run before others see a change.
+In development
+
+### DevOps
+From saved to online, in guided steps.
+In development
+
+Context switch, in development
+
+## The right tools for the task, and no others
+An ERP has hundreds of actions. Offering all of them makes an assistant slow and unsafe. The context switch connects what belongs to the task and the person.
+
+Month endGoods receivingTeam planningCustomer call
+
+### Month end
+It sees
+- Invoices
+- Bank statements
+- Categories
+
+It may do
+- Compare totals
+- List open items
+
+It asks first
+- Post an entry
+
+Out of reach
+- Salaries
+- Customer notes
+
+Question: Why is May not balanced?
+Answer: One bank payment of $312.40 has no receipt. It came from Badger Office Supply on May 28. Shall I ask Ben for the receipt?
+Sample data and prepared answers. The context switch is in development.
+
+Why an AI needs to switch context
+
+## Questions
+Do I need to write code?
+Not for pages, forms, lists and dashboards. A developer can write a special component, and everyone else can then drag it like the others.
+What is MCP?
+The Model Context Protocol is an open standard that connects AI models with tools and data. We build on it, so that each part of the ERP can offer its actions to the assistant.
+Does the assistant change my data by itself?
+No. In our design, it can read and suggest. Actions that change something wait until a person has confirmed them.
+Which AI is behind it?
+Geeth.AI, our own AI product. It is in development and will have its own website.
+
+## Bring one page you wish you had
+We build a first version of it with you, in the demo.
+Ask for a demo
+
+---
+
+Page: https://geeth.io/switch/
+
+Switch
+
+# Coming from another system
+You know Oracle, Zoho or ServiceNow. Here is where the same work lives in GEETH IO, whether it is ready, and what to look at before you move.
+Ask for an honest check How to leave an old ERP
+
+## Oracle
+Finance, purchasing and HR for large companies, often with a database team beside it.
+Look at first: Which modules are really used, and which reports the auditors need.
+
+- Finance In preview
+- Accounting In development
+- HRMS In development
+- Supply chain Planned
+
+## SAP
+Finance, production and logistics with deep, company-wide processes.
+Look at first: Processes changed for you over the years: which still help, and which are habit.
+
+- Accounting In development
+- Supply chain Planned
+- Finance In preview
+
+## Microsoft Dynamics
+Finance, sales and service close to Office documents.
+Look at first: Spreadsheets and approvals that grew around the system.
+
+- Finance In preview
+- Customers and service In development
+- Project management In development
+
+## Zoho
+Many small apps for sales, books, people and projects.
+Look at first: Customers and products that exist in several apps, and which copy is right.
+
+- Customers and service In development
+- Finance In preview
+- Project management In development
+- HRMS In development
+
+## ServiceNow
+Requests, incidents, changes and approvals for IT and other teams.
+Look at first: The catalogue of requests, and who answers which one within what time.
+
+- Customers and service In development
+- DevOps In development
+- Project management In development
+
+## Salesforce
+Leads, deals, customers and service.
+Look at first: Fields and stages that people fill in, and those they skip.
+
+- Customers and service In development
+- Finance In preview
+
+## Workday
+People, pay and planning.
+Look at first: Contracts, balances of leave and the history of pay.
+
+- HRMS In development
+- Payroll In development
+
+## NetSuite
+Accounting, stock and orders for growing companies.
+Look at first: Open orders and invoices on the day you change over.
+
+- Accounting In development
+- Supply chain Planned
+- Finance In preview
+
+## Odoo
+Open-source modules for nearly every part of a business.
+Look at first: Your own modules, and what they do that a standard one does not.
+
+- Finance In preview
+- Supply chain Planned
+- Customers and service In development
+
+## QuickBooks
+Bookkeeping, invoices and payroll for small companies.
+Look at first: What happens outside of it: stock, projects and approvals.
+
+- Finance In preview
+- Accounting In development
+- Payroll In development
+
+All product names and trademarks belong to their owners. GEETH is not affiliated with these companies, and they do not endorse this website.
+
+When to wait
+
+## We may not be the right choice yet
+
+- You run a warehouse with scanners and need it to work next month: our supply chain part is planned, not built.
+- You need payroll taxes filed for you: payslips work for India today, and filing is not included.
+- Your auditors ask for a certified system: talk to us before you plan a move.
+
+## Not sure whether to move at all?
+GEETH Consulting also helps companies to get more out of the system they have.
+Write to us
+
+---
+
+Page: https://geeth.io/company/
+
+Company
+
+# GEETH, from Milwaukee
+GEETH connects businesses with experienced professionals and delivers technology solutions: business and technology consulting, recruitment and software engineering.
+
+What we do
+
+## People first, then software
+
+### Business and technology consulting
+We look at how work really runs, and what should change before any software is bought.
+
+### Recruitment
+We connect businesses with experienced professionals, for a project or for good.
+
+### Software engineering
+We build and look after software, our own products included.
+
+Websites
+
+## One family
+
+### GEETH IO
+This website: the ERP, and Maya to shape it by drag and drop.
+
+### GEETH Consulting
+Consulting, recruitment and software engineering, from Milwaukee, Wisconsin.
+
+### Geeth Design
+One canvas for print, documents, websites, CAD, 3D and video.
+
+### Geeth World
+Sign-in, single sign-on and roles for the apps a company runs.
+
+### GeethDB
+One lightweight engine for SQL, documents, vectors and big data jobs.
+
+### Geeth.AI
+The models, agents and Context Switcher behind Maya. It will have its own website.
+
+## Write, call or visit
+Tell us what you work with today and what gets in your way. A few lines are enough.
+
+Geeth Limited Liability Co.
+3810 S Cherokee Way
+Milwaukee, WI 53221, USA
+
+admin@geeth.consulting
++1 (269) 217-7377
+
+---
+
+Page: https://geeth.io/blog/
+
+Blog
+
+# Plain words about business software
+ERP, payroll, supply chains, AI and the cloud, for people who have a company to run.
+
+## What an ERP does, without the jargon
+An ERP is one record of a business that every team shares. What that means in practice, and how to tell if you need one.
+December 28, 2026 · 1 min
+
+## How to leave an old ERP without losing a month
+A calm plan for changing your ERP: what to move, what to leave behind, how to run both side by side, and when to switch.
+December 26, 2026 · 1 min
+
+## Why an AI needs to switch context in an ERP
+An AI that sees everything is slow and unsafe. How a context switch gives it only the tools and records a task needs.
+December 22, 2026 · 1 min
+
+## Drag and drop is easy. The structure behind it is not
+What makes an app from a visual builder last: one structure behind the screens, parts that follow a theme, and data that has rules.
+December 18, 2026 · 1 min
+
+## Receipt scanning that you can trust
+Reading a receipt by camera is quick. Trusting the result takes a review step, a match with the bank, and a record of both.
+December 15, 2026 · 1 min
+
+## Payroll that people understand
+Most questions about pay come from payslips that hide how the number was made. How clear records make payroll calmer.
+December 11, 2026 · 1 min
+
+## Your supply chain is a finance problem too
+Stock is money on a shelf. Why buying, storing and paying belong in one record, and three checks that work in any system.
+December 8, 2026 · 1 min
+
+## Your first cloud launch: five decisions
+Which cloud, whose account, which keys, how much, and how to go back: five decisions to make before you put an app online.
+December 4, 2026 · 1 min
+Follow by RSS
+
+---
+
+Page: https://geeth.io/blog/what-an-erp-does/
+
+# What an ERP does, without the jargon
+An ERP is one record of a business that every team shares. What that means in practice, and how to tell if you need one.
+Geeth LLC · December 28, 2026 · 1 min
+
+ERP stands for enterprise resource planning. The name says little. What it does is simple: it keeps one record of the business, and every team works from that record.
+
+## One event, many teams
+Take a sale of ten chairs. The warehouse has to pack them. Someone writes an invoice. The books need an entry. The stock is now lower, so purchasing may have to order. If each team has its own program, the same sale is typed in four times, and at some point the four versions differ.
+In an ERP, the sale is recorded once. Stock, invoice and books follow from it.
+
+## The usual parts
+
+- Finance and accounting: what comes in, what goes out, and what is left
+- Payroll and HR: who works here, when, and for how much
+- Supply chain: buying, storing and delivering
+- Customers and service: who buys, and who needs help
+- Projects: work with a beginning, an end and a budget
+
+## Do you need one?
+Small companies do well with a bookkeeping program and a few spreadsheets. These are signs that you have outgrown them:
+
+- People copy numbers from one program to another every week
+- Two reports about the same month show different totals
+- Only one person knows how the month is closed
+- Nobody can say what a project has cost before it ends
+If none of these sounds familiar, wait. A new system costs time and attention, and it should solve a problem you have.
+
+## Start with one part
+You do not have to change everything at once. Start where the most copying happens, which is often finance. Connect the next part when the first one runs well.
+See every part of the ERP
+
+## Read next
+
+### How to leave an old ERP without losing a month
+A calm plan for changing your ERP: what to move, what to leave behind, how to run both side by side, and when to switch.
+
+### Why an AI needs to switch context in an ERP
+An AI that sees everything is slow and unsafe. How a context switch gives it only the tools and records a task needs.
+
+### Drag and drop is easy. The structure behind it is not
+What makes an app from a visual builder last: one structure behind the screens, parts that follow a theme, and data that has rules.
+
+---
+
+Page: https://geeth.io/blog/leaving-an-old-erp/
+
+# How to leave an old ERP without losing a month
+A calm plan for changing your ERP: what to move, what to leave behind, how to run both side by side, and when to switch.
+Geeth LLC · December 26, 2026 · 1 min
+
+Changing an ERP has a bad name, mostly because companies try to move everything at once. A smaller plan works better, whatever system you come from.
+
+## First, list what is really used
+Ask each team which screens they open in a normal week and which reports they send to someone. The list is usually much shorter than the menu. It is also your list of requirements.
+
+## Move less than you think
+
+- Move: customers, suppliers, products, employees, open invoices, open orders and the balances on the first day
+- Keep to read: closed years and old orders, as an archive you can search
+- Leave: duplicates, test entries and fields that nobody fills in
+Keep the archive for as long as the law asks for. Your accountant knows the number of years for your country.
+
+## Clean before you move
+If a customer exists three times, decide which one is right while the old system still runs. Data does not get better on the way.
+
+## Run both for one closing
+Use both systems for one month and compare the totals at the end: income, costs, what customers owe and the value of the stock. When they agree, or you can explain every difference, you are ready.
+
+## Pick a quiet day
+Switch at the start of a month, or better, of a year, and not in your busiest season. Tell customers and suppliers early if invoices will look different.
+Then give people two weeks in which slow is fine.
+What to check for your current system
+
+## Read next
+
+### Why an AI needs to switch context in an ERP
+An AI that sees everything is slow and unsafe. How a context switch gives it only the tools and records a task needs.
+
+### Drag and drop is easy. The structure behind it is not
+What makes an app from a visual builder last: one structure behind the screens, parts that follow a theme, and data that has rules.
+
+### Receipt scanning that you can trust
+Reading a receipt by camera is quick. Trusting the result takes a review step, a match with the bank, and a record of both.
+
+---
+
+Page: https://geeth.io/blog/context-switching-with-ai/
+
+# Why an AI needs to switch context in an ERP
+An AI that sees everything is slow and unsafe. How a context switch gives it only the tools and records a task needs.
+Geeth LLC · December 22, 2026 · 1 min
+
+Ask an assistant why the margin fell in May, and it needs invoices and purchases. Ask who is on leave next week, and it needs a calendar and a team. Give it everything for both questions, and three things go wrong.
+
+- It gets slower, because it reads far more than it needs
+- It gets less precise, because similar words mean different things in different teams
+- It becomes a risk, because a question about leave should never be able to reach salaries
+
+## What a context is
+A context is a small package for one kind of work. It has the records that matter, the actions that are allowed, the words the team uses, and the rights of the person who asks. "Month end" is a context. So is "goods receiving".
+
+## Where MCP comes in
+The Model Context Protocol, MCP, is an open standard for connecting AI models with tools and data. A program describes what it can do, and a model can then use it. This fits an ERP well, because each part can describe itself: Finance offers its actions, HR offers others.
+The open question is which of them to offer at a given moment. With hundreds of actions, offering all of them does not work. The context switch decides that: it looks at the task and the person, and connects only what belongs to them.
+
+## A person stays in charge
+Reading and suggesting can be quick. Paying, sending and deleting should wait for a person. In our design, an action that changes something is shown first, with the records it touches, and someone confirms it.
+
+## Where we are
+The context switch is in development, together with Geeth.AI. The demo on the Maya page shows the idea with sample data and prepared answers.
+Try the context switch
+
+## Read next
+
+### Drag and drop is easy. The structure behind it is not
+What makes an app from a visual builder last: one structure behind the screens, parts that follow a theme, and data that has rules.
+
+### Receipt scanning that you can trust
+Reading a receipt by camera is quick. Trusting the result takes a review step, a match with the bank, and a record of both.
+
+### Payroll that people understand
+Most questions about pay come from payslips that hide how the number was made. How clear records make payroll calmer.
+
+---
+
+Page: https://geeth.io/blog/drag-and-drop-with-real-structure/
+
+# Drag and drop is easy. The structure behind it is not
+What makes an app from a visual builder last: one structure behind the screens, parts that follow a theme, and data that has rules.
+Geeth LLC · December 18, 2026 · 1 min
+
+Every visual builder looks good in the first ten minutes. You drag a table to the page, and there it is. The interesting question comes a year later: can you still change the app?
+
+## Pages as data
+Maya stores a page as a structure in JSON: which parts are on it, how they are arranged, and where their data comes from. The same components draw that structure in the builder and in the finished app. When a component improves, every page that uses it improves too.
+
+## Look and content stay apart
+Colors, corners and typefaces come from a theme. If a company changes its brand, it changes the theme and not two hundred screens. It also means that dark mode and good contrast are there from the start.
+
+## Rules belong to the data
+An invoice needs a customer and at least one line. If that rule lives in one form, the next form will forget it. Rules belong where the data is, so that every screen, import and assistant has to follow them.
+
+## Know the limits
+A builder is right for forms, lists, dashboards and approvals, which is most of the software inside a company. It is not the right tool for a game or a film editor. When a case is special, a developer can write a component and add it, and everyone else can then drag it like the others.
+See how Maya works
+
+## Read next
+
+### Receipt scanning that you can trust
+Reading a receipt by camera is quick. Trusting the result takes a review step, a match with the bank, and a record of both.
+
+### Payroll that people understand
+Most questions about pay come from payslips that hide how the number was made. How clear records make payroll calmer.
+
+### Your supply chain is a finance problem too
+Stock is money on a shelf. Why buying, storing and paying belong in one record, and three checks that work in any system.
+
+---
+
+Page: https://geeth.io/blog/receipt-scanning-that-you-can-trust/
+
+# Receipt scanning that you can trust
+Reading a receipt by camera is quick. Trusting the result takes a review step, a match with the bank, and a record of both.
+Geeth LLC · December 15, 2026 · 1 min
+
+Paper receipts get lost, fade, and arrive in a shoe box in the last week of the year. A photo on the day of the purchase solves most of that. Then a program has to read it.
+
+## Reading is a guess
+Software that reads a picture makes a good guess. A folded corner turns an 8 into a 3, and a tip in handwriting is missed. So the result should never go straight into the books.
+
+## Three steps
+
+- Read: the date, the shop, the total and the tax are filled in for you
+- Review: you see the photo and the fields next to each other, and correct what is wrong
+- Match: when the bank statement comes in, the payment finds its receipt
+The third step is the important one. The bank knows the exact amount. If the receipt says 38.20 and the bank says 83.20, someone should look.
+
+## What to keep
+Keep the photo together with the entry. A year later, a number without its picture is just a number. Rules about digital copies differ by country, so ask your accountant whether you also need the paper.
+Finance in GEETH IO works in these three steps today.
+See what Finance does today
+
+## Read next
+
+### Payroll that people understand
+Most questions about pay come from payslips that hide how the number was made. How clear records make payroll calmer.
+
+### Your supply chain is a finance problem too
+Stock is money on a shelf. Why buying, storing and paying belong in one record, and three checks that work in any system.
+
+### Your first cloud launch: five decisions
+Which cloud, whose account, which keys, how much, and how to go back: five decisions to make before you put an app online.
+
+---
+
+Page: https://geeth.io/blog/payroll-people-understand/
+
+# Payroll that people understand
+Most questions about pay come from payslips that hide how the number was made. How clear records make payroll calmer.
+Geeth LLC · December 11, 2026 · 1 min
+
+People forgive a late report. They do not forgive a wrong payslip, because it is about their rent. Payroll is the part of a company where being almost right is not good enough.
+
+## Where the mistakes come from
+
+- Hours are in one place and contracts in another
+- A raise was agreed in a mail and typed in a month later
+- Leave was approved by a manager, but payroll never heard about it
+- The one person who knows the exceptions is on holiday
+None of these is a problem of arithmetic. They are problems of where information lives.
+
+## Show how the number was made
+A good payslip reads like a short story: the salary or the hours, what was added, what was taken off and why, and what arrives in the bank. In India, that includes the provident fund and the income tax taken at source, with totals for the year so far. When people can follow the steps, they ask fewer questions, and they find real mistakes sooner.
+
+## Check before you pay
+Before a pay run goes out, compare it with the one before. Who is new? Who is missing? Whose pay changed by more than a tenth? A list of ten names is quick to check, and it catches nearly everything.
+
+## Rules change
+Taxes and contributions differ by country, state and sometimes city, and they change every year. Ask any provider, us included, which places they support today, and have the first runs checked by someone who knows the local rules.
+See Payroll in GEETH IO
+
+## Read next
+
+### Your supply chain is a finance problem too
+Stock is money on a shelf. Why buying, storing and paying belong in one record, and three checks that work in any system.
+
+### Your first cloud launch: five decisions
+Which cloud, whose account, which keys, how much, and how to go back: five decisions to make before you put an app online.
+
+### What an ERP does, without the jargon
+An ERP is one record of a business that every team shares. What that means in practice, and how to tell if you need one.
+
+---
+
+Page: https://geeth.io/blog/supply-chain-and-finance/
+
+# Your supply chain is a finance problem too
+Stock is money on a shelf. Why buying, storing and paying belong in one record, and three checks that work in any system.
+Geeth LLC · December 8, 2026 · 1 min
+
+A shelf full of parts looks like safety. In the books it is money that cannot pay a salary. An empty shelf is worse, because then a customer waits. Good supply chain work means finding the place in between, and it needs numbers from both sides.
+
+## Check one: compare three papers
+Before you pay a supplier, compare what you ordered, what arrived and what the bill says. Accountants call it a three-way match. It is simple and catches wrong prices, short deliveries and bills that came twice.
+
+## Check two: how long until it is sold
+Divide what is on the shelf by what you sell in a day. If a product has 400 days left, stop buying it. If it has four, and the supplier needs ten, you are already late.
+
+## Check three: count a little, often
+Counting everything once a year stops the work and still finds mistakes too late. Count a few products each week, the valuable ones more often. If the count and the system differ, look for the reason and not only for the right number.
+
+## Our plan
+The supply chain part of GEETH IO is planned and not built yet. These three checks are at its center. If you run a warehouse and want to shape it, write to us.
+Read the plan for the supply chain module
+
+## Read next
+
+### Your first cloud launch: five decisions
+Which cloud, whose account, which keys, how much, and how to go back: five decisions to make before you put an app online.
+
+### What an ERP does, without the jargon
+An ERP is one record of a business that every team shares. What that means in practice, and how to tell if you need one.
+
+### How to leave an old ERP without losing a month
+A calm plan for changing your ERP: what to move, what to leave behind, how to run both side by side, and when to switch.
+
+---
+
+Page: https://geeth.io/blog/your-first-cloud-launch/
+
+# Your first cloud launch: five decisions
+Which cloud, whose account, which keys, how much, and how to go back: five decisions to make before you put an app online.
+Geeth LLC · December 4, 2026 · 1 min
+
+Putting an app online used to need a specialist and a long list of commands. Much of that can be guided now. The decisions are still yours, and there are five of them.
+
+## Which cloud
+For most business apps, the large providers are all good enough. Choose the one your company already uses, or the one the person you will ask for help knows best.
+
+## Whose account
+Your own, if you can. You then see the real costs, you keep the data, and you can change the company that helps you without moving anything.
+
+## Which keys
+An app or a tool that works for you needs keys to your account. Do not use the main sign-in for that. Make a user for this one purpose, give it only the rights it needs, and never send its keys by mail or chat.
+
+## How much
+Set a monthly amount and an alarm at half of it before you start anything. Cloud bills surprise people through things that keep running after nobody needs them.
+
+## How to go back
+Decide what happens when a new version does not work. The best answer is that the version before is still there and one click away. Test that once, on a quiet day.
+In GEETH IO, a guided setup walks through these steps for Amazon Web Services. Other clouds are planned.
+See DevOps in GEETH IO
+
+## Read next
+
+### What an ERP does, without the jargon
+An ERP is one record of a business that every team shares. What that means in practice, and how to tell if you need one.
+
+### How to leave an old ERP without losing a month
+A calm plan for changing your ERP: what to move, what to leave behind, how to run both side by side, and when to switch.
+
+### Why an AI needs to switch context in an ERP
+An AI that sees everything is slow and unsafe. How a context switch gives it only the tools and records a task needs.
