@@ -6,7 +6,7 @@ Not everything is finished. "In preview": Works today. We show it in a demo and 
 
 GEETH connects businesses with experienced professionals and delivers technology solutions: business and technology consulting, recruitment and software engineering.
 
-Company: Geeth Limited Liability Co. (Geeth LLC). 3810 S Cherokee Way, Milwaukee, WI 53221, USA. admin@geeth.consulting, +1 (269) 217-7377.
+Company: Geeth Limited Liability Co. (Geeth LLC). 1431 Mohican Trl, Waukesha, WI 53189, USA. admin@geeth.consulting, +1 (269) 217-7377.
 
 ## Pages
 
@@ -29,6 +29,10 @@ Company: Geeth Limited Liability Co. (Geeth LLC). 3810 S Cherokee Way, Milwaukee
 
 ## Blog posts
 
+- [Dynamic UI: one description, many screens](https://geeth.io/blog/dynamic-ui-one-description/): What a dynamic user interface is, why business software gains from screens drawn from a description, and where it stops helping.
+- [What belongs in an employee record](https://geeth.io/blog/what-belongs-in-an-hr-record/): One record for each person saves typing and mistakes. What to put in it, what to keep apart, and who should be able to see it.
+- [Closing the month: a short list that works](https://geeth.io/blog/closing-the-month/): A month-end close in seven steps that work in any accounting system, and the habits that make the next close shorter.
+- [A task should know its hours and its cost](https://geeth.io/blog/projects-that-know-their-cost/): Boards show what is done, not what it cost. Three numbers to keep for every project, and how to collect them without extra work.
 - [What an ERP does, without the jargon](https://geeth.io/blog/what-an-erp-does/): An ERP is one record of a business that every team shares. What that means in practice, and how to tell if you need one.
 - [How to leave an old ERP without losing a month](https://geeth.io/blog/leaving-an-old-erp/): A calm plan for changing your ERP: what to move, what to leave behind, how to run both side by side, and when to switch.
 - [Why an AI needs to switch context in an ERP](https://geeth.io/blog/context-switching-with-ai/): An AI that sees everything is slow and unsafe. How a context switch gives it only the tools and records a task needs.
@@ -40,7 +44,7 @@ Company: Geeth Limited Liability Co. (Geeth LLC). 3810 S Cherokee Way, Milwaukee
 
 ## The company’s websites
 
-- [GEETH Consulting](https://geeth-consulting.github.io/geeth.consulting/): Consulting, recruitment and software engineering, from Milwaukee, Wisconsin.
+- [GEETH Consulting](https://geeth-consulting.github.io/geeth.consulting/): Consulting, recruitment and software engineering, from Waukesha, Wisconsin.
 - [Geeth Design](https://geeth-design.github.io/geeth.design/): One canvas for print, documents, websites, CAD, 3D and video.
 - [Geeth World](https://geeth.world/): Sign-in, single sign-on and roles for the apps a company runs.
 - [GeethDB](https://geethdb.github.io/geethdb.com/): One lightweight engine for SQL, documents, vectors and big data jobs.

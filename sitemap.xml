@@ -1,19 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://geeth.io/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://geeth.io/erp/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://geeth.io/erp/finance/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://geeth.io/erp/accounting/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://geeth.io/erp/payroll/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://geeth.io/erp/hrms/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://geeth.io/erp/supply-chain/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://geeth.io/erp/crm/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://geeth.io/erp/projects/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://geeth.io/erp/devops/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://geeth.io/maya/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://geeth.io/switch/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://geeth.io/company/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://geeth.io/blog/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://geeth.io/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://geeth.io/erp/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://geeth.io/erp/finance/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://geeth.io/erp/accounting/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://geeth.io/erp/payroll/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://geeth.io/erp/hrms/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://geeth.io/erp/supply-chain/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://geeth.io/erp/crm/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://geeth.io/erp/projects/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://geeth.io/erp/devops/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://geeth.io/maya/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://geeth.io/switch/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://geeth.io/company/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://geeth.io/blog/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://geeth.io/blog/dynamic-ui-one-description/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://geeth.io/blog/what-belongs-in-an-hr-record/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://geeth.io/blog/closing-the-month/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://geeth.io/blog/projects-that-know-their-cost/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://geeth.io/blog/what-an-erp-does/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://geeth.io/blog/leaving-an-old-erp/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://geeth.io/blog/context-switching-with-ai/</loc><lastmod>2026-12-22</lastmod></url>

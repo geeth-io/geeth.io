@@ -1,6 +1,6 @@
 # GEETH IO: the full text of https://geeth.io/
 
-Company: Geeth Limited Liability Co. (Geeth LLC). 3810 S Cherokee Way, Milwaukee, WI 53221, USA. admin@geeth.consulting, +1 (269) 217-7377.
+Company: Geeth Limited Liability Co. (Geeth LLC). 1431 Mohican Trl, Waukesha, WI 53189, USA. admin@geeth.consulting, +1 (269) 217-7377.
 
 ---
 
@@ -8,46 +8,63 @@ Page: https://geeth.io/
 
 ERP and app platform
 
-# Your whole business, in one orbit
-Finance, payroll, people and supply chain around one core. And Maya, to shape it all by drag and drop.
+# Your whole business, in one book
+Finance, payroll, people and supply chain, written into one record. And Maya, to shape the pages by drag and drop.
 Ask for a demo See the ERP
 
-On the ground
+Loose pages
 
-## Every team has its own system
+## Every team keeps its own notes
 Books here, stock there, holidays in a spreadsheet. Each one works. Together they make people type everything twice.
 
 Finance and accounting
 
 ## First, the numbers agree
-A receipt, a bank line and an invoice become one story. What happened is recorded once, and the books follow.
+A receipt, a bank line and an invoice belong together. What happened is recorded once, and the books are built from it.
 
 Payroll and people
 
-## Then, everyone is on board
-Hours, contracts and leave are one record. A payslip shows how its number came about.
+## A page for every person
+Hours and leave belong to one record of each person, and a payslip shows how its number came about. Parts of this work today.
 
 Supply chain
 
-## Goods find their way
+## Goods, from order to door
 From the order to the shelf to the customer, with the bill checked before it is paid. This part is planned.
 
 Customers, projects, DevOps
 
-## Work moves without a meeting
-A request becomes a task, the task becomes a release, and the customer hears about it.
+## Work passes from hand to hand
+A request becomes a task, and the task becomes a release. These parts are in development.
 
 Maya, powered by Geeth.AI
 
-## You steer it by hand
+## A blank page, for what is yours
 Drag a table, a chart or a form to where you need it. An assistant that knows the context you work in is being built in.
 Meet Maya
 
-In orbit
+One spine
 
-## One core. Every part around it.
+## One record. Every part around it.
 Start with the part that hurts the most, and add the next one when you are ready.
 Ask for a demo Coming from another system?
+
+One record
+
+## Write it once. Watch where it goes.
+Choose something that happens in a company. This is how the parts are designed to work together, and each card says how far that part is.
+
+A saleA new colleagueA receipt
+Ten chairs are sold Written once
+
+- Customers and service
+The customer’s page shows the order In development
+- Supply chain
+Ten chairs leave the stock Planned
+- Finance
+An invoice can go out In preview
+- Accounting
+Income and what is owed follow In development
 
 The ERP
 
@@ -90,66 +107,59 @@ In development
 Build the page that no ERP has, in Maya.
 Meet Maya
 
-Finance, in preview
+Try it
 
-## From a photo to a matched payment
-Scan a receipt, check what was read, and let the bank statement confirm it. Nothing is saved before a person has seen it.
-See what Finance does today
+## Put your hands on it
+Small working samples, with made-up data. They run in your browser and send nothing.
 
-Transactions
-Date Where Amount Bank
-May 12 Lakeshore Fuel $58.20 Matched
-May 14 Third Ward Print $240.00 Matched
-May 28 Badger Office Supply $312.40 No receipt
+ReceiptThemesFields to appTimesheetPage builderContext switch
 
-A drawing with sample data, not a screenshot.
+### From a photo to a matched payment
+Read a sample receipt, catch the mistake, and match it with the bank.
+
+- Photo
+- Read
+- Check
+- Match
+- Saved
+Lakeshore Fuel May 12 Fuel, 14.1 gallons $48.90
+Coffee $3.50
+Tax $5.80
+Total $58.20
+
+### Take a photo
+In this sample the photo is already there. A fold runs across the total.
+Read the receipt
+
+Step 1 of 5: Photo. Sample data. Nothing is uploaded or saved.
+Finance in GEETH IO
 
 Maya
 
-## Move the parts yourself
-This is a small working model. In Maya, the same idea builds whole apps, with your data behind them.
+## A whole app is one description
+Pages, menus, forms and the rules between them are written down in one JSON structure. The builder edits it, and the app is drawn from it. How Maya works
 
-Maya, a small model of it
-Heading Number Chart Table Field Button
-Orders today
-24 Open orders
+- 1
 
-Lakeview Bakery $480
-Third Ward Cycles $1,250
+### Describe
+Sections and components are dragged into place, and their settings chosen.
 
-{ "page": "orders", "parts": [ { "part": "heading", "text": "Orders today" }, { "part": "number", "label": "Open orders", "from": "orders.count" }, { "part": "table", "from": "orders", "columns": [ "customer", "total" ] } ] }
+- 2
 
-Drag a part to the page, or press it. This model saves nothing.
+### Draw
+The same components draw the page in the builder and in the finished app.
 
-Context switch, in development
+- 3
 
-## An assistant that knows its place
-Month end needs other records than a customer call. Choose a context and see what is connected, and what stays out of reach.
+### Dress
+One choice of theme changes the whole app, or one layer of its parts.
 
-Month endGoods receivingTeam planningCustomer call
+- 4
 
-### Month end
-It sees
-- Invoices
-- Bank statements
-- Categories
+### Connect
+A list of fields becomes an API that the forms and tables read and write.
 
-It may do
-- Compare totals
-- List open items
-
-It asks first
-- Post an entry
-
-Out of reach
-- Salaries
-- Customer notes
-
-Question: Why is May not balanced?
-Answer: One bank payment of $312.40 has no receipt. It came from Badger Office Supply on May 28. Shall I ask Ben for the receipt?
-Sample data and prepared answers. The context switch is in development.
-
-Launch
+Guided setup
 
 - Cloud
 - Keys
@@ -197,6 +207,22 @@ Blog
 ## Worth knowing before you buy an ERP
 All posts
 
+### Dynamic UI: one description, many screens
+What a dynamic user interface is, why business software gains from screens drawn from a description, and where it stops helping.
+December 30, 2026 · 1 min
+
+### What belongs in an employee record
+One record for each person saves typing and mistakes. What to put in it, what to keep apart, and who should be able to see it.
+December 29, 2026 · 1 min
+
+### Closing the month: a short list that works
+A month-end close in seven steps that work in any accounting system, and the habits that make the next close shorter.
+December 27, 2026 · 1 min
+
+### A task should know its hours and its cost
+Boards show what is done, not what it cost. Three numbers to keep for every project, and how to collect them without extra work.
+December 24, 2026 · 1 min
+
 ### What an ERP does, without the jargon
 An ERP is one record of a business that every team shares. What that means in practice, and how to tell if you need one.
 December 28, 2026 · 1 min
@@ -232,10 +258,10 @@ December 4, 2026 · 1 min
 GEETH
 
 ## The family around it
-GEETH IO is made by Geeth LLC in Milwaukee, Wisconsin. About the company
+GEETH IO is made by Geeth LLC in Waukesha, Wisconsin. About the company
 
 ### GEETH Consulting
-Consulting, recruitment and software engineering, from Milwaukee, Wisconsin.
+Consulting, recruitment and software engineering, from Waukesha, Wisconsin.
 
 ### Geeth Design
 One canvas for print, documents, websites, CAD, 3D and video.
@@ -263,16 +289,6 @@ ERP
 Something happens once in your business. It should be written down once, too.
 Ask for a demo Coming from another system?
 
-Core
-- Finance
-- Accounting
-- Payroll
-- HRMS
-- Supply chain
-- Customers
-- Projects
-- DevOps
-
 In preview
 
 ## You can use this today
@@ -281,8 +297,8 @@ Works today. We show it in a demo and set it up with early customers.
 ### Finance
 Transactions, receipts, bank statements and invoices in one place.
 
-- Record, edit and import transactions
-- Scan receipts with the camera, then check what was read before it is saved
+- Record, edit, import and export transactions
+- Scan receipts from the camera or a file, then check what was read before it is saved
 Finance in detail
 
 In development
@@ -294,7 +310,7 @@ Parts of it work. The rest is being built now.
 Books that follow from the work, for one company or several.
 
 - Several companies side by side
-- Categories with account types, such as accounts payable
+- Categories and subcategories that every company shares
 Accounting in detail
 
 ### Payroll
@@ -307,7 +323,7 @@ Payroll in detail
 ### HRMS
 People, teams, time and hiring in one record.
 
-- Timesheets by week or month, with an approver
+- Timesheets by week or month, with an approver and an approval status
 - Days marked as present, from home, leave, sick or holiday
 HRMS in detail
 
@@ -365,14 +381,6 @@ In preview
 Take a photo of a receipt, drop in a bank statement, send an invoice. Finance puts the three together, so you always know where the money is.
 Ask for a demo
 
-Finance
-Date Where Amount Bank
-May 12 Lakeshore Fuel $58.20 Matched
-May 14 Third Ward Print $240.00 Matched
-May 28 Badger Office Supply $312.40 No receipt
-
-A drawing with sample data, not a screenshot.
-
 In preview
 
 ## Today, and next
@@ -380,11 +388,12 @@ Works today. We show it in a demo and set it up with early customers.
 
 ### Works today
 
-- Record, edit and import transactions
-- Scan receipts with the camera, then check what was read before it is saved
-- Read a bank statement and match its lines with your transactions
-- Make invoices, and keep a list of products and services
-- Keep contacts, several companies, their banks and categories
+- Record, edit, import and export transactions
+- Scan receipts from the camera or a file, then check what was read before it is saved
+- Scan a bank statement, check its balance and match its lines with your receipts
+- Make invoices, save them as PDF or email them, and see which are unpaid, overdue or paid
+- Keep contacts, several companies, their banks and cards, and your categories
+- List products and services, and see which stock is low or out
 - Log trips and miles for each vehicle
 
 ### Comes next
@@ -393,10 +402,39 @@ Works today. We show it in a demo and set it up with early customers.
 - Projects and budgets
 - Cash forecasts
 
+Try it
+
+## A receipt, step by step
+A sample of the path from a photo to a matched payment. More to try
+
+- Photo
+- Read
+- Check
+- Match
+- Saved
+Lakeshore Fuel May 12 Fuel, 14.1 gallons $48.90
+Coffee $3.50
+Tax $5.80
+Total $58.20
+
+### Take a photo
+In this sample the photo is already there. A fold runs across the total.
+Read the receipt
+
+Step 1 of 5: Photo. Sample data. Nothing is uploaded or saved.
+
 The whole way
 
 ## From a receipt to a matched payment
 This is the path we build toward. The list above says which steps work today.
+
+Finance
+Date Where Amount Bank
+May 12 Lakeshore Fuel $58.20 Matched
+May 14 Third Ward Print $240.00 Matched
+May 28 Badger Office Supply $312.40 No receipt
+
+A drawing with sample data, not a screenshot.
 
 - 1
 
@@ -411,7 +449,7 @@ You see the photo beside what was read, and correct it.
 - 3
 
 ### Book
-It becomes a transaction with a category and a project.
+It becomes a transaction with a category.
 
 - 4
 
@@ -431,6 +469,20 @@ Costs belong to the project that caused them.
 ### Customers and service
 Invoices use the customers you already have.
 
+## Worth reading
+
+### Closing the month: a short list that works
+A month-end close in seven steps that work in any accounting system, and the habits that make the next close shorter.
+
+### A task should know its hours and its cost
+Boards show what is done, not what it cost. Three numbers to keep for every project, and how to collect them without extra work.
+
+### Receipt scanning that you can trust
+Reading a receipt by camera is quick. Trusting the result takes a review step, a match with the bank, and a record of both.
+
+### Your supply chain is a finance problem too
+Stock is money on a shelf. Why buying, storing and paying belong in one record, and three checks that work in any system.
+
 ## Questions
 Does the receipt scanner save things by itself?
 No. It suggests what it has read, and a person confirms it before it is saved.
@@ -449,16 +501,6 @@ In development
 Good books are a result, not an extra job. When sales, purchases and payroll are recorded properly, most entries already exist.
 Ask for a demo
 
-Accounting
-
-- Income $84,200
-- Wages $44,100
-- Goods $21,300
-- Rent $8,600
-82%
-
-A drawing with sample data, not a screenshot.
-
 In development
 
 ## Today, and next
@@ -467,8 +509,9 @@ Parts of it work. The rest is being built now.
 ### Works today
 
 - Several companies side by side
-- Categories with account types, such as accounts payable
-- Bank statements matched with transactions
+- Categories and subcategories that every company shares
+- Bank statement lines matched with receipts
+- Invoices marked as unpaid, partly paid, overdue, paid or refunded
 
 ### Comes next
 
@@ -481,6 +524,16 @@ The whole way
 
 ## From a sale to the report
 This is the path we build toward. The list above says which steps work today.
+
+Accounting
+
+- Income $84,200
+- Wages $44,100
+- Goods $21,300
+- Rent $8,600
+82%
+
+A drawing with sample data, not a screenshot.
 
 - 1
 
@@ -515,6 +568,11 @@ Wages and taxes arrive as entries.
 ### Supply chain
 Goods in and out change the value of stock.
 
+## Worth reading
+
+### Closing the month: a short list that works
+A month-end close in seven steps that work in any accounting system, and the habits that make the next close shorter.
+
 ## Questions
 Does GEETH IO replace my accountant?
 No. It keeps the records in order, so that your accountant spends time on advice and not on collecting papers.
@@ -533,16 +591,6 @@ In development
 Payroll goes wrong when hours, contracts and leave live in three places. Here they are one record, and every payslip explains how its number came about.
 Ask for a demo
 
-Payroll
-May Amount Why
-Basic salary ₹60,000 Contract
-House rent allowance ₹24,000 40% of basic
-Provident fund −₹7,200 12% of basic
-Income tax −₹4,300 Taken at source
-Net pay ₹72,500 May 31
-
-A drawing with sample data, not a screenshot.
-
 In development
 
 ## Today, and next
@@ -554,6 +602,7 @@ Parts of it work. The rest is being built now.
 - Totals for the month and the year so far
 - A PDF of each payslip with your logo
 - A record of how and when each one was paid, also when the money was sent in US dollars
+- Each payslip goes from draft to finalized to paid
 
 ### Comes next
 
@@ -566,6 +615,16 @@ The whole way
 
 ## From hours to a payslip
 This is the path we build toward. The list above says which steps work today.
+
+Payroll
+May Amount Why
+Basic salary ₹60,000 Contract
+House rent allowance ₹24,000 40% of basic
+Provident fund −₹7,200 12% of basic
+Income tax −₹4,300 Taken at source
+Net pay ₹72,500 May 31
+
+A drawing with sample data, not a screenshot.
 
 - 1
 
@@ -600,6 +659,14 @@ The pay run becomes entries in the books.
 ### Project management
 Hours count toward the project.
 
+## Worth reading
+
+### What belongs in an employee record
+One record for each person saves typing and mistakes. What to put in it, what to keep apart, and who should be able to see it.
+
+### Payroll that people understand
+Most questions about pay come from payslips that hide how the number was made. How clear records make payroll calmer.
+
 ## Questions
 Which countries does it support?
 Payslips are made for India today. Rules differ by place and change often, so we add countries one at a time and say which ones are ready.
@@ -618,15 +685,6 @@ In development
 A person joins once, and every part of the company knows: payroll, projects, equipment and access. When they change teams, that also happens once.
 Ask for a demo
 
-HRMS
-
-- Asha, director
-- Ben, sales
-- Chen, operations
-- Dana, finance
-
-A drawing with sample data, not a screenshot.
-
 In development
 
 ## Today, and next
@@ -634,9 +692,10 @@ Parts of it work. The rest is being built now.
 
 ### Works today
 
-- Timesheets by week or month, with an approver
+- Timesheets by week or month, with an approver and an approval status
 - Days marked as present, from home, leave, sick or holiday
-- Hours billed to a company
+- Totals of hours, working days, leave days and overtime
+- A note on each day of which company it is billed to
 - Employee records that payslips use
 
 ### Comes next
@@ -646,10 +705,36 @@ Parts of it work. The rest is being built now.
 - Leave with balances and approvals
 - Goals and reviews
 
+Try it
+
+## A week on a timesheet
+A sample of a timesheet and its approval. More to try
+
+### Chen’s week, a sample
+Draft
+MondayPresentFrom homeLeaveSick leaveHolidayWeekendTuesdayPresentFrom homeLeaveSick leaveHolidayWeekendWednesdayPresentFrom homeLeaveSick leaveHolidayWeekendThursdayPresentFrom homeLeaveSick leaveHolidayWeekendFridayPresentFrom homeLeaveSick leaveHolidayWeekendSaturdayPresentFrom homeLeaveSick leaveHolidayWeekendSundayPresentFrom homeLeaveSick leaveHolidayWeekend
+33 hours
+4 working days
+1 leave days
+1 hours over eight a day
+
+Send to the approver
+
+Sample people and hours. Nothing is saved.
+
 The whole way
 
 ## From a candidate to a colleague
 This is the path we build toward. The list above says which steps work today.
+
+HRMS
+
+- Asha, director
+- Ben, sales
+- Chen, operations
+- Dana, finance
+
+A drawing with sample data, not a screenshot.
 
 - 1
 
@@ -684,6 +769,14 @@ Teams and skills help to plan the work.
 ### DevOps
 Access starts and ends with the job.
 
+## Worth reading
+
+### What belongs in an employee record
+One record for each person saves typing and mistakes. What to put in it, what to keep apart, and who should be able to see it.
+
+### Payroll that people understand
+Most questions about pay come from payslips that hide how the number was made. How clear records make payroll calmer.
+
 ## Questions
 Is HRMS different from payroll?
 HRMS is about people and their work: teams, time, leave and hiring. Payroll works out what they are paid. In GEETH IO both use the same record.
@@ -701,15 +794,6 @@ Planned
 # Supply chain
 A late delivery is a finance problem, a customer problem and a planning problem at the same time. The supply chain belongs in the same system as all three.
 Ask for a demo
-
-Supply chain
-
-- Frames 36 days left
-- Wheels 22 days left
-- Brakes 4 days left
-Brakes need 10 days to arrive. An order for 200 is ready for you to check.
-
-A drawing with sample data, not a screenshot.
 
 Planned
 
@@ -731,6 +815,15 @@ The whole way
 
 ## From an empty shelf to a paid supplier
 This is the path we build toward. The list above says which steps work today.
+
+Supply chain
+
+- Frames 36 days left
+- Wheels 22 days left
+- Brakes 4 days left
+Brakes need 10 days to arrive. An order for 200 is ready for you to check.
+
+A drawing with sample data, not a screenshot.
 
 - 1
 
@@ -765,6 +858,11 @@ Sales know what is on the shelf.
 ### Accounting
 The value of stock is always in the books.
 
+## Worth reading
+
+### Your supply chain is a finance problem too
+Stock is money on a shelf. Why buying, storing and paying belong in one record, and three checks that work in any system.
+
 ## Questions
 Can I use the supply chain module today?
 No. It is planned. If you need it, tell us how your warehouse works, because early customers shape what we build first.
@@ -782,24 +880,6 @@ In development
 # Customers and service
 Before you call a customer, you want to know three things: what they bought, what they owe and what they are waiting for. That is one page here.
 Ask for a demo
-
-Customers and service
-
-### New
-Lakeview Bakery
-$4,800
-
-### Quote sent
-Third Ward Cycles
-$12,500
-Bay View Dental
-$7,200
-
-### Won
-Walker’s Point Cafe
-$3,100
-
-A drawing with sample data, not a screenshot.
 
 In development
 
@@ -822,6 +902,24 @@ The whole way
 
 ## From a question to a happy customer
 This is the path we build toward. The list above says which steps work today.
+
+Customers and service
+
+### New
+Lakeview Bakery
+$4,800
+
+### Quote sent
+Third Ward Cycles
+$12,500
+Bay View Dental
+$7,200
+
+### Won
+Walker’s Point Cafe
+$3,100
+
+A drawing with sample data, not a screenshot.
 
 - 1
 
@@ -874,22 +972,6 @@ In development
 Most project tools know what is done. Few know what it cost. Here a task has hours and expenses, and a project has a result.
 Ask for a demo
 
-Project management
-
-### Next
-Label printer
-Count page
-
-### Doing
-Receiving page
-6 of 10 hours
-
-### Done
-Supplier list
-8 hours
-
-A drawing with sample data, not a screenshot.
-
 In development
 
 ## Today, and next
@@ -913,6 +995,22 @@ The whole way
 
 ## From an idea to an invoice
 This is the path we build toward. The list above says which steps work today.
+
+Project management
+
+### Next
+Label printer
+Count page
+
+### Doing
+Receiving page
+6 of 10 hours
+
+### Done
+Supplier list
+8 hours
+
+A drawing with sample data, not a screenshot.
 
 - 1
 
@@ -947,6 +1045,11 @@ Expenses count toward the budget.
 ### DevOps
 A finished story leads to its release.
 
+## Worth reading
+
+### A task should know its hours and its cost
+Boards show what is done, not what it cost. Three numbers to keep for every project, and how to collect them without extra work.
+
 ## Questions
 Will it be only for software teams?
 No. Boards and timelines are meant for any project. Software teams will also get the link to their app and its releases.
@@ -964,20 +1067,6 @@ In development
 # DevOps
 Building an app is half of the way. Someone has to test it, release it and bring it back when something breaks. DevOps makes that a list you can follow.
 Ask for a demo
-
-DevOps
-
-- Cloud
-- Keys
-- Plan
-- Cost
-- Launch
-
-- 9:40Keys checked. They may do what the launch needs, and no more.
-
-- 9:42Small plan chosen: one app, one database.
-
-A drawing with sample data, not a screenshot.
 
 In development
 
@@ -1002,6 +1091,20 @@ The whole way
 
 ## From a change to a release
 This is the path we build toward. The list above says which steps work today.
+
+DevOps
+
+- Cloud
+- Keys
+- Plan
+- Cost
+- Launch
+
+- 9:40Keys checked. They may do what the launch needs, and no more.
+
+- 9:42Small plan chosen: one app, one database.
+
+A drawing with sample data, not a screenshot.
 
 - 1
 
@@ -1036,6 +1139,11 @@ Who may release depends on the role.
 ### Customers and service
 Customers hear when their request is solved.
 
+## Worth reading
+
+### Your first cloud launch: five decisions
+Which cloud, whose account, which keys, how much, and how to go back: five decisions to make before you put an app online.
+
 ## Questions
 Do I need to know servers?
 Not for the guided steps. If you do know them, you can look at everything that runs.
@@ -1051,13 +1159,13 @@ Page: https://geeth.io/maya/
 Maya, powered by Geeth.AI
 
 # Build the page your ERP is missing
-Maya is one platform for apps, projects and releases. You put a page together by hand, and it runs on the same core as the ERP.
-Ask for a demo See the context switch
+Maya is one platform for apps, projects and releases. You put a page together by hand, choose its look, and connect it to data.
+Ask for a demo From fields to an API The context switch
 
 Drag and drop, in preview
 
-## Try the idea
-A page is a structure that people can read. The builder and the finished app draw it with the same components.
+## A whole app is one description
+Menus, pages, forms and the rules between them are written down in one JSON structure. The builder and the finished app draw it with the same components. Try a small model of the idea.
 
 Maya, a small model of it
 Heading Number Chart Table Field Button
@@ -1071,12 +1179,78 @@ Third Ward Cycles $1,250
 
 Drag a part to the page, or press it. This model saves nothing.
 
+Three layers
+
+## Mini, pro and ultimate
+Each layer builds on the one below, so a part is made once and used everywhere.
+
+### Mini
+The base parts, such as buttons and fields. Size, spacing, border and shadow work the same on each.
+
+### Pro
+Builds on mini and adds richer parts, such as a text editor, charts and a Gantt chart.
+
+### Ultimate
+Parts driven by the app’s description, which put mini and pro together for a whole job.
+
+Themes, in preview
+
+## One choice, a new look
+Give a theme to the whole sample app, or only to its buttons, its chart or its table.
+
+A sample app with sample data
+
+### Invoices
+Search invoicesNew invoice Export
+
+#### Paid each month
+
+Customer Amount State
+Lakeview Bakery $480 Paid
+Bay View Dental $1,250 Unpaid
+
+The same choice, as an app’s description would hold it:
+{"theme":{"theme":"calmdraft","mode":"light"}}
+
+API builder, in development
+
+## List the fields, get the API
+You say what a record holds. Maya’s API builder makes an API that creates, searches, changes and deletes such records, checks what is required, takes files, makes PDFs and sends email. Sign-in and roles for these APIs are being built in.
+
+### Your fields
+
+- Number numbered by itself
+- Supplier text, required
+- Email email, no doubles
+- Amount number, required
+- Due date
+
+### The form
+
+### The table
+Number Supplier Email Amount Due
+
+No records yet. Save one with the form.
+
+### What the API would do
+
+- Add a record with Number, Supplier, Email, Amount, Due
+- List records, search them with filters, sort them and page through them
+- Open one record, change parts of it, or delete it
+- Refuse a record without Supplier, Amount
+- Refuse a second record with the same Email
+- Check that Email looks like an email address
+- Give each record the next Number by itself
+- Make a PDF of a page, and email a record when that is set up
+
+Everything here stays in your browser. Nothing is sent or saved.
+
 In one place
 
 ## From an idea to a running app
 
 ### Pages
-Sections, layouts and elements that you drag into place, for a computer, a tablet and a phone.
+Sections, layouts and elements that you drag into place, with views for a computer, a tablet and a phone.
 In preview
 
 ### Themes
@@ -1084,7 +1258,7 @@ Colors, corners and typefaces in one place. Every page follows.
 In preview
 
 ### Conditions
-Show a field only when it is needed, without a line of code.
+When this happens, then do that: show, open, fill in, add up, save.
 In preview
 
 ### Charts and tables
@@ -1135,11 +1309,22 @@ Question: Why is May not balanced?
 Answer: One bank payment of $312.40 has no receipt. It came from Badger Office Supply on May 28. Shall I ask Ben for the receipt?
 Sample data and prepared answers. The context switch is in development.
 
-Why an AI needs to switch context
+## Read more
+
+### Dynamic UI: one description, many screens
+What a dynamic user interface is, why business software gains from screens drawn from a description, and where it stops helping.
+
+### Why an AI needs to switch context in an ERP
+An AI that sees everything is slow and unsafe. How a context switch gives it only the tools and records a task needs.
+
+### Drag and drop is easy. The structure behind it is not
+What makes an app from a visual builder last: one structure behind the screens, parts that follow a theme, and data that has rules.
 
 ## Questions
 Do I need to write code?
-Not for pages, forms, lists and dashboards. A developer can write a special component, and everyone else can then drag it like the others.
+Not to lay out pages, forms, lists and dashboards, or for common rules such as showing a field or adding up lines. Some checks and calculations are still written as small scripts, and we are reducing them.
+What is a theme, and what is a layer?
+A theme is the whole look: colors, typefaces, corners and shadows. The components of Maya come in three layers, called mini, pro and ultimate. A theme can be given to the whole app or to one layer.
 What is MCP?
 The Model Context Protocol is an open standard that connects AI models with tools and data. We build on it, so that each part of the ERP can offer its actions to the assistant.
 Does the assistant change my data by itself?
@@ -1261,7 +1446,7 @@ Page: https://geeth.io/company/
 
 Company
 
-# GEETH, from Milwaukee
+# GEETH, from Waukesha
 GEETH connects businesses with experienced professionals and delivers technology solutions: business and technology consulting, recruitment and software engineering.
 
 What we do
@@ -1285,7 +1470,7 @@ Websites
 This website: the ERP, and Maya to shape it by drag and drop.
 
 ### GEETH Consulting
-Consulting, recruitment and software engineering, from Milwaukee, Wisconsin.
+Consulting, recruitment and software engineering, from Waukesha, Wisconsin.
 
 ### Geeth Design
 One canvas for print, documents, websites, CAD, 3D and video.
@@ -1301,10 +1486,11 @@ The models, agents and Context Switcher behind Maya. It will have its own websit
 
 ## Write, call or visit
 Tell us what you work with today and what gets in your way. A few lines are enough.
+Or look first at the ERP, Maya and the samples to try.
 
 Geeth Limited Liability Co.
-3810 S Cherokee Way
-Milwaukee, WI 53221, USA
+1431 Mohican Trl
+Waukesha, WI 53189, USA
 
 admin@geeth.consulting
 +1 (269) 217-7377
@@ -1317,6 +1503,22 @@ Blog
 
 # Plain words about business software
 ERP, payroll, supply chains, AI and the cloud, for people who have a company to run.
+
+## Dynamic UI: one description, many screens
+What a dynamic user interface is, why business software gains from screens drawn from a description, and where it stops helping.
+December 30, 2026 · 1 min
+
+## What belongs in an employee record
+One record for each person saves typing and mistakes. What to put in it, what to keep apart, and who should be able to see it.
+December 29, 2026 · 1 min
+
+## Closing the month: a short list that works
+A month-end close in seven steps that work in any accounting system, and the habits that make the next close shorter.
+December 27, 2026 · 1 min
+
+## A task should know its hours and its cost
+Boards show what is done, not what it cost. Three numbers to keep for every project, and how to collect them without extra work.
+December 24, 2026 · 1 min
 
 ## What an ERP does, without the jargon
 An ERP is one record of a business that every team shares. What that means in practice, and how to tell if you need one.
@@ -1350,6 +1552,158 @@ December 8, 2026 · 1 min
 Which cloud, whose account, which keys, how much, and how to go back: five decisions to make before you put an app online.
 December 4, 2026 · 1 min
 Follow by RSS
+
+---
+
+Page: https://geeth.io/blog/dynamic-ui-one-description/
+
+# Dynamic UI: one description, many screens
+What a dynamic user interface is, why business software gains from screens drawn from a description, and where it stops helping.
+Geeth LLC · December 30, 2026 · 1 min
+
+In most programs a screen is written by hand: this box here, that button there. In a dynamic user interface, the screen is drawn while the program runs, from a description of what should be on it.
+
+## What the description holds
+
+- Which parts are on the page, and in what order
+- Where each part gets its data
+- What happens when someone presses, types or picks a row
+- Which look the page has
+
+## Why business software gains
+Much of the software inside a company is forms, lists and records that look alike. When they are described and not written one by one, a change to a shared part reaches every screen that uses it. A new field means a new line in the description.
+The description can also be read by a program. A builder can edit it by drag and drop, and an assistant can propose a change that a person can look at before it is kept.
+
+## Where it stops
+A description is good at what it has words for. An unusual interaction still needs a developer, who writes a component once and adds it to the parts that can be described.
+In Maya, a whole app is one JSON description, drawn by components in three layers: mini, pro and ultimate.
+Try it with a list of fields
+
+## Read next
+
+### What belongs in an employee record
+One record for each person saves typing and mistakes. What to put in it, what to keep apart, and who should be able to see it.
+
+### Closing the month: a short list that works
+A month-end close in seven steps that work in any accounting system, and the habits that make the next close shorter.
+
+### A task should know its hours and its cost
+Boards show what is done, not what it cost. Three numbers to keep for every project, and how to collect them without extra work.
+
+---
+
+Page: https://geeth.io/blog/what-belongs-in-an-hr-record/
+
+# What belongs in an employee record
+One record for each person saves typing and mistakes. What to put in it, what to keep apart, and who should be able to see it.
+Geeth LLC · December 29, 2026 · 1 min
+
+In many companies a new colleague is typed in several times: into a spreadsheet, into payroll, into the list for laptops and into the door system. A year later, the lists disagree about the job title.
+
+## What many teams need
+
+- Name and the number the company gave the person
+- Job title, team and manager
+- Start date, and the end date when there is one
+- Where to reach the person at work
+
+## What few should see
+Pay, bank account, tax numbers, health and home address are needed for particular tasks only. Keep them apart, give access by role, and note who changed what. The law where you work may set rules here, so ask someone who knows them.
+
+## What not to collect
+If nobody can say which task needs a field, leave it out. An empty field needs no guard.
+
+## Time is a record too
+Days worked, leave and sick days belong to the same person, and an approver should confirm them. In GEETH IO, timesheets by week or month with an approver work today. Leave balances are planned.
+See HRMS in GEETH IO
+In the ERP: HRMS · Payroll
+
+## Read next
+
+### Closing the month: a short list that works
+A month-end close in seven steps that work in any accounting system, and the habits that make the next close shorter.
+
+### A task should know its hours and its cost
+Boards show what is done, not what it cost. Three numbers to keep for every project, and how to collect them without extra work.
+
+### What an ERP does, without the jargon
+An ERP is one record of a business that every team shares. What that means in practice, and how to tell if you need one.
+
+---
+
+Page: https://geeth.io/blog/closing-the-month/
+
+# Closing the month: a short list that works
+A month-end close in seven steps that work in any accounting system, and the habits that make the next close shorter.
+Geeth LLC · December 27, 2026 · 1 min
+
+Closing a month means agreeing that its numbers are complete, and then leaving them alone. A written list matters more than the software it is done in.
+
+## Seven steps
+
+- Collect the missing receipts and supplier bills
+- Send the invoices for work that is done
+- Match every bank and card line with a record
+- Look at what customers owe you, oldest first
+- Look at what you owe, and what falls due next
+- Check wages and taxes against the payslips
+- Compare the totals with last month, and explain the large differences
+
+## Then lock it
+A figure that can still change is not a result. If something turns up later, record it in the new month with a note, unless your accountant says otherwise.
+
+## Make the next one shorter
+Note what you had to chase. A photo of a receipt on the day of the purchase, and a bank statement read every week, remove most of the chasing.
+In GEETH IO, matching bank statement lines with receipts works today. A general ledger and a guided close are in development.
+See Accounting in GEETH IO
+In the ERP: Accounting · Finance
+
+## Read next
+
+### A task should know its hours and its cost
+Boards show what is done, not what it cost. Three numbers to keep for every project, and how to collect them without extra work.
+
+### What an ERP does, without the jargon
+An ERP is one record of a business that every team shares. What that means in practice, and how to tell if you need one.
+
+### How to leave an old ERP without losing a month
+A calm plan for changing your ERP: what to move, what to leave behind, how to run both side by side, and when to switch.
+
+---
+
+Page: https://geeth.io/blog/projects-that-know-their-cost/
+
+# A task should know its hours and its cost
+Boards show what is done, not what it cost. Three numbers to keep for every project, and how to collect them without extra work.
+Geeth LLC · December 24, 2026 · 1 min
+
+A project can have a tidy board, every card in the right column, and still lose money. The board knows what is being done. It does not know what it costs.
+
+## Three numbers
+
+- Hours planned and hours used
+- Money spent outside of wages: materials, travel, services
+- What the customer will pay, or what the result is worth to you
+
+## Collect them where the work is
+Nobody likes to report twice. Hours should come from the timesheet people already fill in, and expenses from the receipt they already photograph. Each needs only one extra choice: which project.
+
+## Look early
+Compare planned and used when a third of the time has passed. A project that is late then can still be changed. At the end it can only be explained.
+Project management in GEETH IO is in development. A Gantt chart can be placed in an app today, and hours on a timesheet can name the company they are billed to. Putting hours on tasks comes next.
+See project management in GEETH IO
+In the ERP: Project management · Finance
+
+## Read next
+
+### What an ERP does, without the jargon
+An ERP is one record of a business that every team shares. What that means in practice, and how to tell if you need one.
+
+### How to leave an old ERP without losing a month
+A calm plan for changing your ERP: what to move, what to leave behind, how to run both side by side, and when to switch.
+
+### Why an AI needs to switch context in an ERP
+An AI that sees everything is slow and unsafe. How a context switch gives it only the tools and records a task needs.
 
 ---
 
@@ -1536,6 +1890,7 @@ The third step is the important one. The bank knows the exact amount. If the rec
 Keep the photo together with the entry. A year later, a number without its picture is just a number. Rules about digital copies differ by country, so ask your accountant whether you also need the paper.
 Finance in GEETH IO works in these three steps today.
 See what Finance does today
+In the ERP: Finance
 
 ## Read next
 
@@ -1575,6 +1930,7 @@ Before a pay run goes out, compare it with the one before. Who is new? Who is mi
 ## Rules change
 Taxes and contributions differ by country, state and sometimes city, and they change every year. Ask any provider, us included, which places they support today, and have the first runs checked by someone who knows the local rules.
 See Payroll in GEETH IO
+In the ERP: Payroll · HRMS
 
 ## Read next
 
@@ -1584,8 +1940,8 @@ Stock is money on a shelf. Why buying, storing and paying belong in one record, 
 ### Your first cloud launch: five decisions
 Which cloud, whose account, which keys, how much, and how to go back: five decisions to make before you put an app online.
 
-### What an ERP does, without the jargon
-An ERP is one record of a business that every team shares. What that means in practice, and how to tell if you need one.
+### Dynamic UI: one description, many screens
+What a dynamic user interface is, why business software gains from screens drawn from a description, and where it stops helping.
 
 ---
 
@@ -1609,17 +1965,18 @@ Counting everything once a year stops the work and still finds mistakes too late
 ## Our plan
 The supply chain part of GEETH IO is planned and not built yet. These three checks are at its center. If you run a warehouse and want to shape it, write to us.
 Read the plan for the supply chain module
+In the ERP: Supply chain · Finance
 
 ## Read next
 
 ### Your first cloud launch: five decisions
 Which cloud, whose account, which keys, how much, and how to go back: five decisions to make before you put an app online.
 
-### What an ERP does, without the jargon
-An ERP is one record of a business that every team shares. What that means in practice, and how to tell if you need one.
+### Dynamic UI: one description, many screens
+What a dynamic user interface is, why business software gains from screens drawn from a description, and where it stops helping.
 
-### How to leave an old ERP without losing a month
-A calm plan for changing your ERP: what to move, what to leave behind, how to run both side by side, and when to switch.
+### What belongs in an employee record
+One record for each person saves typing and mistakes. What to put in it, what to keep apart, and who should be able to see it.
 
 ---
 
@@ -1647,14 +2004,15 @@ Set a monthly amount and an alarm at half of it before you start anything. Cloud
 Decide what happens when a new version does not work. The best answer is that the version before is still there and one click away. Test that once, on a quiet day.
 In GEETH IO, a guided setup walks through these steps for Amazon Web Services. Other clouds are planned.
 See DevOps in GEETH IO
+In the ERP: DevOps
 
 ## Read next
 
-### What an ERP does, without the jargon
-An ERP is one record of a business that every team shares. What that means in practice, and how to tell if you need one.
+### Dynamic UI: one description, many screens
+What a dynamic user interface is, why business software gains from screens drawn from a description, and where it stops helping.
 
-### How to leave an old ERP without losing a month
-A calm plan for changing your ERP: what to move, what to leave behind, how to run both side by side, and when to switch.
+### What belongs in an employee record
+One record for each person saves typing and mistakes. What to put in it, what to keep apart, and who should be able to see it.
 
-### Why an AI needs to switch context in an ERP
-An AI that sees everything is slow and unsafe. How a context switch gives it only the tools and records a task needs.
+### Closing the month: a short list that works
+A month-end close in seven steps that work in any accounting system, and the habits that make the next close shorter.

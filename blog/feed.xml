@@ -7,7 +7,41 @@
     <description>Plain words about business software.</description>
     <language>en-us</language>
     <copyright>Copyright 2026 Geeth LLC</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Dynamic UI: one description, many screens</title>
+      <link>https://geeth.io/blog/dynamic-ui-one-description/</link>
+      <guid isPermaLink="true">https://geeth.io/blog/dynamic-ui-one-description/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Maya</category>
+      <category>Dynamic UI</category>
+      <description>What a dynamic user interface is, why business software gains from screens drawn from a description, and where it stops helping.</description>
+    </item>
+    <item>
+      <title>What belongs in an employee record</title>
+      <link>https://geeth.io/blog/what-belongs-in-an-hr-record/</link>
+      <guid isPermaLink="true">https://geeth.io/blog/what-belongs-in-an-hr-record/</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HRMS</category>
+      <description>One record for each person saves typing and mistakes. What to put in it, what to keep apart, and who should be able to see it.</description>
+    </item>
+    <item>
+      <title>Closing the month: a short list that works</title>
+      <link>https://geeth.io/blog/closing-the-month/</link>
+      <guid isPermaLink="true">https://geeth.io/blog/closing-the-month/</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Accounting</category>
+      <category>Finance</category>
+      <description>A month-end close in seven steps that work in any accounting system, and the habits that make the next close shorter.</description>
+    </item>
+    <item>
+      <title>A task should know its hours and its cost</title>
+      <link>https://geeth.io/blog/projects-that-know-their-cost/</link>
+      <guid isPermaLink="true">https://geeth.io/blog/projects-that-know-their-cost/</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Project management</category>
+      <description>Boards show what is done, not what it cost. Three numbers to keep for every project, and how to collect them without extra work.</description>
+    </item>
     <item>
       <title>What an ERP does, without the jargon</title>
       <link>https://geeth.io/blog/what-an-erp-does/</link>
