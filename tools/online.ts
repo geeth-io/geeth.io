@@ -13,7 +13,7 @@ const base = process.env['BASE'] || '/';
 if (!/^\/([\w.-]+\/)*$/.test(base)) throw new Error(`BASE has to begin and end with a slash: ${base}`);
 // The pages are written for this address (src/app/company.ts); anywhere else, its address takes that one's place.
 const WRITTEN = `${SITE}/`;
-const address = `${(process.env['SITE'] || SITE).replace(/\/+$/, '')}/`;
+const address = `${(process.env['SITE'] || SITE).replace(/^http:/, 'https:').replace(/\/+$/, '')}/`;
 if (!/^https:\/\/[\w.-]+(\/[\w.-]+)*\/$/.test(address)) throw new Error(`SITE has to be an https address: ${address}`);
 const moved = (text: string) => text.replaceAll(WRITTEN, address);
 
