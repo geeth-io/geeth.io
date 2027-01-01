@@ -22,56 +22,56 @@ const QUESTIONS: [string, string][] = [
   selector: 'gio-maya',
   imports: [Builder, Contexts, Fields, Icon, RouterLink, Themes],
   template: `
-    <section class="g-page-hero"><div class="g-container">
-      <span class="g-eyebrow">Maya, powered by Geeth.AI</span><h1>Build the page your ERP is missing</h1>
-      <p class="g-lead">Maya is one platform for apps, projects and releases. You put a page together by hand, choose its look, and connect it to data.</p>
-      <div class="g-btns"><a class="g-btn g-primary" [href]="demo">Ask for a demo</a><a class="g-btn g-ghost" routerLink="/maya" fragment="api">From fields to an API</a><a class="g-btn g-ghost" routerLink="/maya" fragment="context">The context switch</a></div>
+    <section class="gt-page-hero"><div class="gt-container">
+      <span class="gt-eyebrow">Maya, powered by Geeth.AI</span><h1>Build the page your ERP is missing</h1>
+      <p class="gt-lead">Maya is one platform for apps, projects and releases. You put a page together by hand, choose its look, and connect it to data.</p>
+      <div class="gt-btns"><a class="gt-btn gt-primary" [href]="demo">Ask for a demo</a><a class="gt-btn gt-ghost" routerLink="/maya" fragment="api">From fields to an API</a><a class="gt-btn gt-ghost" routerLink="/maya" fragment="context">The context switch</a></div>
     </div></section>
 
-    <section class="g-section"><div class="g-container">
-      <div class="g-section-head g-fly"><span class="g-kicker">Drag and drop, in preview</span><h2>A whole app is one description</h2><p>Menus, pages, forms and the rules between them are written down in one JSON structure. The builder and the finished app draw it with the same components. Try a small model of the idea.</p></div>
+    <section class="gt-section"><div class="gt-container">
+      <div class="gt-section-head gt-fly"><span class="gt-kicker">Drag and drop, in preview</span><h2>A whole app is one description</h2><p>Menus, pages, forms and the rules between them are written down in one JSON structure. The builder and the finished app draw it with the same components. Try a small model of the idea.</p></div>
       <gio-builder />
     </div></section>
 
-    <section class="g-section g-soft leaf"><div class="g-container">
-      <div class="g-section-head g-fly"><span class="g-kicker">Three layers</span><h2>Mini, pro and ultimate</h2><p>Each layer builds on the one below, so a part is made once and used everywhere.</p></div>
-      <div class="g-grid g-three">@for (one of layers; track one[0]) { <div class="g-card g-glow g-fly"><gio-icon class="g-icon" [name]="one[1]" /><h3>{{ one[0] }}</h3><p>{{ one[2] }}</p></div> }</div>
+    <section class="gt-section gt-soft leaf"><div class="gt-container">
+      <div class="gt-section-head gt-fly"><span class="gt-kicker">Three layers</span><h2>Mini, pro and ultimate</h2><p>Each layer builds on the one below, so a part is made once and used everywhere.</p></div>
+      <div class="gt-grid gt-three">@for (one of layers; track one[0]) { <div class="gt-card gt-glow gt-fly"><gio-icon class="gt-icon" [name]="one[1]" /><h3>{{ one[0] }}</h3><p>{{ one[2] }}</p></div> }</div>
     </div></section>
 
-    <section class="g-section" id="themes"><div class="g-container">
-      <div class="g-section-head g-fly"><span class="g-kicker">Themes, in preview</span><h2>One choice, a new look</h2><p>Give a theme to the whole sample app, or only to its buttons, its chart or its table.</p></div>
+    <section class="gt-section" id="themes"><div class="gt-container">
+      <div class="gt-section-head gt-fly"><span class="gt-kicker">Themes, in preview</span><h2>One choice, a new look</h2><p>Give a theme to the whole sample app, or only to its buttons, its chart or its table.</p></div>
       <gio-themes />
     </div></section>
 
-    <section class="g-section g-soft leaf" id="api"><div class="g-container">
-      <div class="g-section-head g-fly"><span class="g-kicker">API builder, in development</span><h2>List the fields, get the API</h2><p>You say what a record holds. Maya’s API builder makes an API that creates, searches, changes and deletes such records, checks what is required, takes files, makes PDFs and sends email. Sign-in and roles for these APIs are being built in.</p></div>
+    <section class="gt-section gt-soft leaf" id="api"><div class="gt-container">
+      <div class="gt-section-head gt-fly"><span class="gt-kicker">API builder, in development</span><h2>List the fields, get the API</h2><p>You say what a record holds. Maya’s API builder makes an API that creates, searches, changes and deletes such records, checks what is required, takes files, makes PDFs and sends email. Sign-in and roles for these APIs are being built in.</p></div>
       <gio-fields />
     </div></section>
 
-    <section class="g-section"><div class="g-container">
-      <div class="g-section-head g-fly"><span class="g-kicker">In one place</span><h2>From an idea to a running app</h2></div>
-      <div class="g-bento">
+    <section class="gt-section"><div class="gt-container">
+      <div class="gt-section-head gt-fly"><span class="gt-kicker">In one place</span><h2>From an idea to a running app</h2></div>
+      <div class="gt-bento">
         @for (one of parts; track one.name) {
-          <div class="g-card g-glow g-fly" [class.g-wide]="one.wide"><gio-icon class="g-icon" [name]="one.icon" /><h3>{{ one.name }}</h3><p>{{ one.says }}</p><span class="g-status" [class.g-available]="one.works">{{ one.works ? 'In preview' : 'In development' }}</span></div>
+          <div class="gt-card gt-glow gt-fly" [class.gt-wide]="one.wide"><gio-icon class="gt-icon" [name]="one.icon" /><h3>{{ one.name }}</h3><p>{{ one.says }}</p><span class="gt-status" [class.gt-available]="one.works">{{ one.works ? 'In preview' : 'In development' }}</span></div>
         }
       </div>
     </div></section>
 
-    <section class="g-section g-soft leaf" id="context"><div class="g-container">
-      <div class="g-section-head g-fly"><span class="g-kicker">Context switch, in development</span><h2>The right tools for the task, and no others</h2><p>An ERP has hundreds of actions. Offering all of them makes an assistant slow and unsafe. The context switch connects what belongs to the task and the person.</p></div>
+    <section class="gt-section gt-soft leaf" id="context"><div class="gt-container">
+      <div class="gt-section-head gt-fly"><span class="gt-kicker">Context switch, in development</span><h2>The right tools for the task, and no others</h2><p>An ERP has hundreds of actions. Offering all of them makes an assistant slow and unsafe. The context switch connects what belongs to the task and the person.</p></div>
       <gio-contexts />
     </div></section>
 
-    <section class="g-section"><div class="g-container">
+    <section class="gt-section"><div class="gt-container">
       <h2>Read more</h2>
-      <div class="g-grid g-three">@for (post of posts; track post.slug) { <a class="g-card g-fly" [routerLink]="['/blog', post.slug]"><gio-icon class="g-icon" [name]="post.icon" /><h3>{{ post.title }}</h3><p>{{ post.description }}</p></a> }</div>
+      <div class="gt-grid gt-three">@for (post of posts; track post.slug) { <a class="gt-card gt-fly" [routerLink]="['/blog', post.slug]"><gio-icon class="gt-icon" [name]="post.icon" /><h3>{{ post.title }}</h3><p>{{ post.description }}</p></a> }</div>
     </div></section>
 
-    <section class="g-section g-soft"><div class="g-narrow">
+    <section class="gt-section gt-soft"><div class="gt-narrow">
       <h2>Questions</h2>
-      <div class="g-accordion">@for (one of questions; track one[0]) { <details><summary>{{ one[0] }}</summary><p>{{ one[1] }}</p></details> }</div>
+      <div class="gt-accordion">@for (one of questions; track one[0]) { <details><summary>{{ one[0] }}</summary><p>{{ one[1] }}</p></details> }</div>
     </div></section>
-    <section class="g-cta-band"><div class="g-container"><h2>Bring one page you wish you had</h2><p class="g-lead">We build a first version of it with you, in the demo.</p><div class="g-btns"><a class="g-btn g-primary" [href]="demo">Ask for a demo</a></div></div></section>
+    <section class="gt-cta-band"><div class="gt-container"><h2>Bring one page you wish you had</h2><p class="gt-lead">We build a first version of it with you, in the demo.</p><div class="gt-btns"><a class="gt-btn gt-primary" [href]="demo">Ask for a demo</a></div></div></section>
   `,
 })
 export class Maya {

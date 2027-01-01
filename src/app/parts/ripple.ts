@@ -16,14 +16,14 @@ const EVENTS: { id: string; name: string; happens: string; icon: string; steps: 
   selector: 'gio-ripple',
   imports: [Icon, RouterLink],
   template: `
-    <div class="g-segments" role="radiogroup" aria-label="What happens">
+    <div class="gt-segments" role="radiogroup" aria-label="What happens">
       @for (one of events; track one.id) { <label><input type="radio" name="event" [checked]="one.id === now().id" (change)="chosen.set(one.id)" />{{ one.name }}</label> }
     </div>
     <div class="ripple">
-      <p class="start g-card"><gio-icon class="g-icon" [name]="now().icon" /><strong>{{ now().happens }}</strong><span class="g-note">Written once</span></p>
+      <p class="start gt-card"><gio-icon class="gt-icon" [name]="now().icon" /><strong>{{ now().happens }}</strong><span class="gt-note">Written once</span></p>
       <ol aria-live="polite">
         @for (step of steps(); track now().id + step.what; let i = $index) {
-          <li [style.--i]="i"><a class="g-card" [routerLink]="['/erp', step.slug]"><gio-icon [name]="step.icon" /><span><strong>{{ step.name }}</strong><br />{{ step.what }}</span><span class="g-status" [class.g-available]="step.preview">{{ step.state }}</span></a></li>
+          <li [style.--i]="i"><a class="gt-card" [routerLink]="['/erp', step.slug]"><gio-icon [name]="step.icon" /><span><strong>{{ step.name }}</strong><br />{{ step.what }}</span><span class="gt-status" [class.gt-available]="step.preview">{{ step.state }}</span></a></li>
         }
       </ol>
     </div>

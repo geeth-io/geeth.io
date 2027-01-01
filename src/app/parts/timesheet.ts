@@ -11,29 +11,29 @@ type State = 'open' | 'sent' | 'approved';
 @Component({
   selector: 'gio-timesheet',
   template: `
-    <div class="g-card">
-      <div class="g-row g-between g-middle g-gap-3"><h3>Chen’s week, a sample</h3><span class="g-status" [class.g-available]="state() === 'approved'" role="status">{{ words[state()] }}</span></div>
-      <div class="g-form week">
+    <div class="gt-card">
+      <div class="gt-row gt-between gt-middle gt-gap-3"><h3>Chen’s week, a sample</h3><span class="gt-status" [class.gt-available]="state() === 'approved'" role="status">{{ words[state()] }}</span></div>
+      <div class="gt-form week">
         @for (day of days(); track day.name; let i = $index) {
-          <fieldset class="g-stack"><legend>{{ day.name }}</legend>
+          <fieldset class="gt-stack"><legend>{{ day.name }}</legend>
             <select [disabled]="state() !== 'open'" (change)="status(i, $any($event.target).value)" [attr.aria-label]="day.name + ', kind of day'">@for (one of statuses; track one[0]) { <option [value]="one[0]" [selected]="one[0] === day.status">{{ one[1] }}</option> }</select>
             <input type="number" min="0" max="16" [value]="day.hours" [disabled]="state() !== 'open' || !works(day.status)" (input)="hours(i, $any($event.target).value)" [attr.aria-label]="day.name + ', hours'" />
           </fieldset>
         }
       </div>
-      <div class="g-stats" aria-live="polite">
-        <div class="g-stat"><b>{{ sum().hours }}</b><span>hours</span></div><div class="g-stat"><b>{{ sum().working }}</b><span>working days</span></div>
-        <div class="g-stat"><b>{{ sum().leave }}</b><span>leave days</span></div><div class="g-stat"><b>{{ sum().overtime }}</b><span>hours over eight a day</span></div>
+      <div class="gt-stats" aria-live="polite">
+        <div class="gt-stat"><b>{{ sum().hours }}</b><span>hours</span></div><div class="gt-stat"><b>{{ sum().working }}</b><span>working days</span></div>
+        <div class="gt-stat"><b>{{ sum().leave }}</b><span>leave days</span></div><div class="gt-stat"><b>{{ sum().overtime }}</b><span>hours over eight a day</span></div>
       </div>
-      <div class="g-btns">
+      <div class="gt-btns">
         @switch (state()) {
-          @case ('open') { <button type="button" class="g-btn g-primary" (click)="state.set('sent')">Send to the approver</button> }
-          @case ('sent') { <button type="button" class="g-btn g-primary" (click)="state.set('approved')">Approve as Asha</button><button type="button" class="g-btn g-outline" (click)="state.set('open')">Send back</button> }
-          @case ('approved') { <button type="button" class="g-btn g-outline" (click)="again()">Start again</button> }
+          @case ('open') { <button type="button" class="gt-btn gt-primary" (click)="state.set('sent')">Send to the approver</button> }
+          @case ('sent') { <button type="button" class="gt-btn gt-primary" (click)="state.set('approved')">Approve as Asha</button><button type="button" class="gt-btn gt-outline" (click)="state.set('open')">Send back</button> }
+          @case ('approved') { <button type="button" class="gt-btn gt-outline" (click)="again()">Start again</button> }
         }
       </div>
     </div>
-    <p class="g-note g-mt-3">Sample people and hours. Nothing is saved.</p>
+    <p class="gt-note gt-mt-3">Sample people and hours. Nothing is saved.</p>
   `,
 })
 export class Timesheet {

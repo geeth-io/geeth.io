@@ -17,9 +17,9 @@ const PARTS: { kind: Kind; name: string; icon: string; data: object }[] = [
   selector: 'gio-builder',
   imports: [Icon],
   template: `
-    <div class="g-frame">
-      <div class="g-frame-bar"><i></i><i></i><i></i><span>Maya, a small model of it</span></div>
-      <div class="g-frame-body builder">
+    <div class="gt-frame">
+      <div class="gt-frame-bar"><i></i><i></i><i></i><span>Maya, a small model of it</span></div>
+      <div class="gt-frame-body builder">
         <div class="palette" role="group" aria-label="Parts">
           @for (part of parts; track part.kind) {
             <button type="button" draggable="true" (dragstart)="drag($event, part.kind)" (dragend)="over.set(false)" (click)="add(part.kind)" [attr.aria-label]="'Add ' + part.name">
@@ -32,11 +32,11 @@ const PARTS: { kind: Kind; name: string; icon: string; data: object }[] = [
             <div class="placed">
               @switch (one.kind) {
                 @case ('heading') { <strong class="big">Orders today</strong> }
-                @case ('number') { <div class="g-stat"><b>24</b><span>Open orders</span></div> }
-                @case ('chart') { <div class="g-spark" role="img" aria-label="Orders by day, rising"><i style="--g-part: 35"></i><i style="--g-part: 50"></i><i style="--g-part: 42"></i><i style="--g-part: 68"></i><i style="--g-part: 80"></i><i style="--g-part: 95"></i></div> }
-                @case ('table') { <table class="g-table"><tbody><tr><td>Lakeview Bakery</td><td>$480</td></tr><tr><td>Third Ward Cycles</td><td>$1,250</td></tr></tbody></table> }
+                @case ('number') { <div class="gt-stat"><b>24</b><span>Open orders</span></div> }
+                @case ('chart') { <div class="gt-spark" role="img" aria-label="Orders by day, rising"><i style="--gt-part: 35"></i><i style="--gt-part: 50"></i><i style="--gt-part: 42"></i><i style="--gt-part: 68"></i><i style="--gt-part: 80"></i><i style="--gt-part: 95"></i></div> }
+                @case ('table') { <table class="gt-table"><tbody><tr><td>Lakeview Bakery</td><td>$480</td></tr><tr><td>Third Ward Cycles</td><td>$1,250</td></tr></tbody></table> }
                 @case ('field') { <span class="as-field">Customer *</span> }
-                @case ('button') { <span class="g-btn g-small g-primary">New order</span> }
+                @case ('button') { <span class="gt-btn gt-small gt-primary">New order</span> }
               }
               <span class="tools">
                 <button type="button" (click)="move(i, -1)" [disabled]="i === 0" [attr.aria-label]="'Move ' + one.kind + ' up'"><gio-icon name="up" /></button>
@@ -44,12 +44,12 @@ const PARTS: { kind: Kind; name: string; icon: string; data: object }[] = [
                 <button type="button" (click)="remove(i)" [attr.aria-label]="'Remove ' + one.kind"><gio-icon name="close" /></button>
               </span>
             </div>
-          } @empty { <p class="g-note">The page is empty. Drag a part here, or press one.</p> }
+          } @empty { <p class="gt-note">The page is empty. Drag a part here, or press one.</p> }
         </div>
-        <pre class="g-code" tabindex="0" aria-label="The page as JSON">{{ json() }}</pre>
+        <pre class="gt-code" tabindex="0" aria-label="The page as JSON">{{ json() }}</pre>
       </div>
     </div>
-    <p class="g-note g-mt-3" role="status">{{ said() }}</p>
+    <p class="gt-note gt-mt-3" role="status">{{ said() }}</p>
   `,
 })
 export class Builder {

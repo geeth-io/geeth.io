@@ -9,60 +9,60 @@ import type { Field, Kind, Row } from './model.ts';
   selector: 'gio-fields',
   imports: [Icon],
   template: `
-    <div class="g-grid g-two">
-      <div class="g-card g-stack g-gap-3">
+    <div class="gt-grid gt-two">
+      <div class="gt-card gt-stack gt-gap-3">
         <h3>Your fields</h3>
         <ul class="fields">
           @for (field of fields(); track field.id) {
-            <li><span><strong>{{ field.name }}</strong> <span class="g-note">{{ kind(field.kind) }}{{ field.required ? ', required' : '' }}{{ field.unique ? ', no doubles' : '' }}</span></span>
-              <button type="button" class="g-btn g-small g-outline" (click)="remove(field.id)" [disabled]="fields().length === 1" [attr.aria-label]="'Remove the field ' + field.name"><gio-icon name="close" /></button></li>
+            <li><span><strong>{{ field.name }}</strong> <span class="gt-note">{{ kind(field.kind) }}{{ field.required ? ', required' : '' }}{{ field.unique ? ', no doubles' : '' }}</span></span>
+              <button type="button" class="gt-btn gt-small gt-outline" (click)="remove(field.id)" [disabled]="fields().length === 1" [attr.aria-label]="'Remove the field ' + field.name"><gio-icon name="close" /></button></li>
           }
         </ul>
-        <form class="g-form" (submit)="add($event, name, type, required, unique)">
-          <div class="g-fields">
+        <form class="gt-form" (submit)="add($event, name, type, required, unique)">
+          <div class="gt-fields">
             <label>Name of a new field <input #name maxlength="24" autocomplete="off" /></label>
             <label>Kind <select #type>@for (one of kinds; track one[0]) { <option [value]="one[0]">{{ one[1] }}</option> }</select></label>
           </div>
-          <div class="g-row g-gap-3">
-            <label class="g-choice"><input type="checkbox" #required /> Required</label>
-            <label class="g-choice"><input type="checkbox" #unique /> No doubles</label>
-            <button class="g-btn g-small g-secondary">Add field</button>
+          <div class="gt-row gt-gap-3">
+            <label class="gt-choice"><input type="checkbox" #required /> Required</label>
+            <label class="gt-choice"><input type="checkbox" #unique /> No doubles</label>
+            <button class="gt-btn gt-small gt-secondary">Add field</button>
           </div>
         </form>
       </div>
-      <div class="g-card g-stack g-gap-3">
+      <div class="gt-card gt-stack gt-gap-3">
         <h3>The form</h3>
-        <form class="g-form g-flow" (submit)="save($event)" novalidate>
+        <form class="gt-form gt-flow" (submit)="save($event)" novalidate>
           @for (field of fields(); track field.id) {
             @switch (field.kind) {
-              @case ('yesno') { <label class="g-choice"><input type="checkbox" [name]="'f' + field.id" /> {{ field.name }}</label> }
-              @case ('serial') { <p class="g-note">{{ field.name }} is numbered when the record is saved.</p> }
+              @case ('yesno') { <label class="gt-choice"><input type="checkbox" [name]="'f' + field.id" /> {{ field.name }}</label> }
+              @case ('serial') { <p class="gt-note">{{ field.name }} is numbered when the record is saved.</p> }
               @case ('file') { <label>{{ field.name }} <input type="file" [name]="'f' + field.id" [required]="field.required" /></label> }
               @default { <label>{{ field.name }}{{ field.required ? ' *' : '' }} <input [type]="field.kind === 'text' ? 'text' : field.kind" [name]="'f' + field.id" /></label> }
             }
           }
-          <button class="g-btn g-primary">Save a record</button>
+          <button class="gt-btn gt-primary">Save a record</button>
         </form>
-        @if (wrong().length) { <ul class="g-alert g-bad" role="alert">@for (line of wrong(); track line) { <li>{{ line }}</li> }</ul> }
+        @if (wrong().length) { <ul class="gt-alert gt-bad" role="alert">@for (line of wrong(); track line) { <li>{{ line }}</li> }</ul> }
       </div>
     </div>
-    <div class="g-grid g-two g-mt-4">
-      <div class="g-card">
+    <div class="gt-grid gt-two gt-mt-4">
+      <div class="gt-card">
         <h3>The table</h3>
-        <div class="g-table-scroll" tabindex="0" role="region" aria-label="Saved records">
-          <table class="g-table g-compact">
+        <div class="gt-table-scroll" tabindex="0" role="region" aria-label="Saved records">
+          <table class="gt-table gt-compact">
             <thead><tr>@for (field of fields(); track field.id) { <th scope="col">{{ field.name }}</th> }</tr></thead>
             <tbody>@for (row of rows(); track $index) { <tr>@for (field of fields(); track field.id) { <td>{{ row[field.id] || '–' }}</td> }</tr> }</tbody>
           </table>
         </div>
-        @if (!rows().length) { <p class="g-note g-mt-3">No records yet. Save one with the form.</p> }
+        @if (!rows().length) { <p class="gt-note gt-mt-3">No records yet. Save one with the form.</p> }
       </div>
-      <div class="g-card">
+      <div class="gt-card">
         <h3>What the API would do</h3>
-        <ul class="g-checks">@for (line of api(); track line) { <li>{{ line }}</li> }</ul>
+        <ul class="gt-checks">@for (line of api(); track line) { <li>{{ line }}</li> }</ul>
       </div>
     </div>
-    <p class="g-note g-mt-3" role="status">{{ said() }}</p>
+    <p class="gt-note gt-mt-3" role="status">{{ said() }}</p>
   `,
 })
 export class Fields {

@@ -22,10 +22,10 @@ const DEMOS = [
   selector: 'gio-playground',
   imports: [Builder, Contexts, Fields, Receipt, RouterLink, Themes, Timesheet],
   template: `
-    <div class="g-segments" role="radiogroup" aria-label="What to try">
+    <div class="gt-segments" role="radiogroup" aria-label="What to try">
       @for (one of demos; track one.id) { <label><input type="radio" name="demo" [checked]="one.id === chosen()" (change)="chosen.set(one.id)" />{{ one.name }}</label> }
     </div>
-    <div class="g-mt-4">
+    <div class="gt-mt-4">
       <h3>{{ now().title }}</h3><p>{{ now().says }}</p>
       @switch (chosen()) {
         @case ('receipt') { <gio-receipt /> }

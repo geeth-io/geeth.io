@@ -6,7 +6,7 @@ import { iconParts } from '@geeth.io/icons';
   selector: 'gio-icon',
   host: { 'aria-hidden': 'true' },
   template: `
-    <svg class="g-glyph" viewBox="0 0 24 24">
+    <svg class="gt-glyph" viewBox="0 0 24 24">
       @for (part of parts(); track $index) { <path [attr.data-part]="part[0]" [attr.d]="part[1]" /> }
     </svg>
   `,

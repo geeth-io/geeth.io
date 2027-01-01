@@ -26,25 +26,25 @@ const CONTEXTS = [
   selector: 'gio-contexts',
   imports: [Icon],
   template: `
-    <div class="g-segments" role="radiogroup" aria-label="Context">
+    <div class="gt-segments" role="radiogroup" aria-label="Context">
       @for (one of all; track one.id) {
         <label><input type="radio" name="context" [value]="one.id" [checked]="one.id === now().id" (change)="chosen.set(one.id)" />{{ one.name }}</label>
       }
     </div>
-    <div class="g-grid g-two contexts">
-      <div class="g-card">
+    <div class="gt-grid gt-two contexts">
+      <div class="gt-card">
         <h3><gio-icon [name]="now().icon" /> {{ now().name }}</h3>
         <dl>
-          <dt>It sees</dt><dd><ul class="g-chips">@for (one of now().sees; track one) { <li>{{ one }}</li> }</ul></dd>
-          <dt>It may do</dt><dd><ul class="g-chips">@for (one of now().may; track one) { <li>{{ one }}</li> }</ul></dd>
-          <dt>It asks first</dt><dd><ul class="g-chips">@for (one of now().asks; track one) { <li><gio-icon name="approval" />{{ one }}</li> }</ul></dd>
-          <dt>Out of reach</dt><dd><ul class="g-chips away">@for (one of now().away; track one) { <li><gio-icon name="lock" />{{ one }}</li> }</ul></dd>
+          <dt>It sees</dt><dd><ul class="gt-chips">@for (one of now().sees; track one) { <li>{{ one }}</li> }</ul></dd>
+          <dt>It may do</dt><dd><ul class="gt-chips">@for (one of now().may; track one) { <li>{{ one }}</li> }</ul></dd>
+          <dt>It asks first</dt><dd><ul class="gt-chips">@for (one of now().asks; track one) { <li><gio-icon name="approval" />{{ one }}</li> }</ul></dd>
+          <dt>Out of reach</dt><dd><ul class="gt-chips away">@for (one of now().away; track one) { <li><gio-icon name="lock" />{{ one }}</li> }</ul></dd>
         </dl>
       </div>
-      <div class="g-card talk" aria-live="polite">
-        <p class="me"><span class="g-only-read">Question: </span>{{ now().question }}</p>
-        <p class="ai"><span class="g-only-read">Answer: </span>{{ now().answer }}</p>
-        <p class="g-note">Sample data and prepared answers. The context switch is in development.</p>
+      <div class="gt-card talk" aria-live="polite">
+        <p class="me"><span class="gt-only-read">Question: </span>{{ now().question }}</p>
+        <p class="ai"><span class="gt-only-read">Answer: </span>{{ now().answer }}</p>
+        <p class="gt-note">Sample data and prepared answers. The context switch is in development.</p>
       </div>
     </div>
   `,

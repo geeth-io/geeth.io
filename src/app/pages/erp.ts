@@ -18,32 +18,32 @@ const QUESTIONS: [string, string][] = [
   selector: 'gio-erp',
   imports: [Icon, RouterLink],
   template: `
-    <section class="g-page-hero"><div class="g-container g-split">
-      <div><span class="g-eyebrow">ERP</span><h1>One core, eight parts</h1><p class="g-lead">Something happens once in your business. It should be written down once, too.</p>
-        <div class="g-btns"><a class="g-btn g-primary" [href]="demo">Ask for a demo</a><a class="g-btn g-ghost" routerLink="/switch">Coming from another system?</a></div></div>
+    <section class="gt-page-hero"><div class="gt-container gt-split">
+      <div><span class="gt-eyebrow">ERP</span><h1>One core, eight parts</h1><p class="gt-lead">Something happens once in your business. It should be written down once, too.</p>
+        <div class="gt-btns"><a class="gt-btn gt-primary" [href]="demo">Ask for a demo</a><a class="gt-btn gt-ghost" routerLink="/switch">Coming from another system?</a></div></div>
       <img class="closed" src="/book-phone.webp" alt="A pop-up book standing open as a star, with a part of the business between every two pages" width="780" height="900">
     </div></section>
 
     @for (group of groups; track group.state) {
-      <section class="g-section" [class.g-soft]="$odd"><div class="g-container">
-        <div class="g-section-head"><span class="g-kicker">{{ states[group.state].label }}</span><h2>{{ group.title }}</h2><p>{{ states[group.state].says }}</p></div>
-        <div class="g-bento">
+      <section class="gt-section" [class.gt-soft]="$odd"><div class="gt-container">
+        <div class="gt-section-head"><span class="gt-kicker">{{ states[group.state].label }}</span><h2>{{ group.title }}</h2><p>{{ states[group.state].says }}</p></div>
+        <div class="gt-bento">
           @for (area of group.areas; track area.slug) {
-            <a class="g-card g-glow g-fly" [class.g-wide]="group.areas.length === 1 || $index % 4 === 0" [routerLink]="['/erp', area.slug]">
-              <gio-icon class="g-icon" [name]="area.icon" /><h3>{{ area.name }}</h3><p>{{ area.says }}</p>
-              @if (area.today.length) { <ul class="g-checks">@for (one of area.today.slice(0, 2); track one) { <li>{{ one }}</li> }</ul> }
-              <span class="g-more">{{ area.name }} in detail</span>
+            <a class="gt-card gt-glow gt-fly" [class.gt-wide]="group.areas.length === 1 || $index % 4 === 0" [routerLink]="['/erp', area.slug]">
+              <gio-icon class="gt-icon" [name]="area.icon" /><h3>{{ area.name }}</h3><p>{{ area.says }}</p>
+              @if (area.today.length) { <ul class="gt-checks">@for (one of area.today.slice(0, 2); track one) { <li>{{ one }}</li> }</ul> }
+              <span class="gt-more">{{ area.name }} in detail</span>
             </a>
           }
         </div>
       </div></section>
     }
 
-    <section class="g-section"><div class="g-narrow">
+    <section class="gt-section"><div class="gt-narrow">
       <h2>Questions</h2>
-      <div class="g-accordion">@for (one of questions; track one[0]) { <details><summary>{{ one[0] }}</summary><p>{{ one[1] }}</p></details> }</div>
+      <div class="gt-accordion">@for (one of questions; track one[0]) { <details><summary>{{ one[0] }}</summary><p>{{ one[1] }}</p></details> }</div>
     </div></section>
-    <section class="g-cta-band"><div class="g-container"><h2>Which part would help you first?</h2><p class="g-lead">Tell us about one piece of work, and we show you how it would run.</p><div class="g-btns"><a class="g-btn g-primary" [href]="demo">Ask for a demo</a></div></div></section>
+    <section class="gt-cta-band"><div class="gt-container"><h2>Which part would help you first?</h2><p class="gt-lead">Tell us about one piece of work, and we show you how it would run.</p><div class="gt-btns"><a class="gt-btn gt-primary" [href]="demo">Ask for a demo</a></div></div></section>
   `,
 })
 export class Erp {

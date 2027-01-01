@@ -10,21 +10,21 @@ import { AREAS, NOT_AFFILIATED } from './erp.ts';
   imports: [RouterLink, RouterLinkActive, RouterOutlet],
   schemas: [CUSTOM_ELEMENTS_SCHEMA],
   template: `
-    <a class="g-skip" href="#content" (click)="skip($event)">Skip to content</a>
-    <header class="g-navbar top">
-      <div class="g-container">
-        <a class="g-navbar-brand" routerLink="/"><img src="favicon.svg" alt="" width="32" height="32" />GEETH IO</a>
+    <a class="gt-skip" href="#content" (click)="skip($event)">Skip to content</a>
+    <header class="gt-navbar top">
+      <div class="gt-container">
+        <a class="gt-navbar-brand" routerLink="/"><img src="favicon.svg" alt="" width="32" height="32" />GEETH IO</a>
         <nav aria-label="Main">
           @for (link of links; track link[1]) { <a [routerLink]="link[1]" routerLinkActive="here" ariaCurrentWhenActive="page">{{ link[0] }}</a> }
           <a routerLink="/" fragment="try">Try it</a>
         </nav>
         <geeth-seo label="SEO"></geeth-seo>
-        <geeth-theme theme="geeth" mode="dark" font-folder="typefaces/"></geeth-theme>
+        <gt-theme theme="geeth" mode="dark" font-folder="typefaces/"></gt-theme>
       </div>
     </header>
     <main id="content" tabindex="-1"><router-outlet /></main>
-    <footer class="g-section g-soft bottom">
-      <div class="g-container">
+    <footer class="gt-section gt-soft bottom">
+      <div class="gt-container">
         <div>
           <a class="name" routerLink="/">GEETH IO</a>
           <p>ERP, and Maya to shape it.</p>

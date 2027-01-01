@@ -27,13 +27,13 @@ function colors(): Colors {
   };
   const mode = root.dataset['mode'] ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   const found: Colors = {
-    night: read('color-mix(in oklab, var(--g-accent) 22%, #17121a)'),
-    accent: read('var(--g-accent)'),
-    onAccent: read('var(--g-on-accent)'),
-    second: read('var(--g-second)'),
-    light: read(`color-mix(in oklab, var(--g-accent) 4%, ${mode === 'dark' ? '#e6ded4' : '#fbf5ec'})`),
-    marks: [1, 2, 3, 4, 5, 6, 7, 8].map((i) => read(`var(--g-chart-${i})`)),
-    font: getComputedStyle(root).getPropertyValue('--g-font-heading') || 'sans-serif',
+    night: read('color-mix(in oklab, var(--gt-accent) 22%, #17121a)'),
+    accent: read('var(--gt-accent)'),
+    onAccent: read('var(--gt-on-accent)'),
+    second: read('var(--gt-second)'),
+    light: read(`color-mix(in oklab, var(--gt-accent) 4%, ${mode === 'dark' ? '#e6ded4' : '#fbf5ec'})`),
+    marks: [1, 2, 3, 4, 5, 6, 7, 8].map((i) => read(`var(--gt-chart-${i})`)),
+    font: getComputedStyle(root).getPropertyValue('--gt-font-heading') || 'sans-serif',
   };
   probe.remove();
   return found;
@@ -125,8 +125,8 @@ const whenGone = () => {
   selector: 'gio-book',
   imports: [RouterLink],
   template: `
-    <section class="g-story book" #story aria-label="Your business as a pop-up book">
-      <div class="g-story-stage">
+    <section class="gt-story book" #story aria-label="Your business as a pop-up book">
+      <div class="gt-story-stage">
         @if (still()) {
           <picture><source media="(max-width: 900px)" srcset="/book-phone.webp"><img src="/book.webp" alt="A pop-up book standing open as a star, with a scene of the business between every two pages"></picture>
         } @else {
@@ -140,19 +140,19 @@ const whenGone = () => {
           </ol>
         </nav>
       </div>
-      <div class="g-story-chapters">
+      <div class="gt-story-chapters">
         @for (chapter of chapters(); track chapter.title; let first = $first) {
           <div>
-            <div class="g-container">
+            <div class="gt-container">
               <div class="words">
-                <p class="g-kicker">{{ chapter.kicker }}</p>
+                <p class="gt-kicker">{{ chapter.kicker }}</p>
                 @if (first) { <h1>{{ chapter.title }}</h1> } @else { <h2>{{ chapter.title }}</h2> }
-                <p class="g-lead">{{ chapter.text }}</p>
+                <p class="gt-lead">{{ chapter.text }}</p>
                 @if (chapter.links; as links) {
-                  <div class="g-btns">
+                  <div class="gt-btns">
                     @for (link of links; track link.name; let main = $first) {
-                      @if (link.url) { <a class="g-btn" [class.g-primary]="main" [class.g-outline]="!main" [href]="link.url">{{ link.name }}</a> }
-                      @else { <a class="g-btn" [class.g-primary]="main" [class.g-outline]="!main" [routerLink]="link.path">{{ link.name }}</a> }
+                      @if (link.url) { <a class="gt-btn" [class.gt-primary]="main" [class.gt-outline]="!main" [href]="link.url">{{ link.name }}</a> }
+                      @else { <a class="gt-btn" [class.gt-primary]="main" [class.gt-outline]="!main" [routerLink]="link.path">{{ link.name }}</a> }
                     }
                   </div>
                 }

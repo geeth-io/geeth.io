@@ -17,62 +17,62 @@ import { Timesheet } from '../parts/timesheet.ts';
   selector: 'gio-area',
   imports: [Icon, Receipt, RouterLink, Sample, Spread, Timesheet],
   template: `
-    <section class="g-page-hero"><div class="g-container g-split">
+    <section class="gt-page-hero"><div class="gt-container gt-split">
       <div>
-        <nav class="g-crumbs" aria-label="Breadcrumb"><ol><li><a routerLink="/">Home</a></li><li><a routerLink="/erp">ERP</a></li><li aria-current="page">{{ one.name }}</li></ol></nav>
-        <span class="g-eyebrow">{{ state.label }}</span>
-        <h1>{{ one.name }}</h1><p class="g-lead">{{ one.lead }}</p>
-        <div class="g-btns"><a class="g-btn g-primary" [href]="demo">Ask for a demo</a></div>
+        <nav class="gt-crumbs" aria-label="Breadcrumb"><ol><li><a routerLink="/">Home</a></li><li><a routerLink="/erp">ERP</a></li><li aria-current="page">{{ one.name }}</li></ol></nav>
+        <span class="gt-eyebrow">{{ state.label }}</span>
+        <h1>{{ one.name }}</h1><p class="gt-lead">{{ one.lead }}</p>
+        <div class="gt-btns"><a class="gt-btn gt-primary" [href]="demo">Ask for a demo</a></div>
       </div>
       <gio-spread [scene]="one.slug" [label]="'A pop-up page of the book: ' + one.name" />
     </div></section>
 
-    <section class="g-section"><div class="g-container">
-      <div class="g-section-head"><span class="g-kicker">{{ state.label }}</span><h2>Today, and next</h2><p>{{ state.says }}</p></div>
-      <div class="g-grid g-two">
-        <div class="g-card g-fly"><h3>Works today</h3>
-          @if (one.today.length) { <ul class="g-checks">@for (item of one.today; track item) { <li>{{ item }}</li> }</ul> }
-          @else { <div class="g-empty"><p>Nothing yet. This part is planned.</p></div> }
+    <section class="gt-section"><div class="gt-container">
+      <div class="gt-section-head"><span class="gt-kicker">{{ state.label }}</span><h2>Today, and next</h2><p>{{ state.says }}</p></div>
+      <div class="gt-grid gt-two">
+        <div class="gt-card gt-fly"><h3>Works today</h3>
+          @if (one.today.length) { <ul class="gt-checks">@for (item of one.today; track item) { <li>{{ item }}</li> }</ul> }
+          @else { <div class="gt-empty"><p>Nothing yet. This part is planned.</p></div> }
         </div>
-        <div class="g-card g-fly"><h3>Comes next</h3><ul class="plans">@for (item of one.next; track item) { <li>{{ item }}</li> }</ul></div>
+        <div class="gt-card gt-fly"><h3>Comes next</h3><ul class="plans">@for (item of one.next; track item) { <li>{{ item }}</li> }</ul></div>
       </div>
     </div></section>
 
     @if (one.slug === 'finance' || one.slug === 'hrms') {
-      <section class="g-section leaf" id="try"><div class="g-container">
+      <section class="gt-section leaf" id="try"><div class="gt-container">
         @if (one.slug === 'finance') {
-          <div class="g-section-head"><span class="g-kicker">Try it</span><h2>A receipt, step by step</h2><p>A sample of the path from a photo to a matched payment. <a routerLink="/" fragment="try">More to try</a></p></div>
+          <div class="gt-section-head"><span class="gt-kicker">Try it</span><h2>A receipt, step by step</h2><p>A sample of the path from a photo to a matched payment. <a routerLink="/" fragment="try">More to try</a></p></div>
           <gio-receipt />
         } @else {
-          <div class="g-section-head"><span class="g-kicker">Try it</span><h2>A week on a timesheet</h2><p>A sample of a timesheet and its approval. <a routerLink="/" fragment="try">More to try</a></p></div>
+          <div class="gt-section-head"><span class="gt-kicker">Try it</span><h2>A week on a timesheet</h2><p>A sample of a timesheet and its approval. <a routerLink="/" fragment="try">More to try</a></p></div>
           <gio-timesheet />
         }
       </div></section>
     }
 
-    <section class="g-section g-soft"><div class="g-container">
-      <div class="g-section-head"><span class="g-kicker">The whole way</span><h2>{{ one.flow.title }}</h2><p>This is the path we build toward. The list above says which steps work today.</p></div>
-      <gio-sample class="g-fly" [area]="one.slug" [title]="one.name" />
-      <ol class="flow">@for (step of one.flow.steps; track step[0]) { <li class="g-card g-fly"><b>{{ $index + 1 }}</b><h3>{{ step[0] }}</h3><p>{{ step[1] }}</p></li> }</ol>
+    <section class="gt-section gt-soft"><div class="gt-container">
+      <div class="gt-section-head"><span class="gt-kicker">The whole way</span><h2>{{ one.flow.title }}</h2><p>This is the path we build toward. The list above says which steps work today.</p></div>
+      <gio-sample class="gt-fly" [area]="one.slug" [title]="one.name" />
+      <ol class="flow">@for (step of one.flow.steps; track step[0]) { <li class="gt-card gt-fly"><b>{{ $index + 1 }}</b><h3>{{ step[0] }}</h3><p>{{ step[1] }}</p></li> }</ol>
     </div></section>
 
-    <section class="g-section"><div class="g-container">
-      <div class="g-section-head"><span class="g-kicker">One record</span><h2>What it shares</h2></div>
-      <div class="g-grid g-three">
-        @for (other of shares; track other.area.slug) { <a class="g-card g-glow g-fly" [routerLink]="['/erp', other.area.slug]"><gio-icon class="g-icon" [name]="other.area.icon" /><h3>{{ other.area.name }}</h3><p>{{ other.says }}.</p></a> }
+    <section class="gt-section"><div class="gt-container">
+      <div class="gt-section-head"><span class="gt-kicker">One record</span><h2>What it shares</h2></div>
+      <div class="gt-grid gt-three">
+        @for (other of shares; track other.area.slug) { <a class="gt-card gt-glow gt-fly" [routerLink]="['/erp', other.area.slug]"><gio-icon class="gt-icon" [name]="other.area.icon" /><h3>{{ other.area.name }}</h3><p>{{ other.says }}.</p></a> }
       </div>
     </div></section>
 
     @if (posts.length) {
-      <section class="g-section"><div class="g-container">
+      <section class="gt-section"><div class="gt-container">
         <h2>Worth reading</h2>
-        <div class="g-grid g-three">@for (post of posts; track post.slug) { <a class="g-card g-fly" [routerLink]="['/blog', post.slug]"><gio-icon class="g-icon" [name]="post.icon" /><h3>{{ post.title }}</h3><p>{{ post.description }}</p></a> }</div>
+        <div class="gt-grid gt-three">@for (post of posts; track post.slug) { <a class="gt-card gt-fly" [routerLink]="['/blog', post.slug]"><gio-icon class="gt-icon" [name]="post.icon" /><h3>{{ post.title }}</h3><p>{{ post.description }}</p></a> }</div>
       </div></section>
     }
 
-    <section class="g-section g-soft"><div class="g-narrow">
+    <section class="gt-section gt-soft"><div class="gt-narrow">
       <h2>Questions</h2>
-      <div class="g-accordion">@for (q of one.questions; track q[0]) { <details><summary>{{ q[0] }}</summary><p>{{ q[1] }}</p></details> }</div>
+      <div class="gt-accordion">@for (q of one.questions; track q[0]) { <details><summary>{{ q[0] }}</summary><p>{{ q[1] }}</p></details> }</div>
       <p class="turn"><a [routerLink]="['/erp', next.slug]">Next: {{ next.name }}</a></p>
     </div></section>
   `,

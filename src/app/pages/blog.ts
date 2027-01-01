@@ -9,13 +9,13 @@ import { Icon } from '../parts/icon.ts';
   selector: 'gio-blog',
   imports: [Icon, RouterLink],
   template: `
-    <section class="g-page-hero"><div class="g-container"><span class="g-eyebrow">Blog</span><h1>Plain words about business software</h1><p class="g-lead">ERP, payroll, supply chains, AI and the cloud, for people who have a company to run.</p></div></section>
-    <section class="g-section"><div class="g-container">
-      <div class="g-bento">
+    <section class="gt-page-hero"><div class="gt-container"><span class="gt-eyebrow">Blog</span><h1>Plain words about business software</h1><p class="gt-lead">ERP, payroll, supply chains, AI and the cloud, for people who have a company to run.</p></div></section>
+    <section class="gt-section"><div class="gt-container">
+      <div class="gt-bento">
         @for (post of posts; track post.slug) {
-          <a class="g-card g-glow g-fly" [class.g-wide]="$first" [routerLink]="['/blog', post.slug]">
-            <gio-icon class="g-icon" [name]="post.icon" /><h2 class="small">{{ post.title }}</h2><p>{{ post.description }}</p>
-            <span class="g-note"><time [attr.datetime]="post.date">{{ date(post) }}</time> · {{ minutes(post) }} min</span>
+          <a class="gt-card gt-glow gt-fly" [class.gt-wide]="$first" [routerLink]="['/blog', post.slug]">
+            <gio-icon class="gt-icon" [name]="post.icon" /><h2 class="small">{{ post.title }}</h2><p>{{ post.description }}</p>
+            <span class="gt-note"><time [attr.datetime]="post.date">{{ date(post) }}</time> · {{ minutes(post) }} min</span>
           </a>
         }
       </div>
